@@ -87,6 +87,9 @@ def format_json(data: dict) -> str:
                 case "format": # Only need format in text, drop numerical id
                     attribute["media_type"] = value[0]['text']
 
+                case "language":
+                    attribute["primary_language"] = value[0]
+
         # Runs after checking all keys for this item_id
         if attribute:
             result[item_id] = attribute
