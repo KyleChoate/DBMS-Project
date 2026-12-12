@@ -15,7 +15,7 @@ def clean_json(file_path: Path):
     data = format_json(data_dirty)
 
     # Solve for relative path: .../data/import/<relative_path>
-    relative_path = file_path.relative_to(data_dir / "import")
+    relative_path = file_path.relative_to(data_dir / "librarything")
 
     # Create full path to export to a folder of the modified file's stem
     # Since there is a JSON for each table, we make folder
@@ -183,7 +183,7 @@ def parse_publication(publication):
 
 def main(target_path: Path):
 
-    import_path = data_dir / "import" / target_path
+    import_path = data_dir / "librarything" / target_path
 
     print(import_path)
 
@@ -193,7 +193,7 @@ def main(target_path: Path):
 
     if import_path.is_file():
         print(f"Processing File: {target_path}")
-        file_path = data_dir / "import" / target_path
+        file_path = data_dir / "librarything" / target_path
         clean_json(file_path)
 
     elif import_path.is_dir():
