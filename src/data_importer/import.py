@@ -47,7 +47,13 @@ def format_json(data: dict) -> str:
 
             match key:
                 case "title":
-                    attribute["media_name"] = value
+                    tmp = parse_title(value)
+                    series = tmp['series_name']
+                    volume = tmp['volume_num']
+                    media_name = tmp['media_name']
+                    if series: attribute['series'] = series
+                    if volume: attribute['volume'] = volume
+                    if media_name: attribute["media_name"] = media_name
 
                 case "tags":
                     attribute["tags_list"] = value
@@ -87,6 +93,28 @@ def format_json(data: dict) -> str:
 
     formatted_output = json.dumps(result, indent=4)
     return formatted_output
+
+
+def parse_title(text):
+    # Redundant empty check. This should only receive strings
+    if not text:
+        return {
+            "title": None,
+            "series": None,
+            "volume": None
+        }
+
+    match = re.match(r"(.+?),\s*Vol\.?\s*(\d+)\s*:\s*(.+)", text)
+
+    series = match.group(1).strip() if match else None
+    volume = match.group(2).strip() if match else None
+    title = match.group(3).strip() if match else text.strip()
+
+    return {
+        "series_name": series,
+        "volume_num": volume,
+        "media_name": title
+    }
 
 
 def parse_publication(publication):
