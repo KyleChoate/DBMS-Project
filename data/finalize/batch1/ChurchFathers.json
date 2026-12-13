@@ -849,13 +849,18 @@
             "series_name": "The Fathers of the Church",
             "volume": 10
         },
-        "publication_contributors": [],
+        "publication_contributors": [
+            {
+                "name": "Tertullian",
+                "role": "Author"
+            }
+        ],
         "works": [
             {
                 "work_name": "Apology",
                 "work_contributors": [
                     {
-                        "name": "Tertullian",
+                        "name": "Minucius Felix",
                         "role": "Author"
                     }
                 ]
@@ -864,7 +869,7 @@
                 "work_name": "The Testimony of the Soul",
                 "work_contributors": [
                     {
-                        "name": "Tertullian",
+                        "name": "Minucius Felix",
                         "role": "Author"
                     }
                 ]
@@ -873,7 +878,7 @@
                 "work_name": "To Scapula",
                 "work_contributors": [
                     {
-                        "name": "Tertullian",
+                        "name": "Minucius Felix",
                         "role": "Author"
                     }
                 ]
@@ -882,7 +887,7 @@
                 "work_name": "On the Soul",
                 "work_contributors": [
                     {
-                        "name": "Tertullian",
+                        "name": "Minucius Felix",
                         "role": "Author"
                     }
                 ]
@@ -1083,13 +1088,18 @@
             "series_name": "The Fathers of the Church",
             "volume": 17
         },
-        "publication_contributors": [],
+        "publication_contributors": [
+            {
+                "name": "Saint Peter Chrysologus",
+                "role": "Author"
+            }
+        ],
         "works": [
             {
                 "work_name": "Sermons",
                 "work_contributors": [
                     {
-                        "name": "Saint Peter Chrysologus",
+                        "name": "Saint Valerian",
                         "role": "Author"
                     }
                 ]
@@ -1124,6 +1134,30 @@
         },
         "publication_contributors": [
             {
+                "name": "Pontius of Carthage",
+                "role": "Author"
+            },
+            {
+                "name": "Paulinus of Milan",
+                "role": "Author"
+            },
+            {
+                "name": "Possidius",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Athanasius",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Jerome",
+                "role": "Author"
+            },
+            {
+                "name": "Ennodius",
+                "role": "Author"
+            },
+            {
                 "name": "Roy J. Deferrari",
                 "role": "Editor"
             }
@@ -1133,7 +1167,7 @@
                 "work_name": "The Life of St. Cyprian",
                 "work_contributors": [
                     {
-                        "name": "Pontius of Carthage",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1142,7 +1176,7 @@
                 "work_name": "Life of St. Ambrose",
                 "work_contributors": [
                     {
-                        "name": "Paulinus of Milan",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1151,7 +1185,7 @@
                 "work_name": "Life of St. Augustine",
                 "work_contributors": [
                     {
-                        "name": "Possidius",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1160,7 +1194,7 @@
                 "work_name": "Life of St. Anthony",
                 "work_contributors": [
                     {
-                        "name": "Saint Athanasius",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1169,7 +1203,7 @@
                 "work_name": "Life of St. Paul the First Hermit",
                 "work_contributors": [
                     {
-                        "name": "Saint Jerome",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1178,7 +1212,7 @@
                 "work_name": "Life of St. Hilarion",
                 "work_contributors": [
                     {
-                        "name": "Saint Jerome",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1187,7 +1221,7 @@
                 "work_name": "Life of Malchus the Captive Monk",
                 "work_contributors": [
                     {
-                        "name": "Saint Jerome",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1196,7 +1230,7 @@
                 "work_name": "Life of St. Epiphanius",
                 "work_contributors": [
                     {
-                        "name": "Ennodius",
+                        "name": "Saint Hilary of Arles",
                         "role": "Author"
                     }
                 ]
@@ -1593,13 +1627,30 @@
             "series_name": "The Fathers of the Church",
             "volume": 22
         },
-        "publication_contributors": [],
+        "publication_contributors": [
+            {
+                "name": "Saint Gregory Nazianzan",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Caesarius of Nazianzus",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Basil of Caesarea",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Gorgonia",
+                "role": "Author"
+            }
+        ],
         "works": [
             {
                 "work_name": "On His Brother St. Caesarius",
                 "work_contributors": [
                     {
-                        "name": "Saint Gregory Nazianzan",
+                        "name": "Saint Ambrose of Milan",
                         "role": "Author"
                     }
                 ]
@@ -1608,7 +1659,7 @@
                 "work_name": "On St. Basil the Great Bishop of Caesarea",
                 "work_contributors": [
                     {
-                        "name": "Saint Caesarius of Nazianzus",
+                        "name": "Saint Ambrose of Milan",
                         "role": "Author"
                     }
                 ]
@@ -1617,7 +1668,7 @@
                 "work_name": "On His Sister St Gorgonia",
                 "work_contributors": [
                     {
-                        "name": "Saint Basil of Caesarea",
+                        "name": "Saint Ambrose of Milan",
                         "role": "Author"
                     }
                 ]
@@ -1626,7 +1677,7 @@
                 "work_name": "On His Father in the Presence of St. Basil",
                 "work_contributors": [
                     {
-                        "name": "Saint Gorgonia",
+                        "name": "Saint Ambrose of Milan",
                         "role": "Author"
                     }
                 ]
@@ -1961,13 +2012,22 @@
             "series_name": "The Fathers of the Church",
             "volume": 62
         },
-        "publication_contributors": [],
+        "publication_contributors": [
+            {
+                "name": "Saint Martin of Braga",
+                "role": "Author"
+            },
+            {
+                "name": "Paschasius of Dumium",
+                "role": "Author"
+            }
+        ],
         "works": [
             {
                 "work_name": "Sayings of the Egyptian Fathers",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -1976,7 +2036,7 @@
                 "work_name": "Driving Away the Vanity",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -1985,7 +2045,7 @@
                 "work_name": "Exhortation to Humility",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -1994,7 +2054,7 @@
                 "work_name": "Reforming the Rustics",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -2003,7 +2063,7 @@
                 "work_name": "Rules for an Honest Life",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -2012,7 +2072,7 @@
                 "work_name": "On Triple Immersion",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Braga",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -2021,7 +2081,7 @@
                 "work_name": "Questions and Answers of the Greek Fathers",
                 "work_contributors": [
                     {
-                        "name": "Paschasius of Dumium",
+                        "name": "Saint Leander of Seville",
                         "role": "Author"
                     }
                 ]
@@ -2065,13 +2125,18 @@
             "series_name": "The Fathers of the Church",
             "volume": 63
         },
-        "publication_contributors": [],
+        "publication_contributors": [
+            {
+                "name": "Saint Braulio of Zaragoza",
+                "role": "Author"
+            }
+        ],
         "works": [
             {
                 "work_name": "Letters",
                 "work_contributors": [
                     {
-                        "name": "Saint Braulio of Zaragoza",
+                        "name": "Saint Fructuosus of Braga",
                         "role": "Author"
                     }
                 ]
@@ -2080,7 +2145,7 @@
                 "work_name": "Life of St. Emilian",
                 "work_contributors": [
                     {
-                        "name": "Saint Braulio of Zaragoza",
+                        "name": "Saint Fructuosus of Braga",
                         "role": "Author"
                     }
                 ]
@@ -2089,7 +2154,7 @@
                 "work_name": "List of the Books of Isidore",
                 "work_contributors": [
                     {
-                        "name": "Saint Braulio of Zaragoza",
+                        "name": "Saint Fructuosus of Braga",
                         "role": "Author"
                     }
                 ]
@@ -2335,8 +2400,24 @@
         },
         "publication_contributors": [
             {
+                "name": "Saint Nicetas of Remesiana",
+                "role": "Author"
+            },
+            {
                 "name": "Roy J. Deferrari",
                 "role": "Editor"
+            },
+            {
+                "name": "Sulpicius Severus",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Martin of Tours",
+                "role": "Author"
+            },
+            {
+                "name": "Saint Vincent of Lerins",
+                "role": "Author"
             }
         ],
         "works": [
@@ -2344,7 +2425,7 @@
                 "work_name": "The Names and Titles of Our Savior",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2353,7 +2434,7 @@
                 "work_name": "An Instruction on Faith",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2362,7 +2443,7 @@
                 "work_name": "The Power of the Holy Spirit",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2371,7 +2452,7 @@
                 "work_name": "An Explanation of the Creed",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2380,7 +2461,7 @@
                 "work_name": "The Vigils of the Saints",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2389,7 +2470,7 @@
                 "work_name": "Liturgical Singing",
                 "work_contributors": [
                     {
-                        "name": "Saint Nicetas of Remesiana",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2398,7 +2479,7 @@
                 "work_name": "Life on Saint Martin Bishop and Confessor",
                 "work_contributors": [
                     {
-                        "name": "Sulpicius Severus",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2407,7 +2488,7 @@
                 "work_name": "The Letter to Eusebius (Epist. 1)",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2416,7 +2497,7 @@
                 "work_name": "The Letter to the Deacon Aurelius (Epst. 2)",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2425,7 +2506,7 @@
                 "work_name": "The Letter to Bassula (Epist. 3)",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2434,7 +2515,7 @@
                 "work_name": "The First Dialogue",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2443,7 +2524,7 @@
                 "work_name": "The Second Dialogue",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2452,7 +2533,7 @@
                 "work_name": "The Third Dialogue",
                 "work_contributors": [
                     {
-                        "name": "Saint Martin of Tours",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]
@@ -2461,7 +2542,7 @@
                 "work_name": "The Commonitories",
                 "work_contributors": [
                     {
-                        "name": "Saint Vincent of Lerins",
+                        "name": "Saint Prosper of Aquitaine",
                         "role": "Author"
                     }
                 ]

@@ -94,7 +94,7 @@ def format_json(data: dict) -> str:
         if attribute:
             result[item_id] = attribute
 
-    formatted_output = json.dumps(result, indent=4)
+    formatted_output = json.dumps(result, indent=4, ensure_ascii=False)
     return formatted_output
 
 

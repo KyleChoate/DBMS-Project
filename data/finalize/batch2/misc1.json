@@ -1,7 +1,7 @@
 {
     "298509392": {
         "publication": {
-            "media_name": "Holy places : sacred sites in Catholicism",
+            "media_name": "Holy places: Sacred sites in Catholicism",
             "isbn": "0670030813",
             "publisher_name": "Viking Studio",
             "publishing_date": "2002",
@@ -21,7 +21,21 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Holy places: Sacred sites in Catholicism",
+                "work_contributors": [
+                    {
+                        "name": "Barbara Calimari",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Sandra DiPasqua",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Art",
             "Catholicism",
@@ -43,7 +57,7 @@
     },
     "298509842": {
         "publication": {
-            "media_name": "Teresa de Lisieux historia de una misi\u00f3n",
+            "media_name": "Teresa de Lisieux historia de una misi",
             "isbn": "8425400465",
             "publisher_name": "Barcelona Herder 1989",
             "publishing_date": "1989",
@@ -59,7 +73,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Teresa de Lisieux historia de una misi",
+                "work_contributors": [
+                    {
+                        "name": "Hans Urs von Balthasar",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -90,7 +114,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "There\u0301se\u0300 of Lisieux",
+                "work_contributors": [
+                    {
+                        "name": "Monica Furlong",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -118,7 +152,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The First Urban Christians: The Social World of the Apostle Paul",
+                "work_contributors": [
+                    {
+                        "name": "Wayne A. Meeks",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "Catholicism",
@@ -152,7 +196,21 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Illuminations of Hildegard of Bingen",
+                "work_contributors": [
+                    {
+                        "name": "Matthew Fox",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Saint Hildegard",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "St. Hildegard of Bingen",
             "Illuminations",
@@ -187,7 +245,21 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "St. Thomas Aquinas, the angel of the schools",
+                "work_contributors": [
+                    {
+                        "name": "Ra&iuml;ssa Maritain",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Julie Kernan",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "St. Thomas Aquinas",
             "Theology",
@@ -223,7 +295,25 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The fifty spiritual homilies ; and, The great letter",
+                "work_contributors": [
+                    {
+                        "name": "Pseudo-Macarius.,",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "George A. Maloney",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Bishop of Diokleia Kallistos",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "St. Macarius The Great of Egypt",
             "Homilies",
@@ -258,7 +348,21 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Sermons on the Christian year",
+                "work_contributors": [
+                    {
+                        "name": "of Stella Isaac",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Hugh McCaffery",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "Catholicism",
@@ -287,7 +391,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The book of Margery Kempe",
+                "work_contributors": [
+                    {
+                        "name": "Margery Kempe",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Mystics",
             "Margery Kempe",
@@ -313,7 +427,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "A holy tradition of working : passages from the writings of Eric Gill",
+                "work_contributors": [
+                    {
+                        "name": "Eric Gill",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Schr\u00f6dinger's Heretics",
@@ -339,7 +463,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Gertrude of Helfta : companion for the millennium",
+                "work_contributors": [
+                    {
+                        "name": "Evangela Bossert",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "St. Gertrude the Great of Helfta",
             "Devotionals",
@@ -367,7 +501,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Day by day with Saint Benedict",
+                "work_contributors": [
+                    {
+                        "name": "Terrence Kardong",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "St. Benedict of Nursia",
             "Meditation",
@@ -394,7 +538,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Systematic Theology, vol. 2: Existence and the Christ",
+                "work_contributors": [
+                    {
+                        "name": "Paul Tillich",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -419,7 +573,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Scholasticism: Personalities and Problems of Medieval Philosophy",
+                "work_contributors": [
+                    {
+                        "name": "Josef Pieper",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Medieval",
@@ -451,7 +615,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Histoire de La Philosophie Scolastique Dans Les Pays-Bas Et La Principaute de Liege Jusqu'a La Revolution Francaise",
+                "work_contributors": [
+                    {
+                        "name": "Maurice Wulf",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "Catholicism",
@@ -493,7 +667,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Philosophy and Civilization in the Middle Ages",
+                "work_contributors": [
+                    {
+                        "name": "Maurice Dewulf",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Philosophy",
             "Catholicism",
@@ -524,7 +708,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "A Short History of Medieval Philosophy",
+                "work_contributors": [
+                    {
+                        "name": "Julius Rudolf Weinberg",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -562,7 +756,17 @@
                 "role": "Unknown"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "A History of twelfth-century Western philosophy",
+                "work_contributors": [
+                    {
+                        "name": "Peter Dronke",
+                        "role": "Unknown"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -603,7 +807,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Catholic Moral Theology and Social Ethics",
+                "work_contributors": [
+                    {
+                        "name": "Christina A. Astorga",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Ethics",
             "Liberation Theology",
@@ -631,7 +845,21 @@
                 "role": "Introduction"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Religion and Culture",
+                "work_contributors": [
+                    {
+                        "name": "Christopher Dawson",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Gerald J. Russello",
+                        "role": "Introduction"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "History",
             "Natural Theology",

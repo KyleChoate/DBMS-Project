@@ -29,7 +29,29 @@
                 "role": "Translator"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Josephus Complete Works",
+                "work_contributors": [
+                    {
+                        "name": "Flavius Josephus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "J. I. Packer",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Merrill C. Tenney",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "William A. M. Whiston",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "History",
             "Judaism",
@@ -57,7 +79,21 @@
                 "role": "Editor"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Jerusalem And Rome: The Writings Of Josephus",
+                "work_contributors": [
+                    {
+                        "name": "Flavius Josephus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Nahum N. Glatzer",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "History",
             "Judaism",
@@ -82,7 +118,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Islam",
+                "work_contributors": [
+                    {
+                        "name": "Alfred Guillaume",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "History",
             "Islam"
@@ -106,7 +152,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The Captive Mind",
+                "work_contributors": [
+                    {
+                        "name": "Czeslaw Milosz",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Secular",
             "Communism",
@@ -139,7 +195,21 @@
                 "role": "Editor"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Documents of the Christian Church",
+                "work_contributors": [
+                    {
+                        "name": "Henry Bettenson",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Chris Maunder",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Protestantism",
@@ -164,7 +234,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Survival in Auschwitz",
+                "work_contributors": [
+                    {
+                        "name": "Primo Levi",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Judaism",
             "History",
@@ -189,7 +269,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Models of the Church",
+                "work_contributors": [
+                    {
+                        "name": "Avery Dulles",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Ecclesiology",
             "Theology",
@@ -221,7 +311,21 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Anthropology",
+                "work_contributors": [
+                    {
+                        "name": "Samuel Rapport",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Helen Wright",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Anthropology",
             "Culture",
@@ -254,7 +358,25 @@
                 "role": "Editor"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Women and Theology: The 1994 Annual Publication of the College Theology Society",
+                "work_contributors": [
+                    {
+                        "name": "Mary Ann Hinsdale",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Mary Ann Hinsdale",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Phyllis H. Kaminski",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Feminist Theology",
@@ -283,7 +405,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Cosmos: The World and the Glory of God",
+                "work_contributors": [
+                    {
+                        "name": "Louis Bouyer",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "Catholicism",
@@ -312,7 +444,21 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The Holy Spirit in the Mediaeval Church : a Study of Christian Teaching Concerning the Holy Spirit and His Place in the Trinity, From the Post-patristic Age to the Counter-Reformation",
+                "work_contributors": [
+                    {
+                        "name": "Watkin-Jones",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Howard",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Protestantism",
             "Methodism",
@@ -344,7 +490,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -375,7 +531,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -406,7 +572,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -437,7 +613,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -467,7 +653,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -498,7 +694,17 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -522,7 +728,12 @@
         "item": {},
         "series": {},
         "publication_contributors": [],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The Fathers Of The Greek Church",
+                "work_contributors": []
+            }
+        ],
         "categories": [
             "Catholicism",
             "Eastern Orthodox",
@@ -554,7 +765,21 @@
                 "role": "Author"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "On Free Choice of the Will (Hackett Classics)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine of Hippo",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Thomas Williams",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -599,7 +824,21 @@
                 "role": "Translator"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Confessions",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "John Ryan",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "History",
@@ -649,7 +888,21 @@
                 "role": "Preface"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "The Sayings of the Desert Fathers: The Alphabetical Collection",
+                "work_contributors": [
+                    {
+                        "name": "Benedicta Ward",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Metropolitan Anthony",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Theology",
             "History",
@@ -690,7 +943,21 @@
                 "role": "Preface"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Zohar: The Book of Enlightenment (Classics of Western Spirituality) (Classics of Western Spirituality (Paperback)) (English and Aramaic Edition)",
+                "work_contributors": [
+                    {
+                        "name": "Daniel Chanan Matt",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Arthur Green",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Judaism",
             "Theology",
@@ -727,7 +994,25 @@
                 "role": "Translator"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Origen: An Exhortation to Martyrdom, Prayer, and Selected Works",
+                "work_contributors": [
+                    {
+                        "name": "Origen",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Hans Urs von Balthasar",
+                        "role": "Foreword"
+                    },
+                    {
+                        "name": "Rowan A. Greer",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Eastern Orthodox",
@@ -771,7 +1056,25 @@
                 "role": "Translator"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Gregory Palamas: The Triads (Classics of Western Spirituality)",
+                "work_contributors": [
+                    {
+                        "name": "Gregory Palamas",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "John Meyendorff",
+                        "role": "Introduction"
+                    },
+                    {
+                        "name": "Nicholas Gendle",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholic",
             "Eastern Orthodox",
@@ -812,7 +1115,25 @@
                 "role": "Translator"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "John Climacus: The Ladder of Divine Ascent (Classics of Western Spirituality (Paperback))",
+                "work_contributors": [
+                    {
+                        "name": "John Climacus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Colm Luibheid",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Norman Russell",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",
@@ -891,7 +1212,33 @@
                 "role": "Preface"
             }
         ],
-        "works": [],
+        "works": [
+            {
+                "work_name": "Hildegard of Bingen: Scivias (Classics of Western Spirituality (Paperback))",
+                "work_contributors": [
+                    {
+                        "name": "Hildegard of Bingen",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Barbara Newman",
+                        "role": "Introduction"
+                    },
+                    {
+                        "name": "Mother Columba Hart",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Jane Bishop",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Caroline Walker Bynum",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
         "categories": [
             "Catholicism",
             "Theology",

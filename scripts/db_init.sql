@@ -5,6 +5,8 @@
 * DESC: Initialize the book collection database
 *============================================================*/
 
+SET CLIENT_ENCODING TO 'UTF8';
+
 -- Exists views, functions, and other things that might depend on tables
 DROP FUNCTION IF EXISTS insert_publication;
 DROP FUNCTION IF EXISTS insert_item;

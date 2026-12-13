@@ -30,6 +30,7 @@ def create_export(file_path: Path):
 # Gets a JSON's data from a given file
 def get_json(file_path: Path) -> dict:
     with open(file_path, "r", encoding="utf-8") as file:
+        
         data = json.load(file)
         return data
 
@@ -156,6 +157,16 @@ def generate_json_table(data: dict) -> dict:
             work_record = {
                 "work_name": work["work_name"],
                 "work_contributors": work["work_contributors"]
+            }
+
+            if work_record not in item_tables["works"]:
+                item_tables["works"].append(work_record)
+
+        # If no works were added, then the publication is the work itself
+        if not item_tables.get("works"):
+            work_record = {
+                "work_name": item_tables.get("publication").get("media_name"),
+                "work_contributors": item_tables.get("publication_contributors")
             }
 
             if work_record not in item_tables["works"]:
