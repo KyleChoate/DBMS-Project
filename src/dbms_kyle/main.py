@@ -24,7 +24,7 @@ def parse_args() -> argparse.Namespace:
         "--contributor_match",
         "-cm",
         type=str,
-        default="lenient",
+        default="balanced",
         choices=["lenient", "balanced", "strict"],
         help=(
             "Matches a contributor's name to existing persons "

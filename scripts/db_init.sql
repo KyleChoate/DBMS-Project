@@ -167,7 +167,7 @@ CREATE TABLE publication_contributor
     publication_id                  INT     NOT NULL,
     person_id                       INT     NOT NULL,
     role                            TEXT    NOT NULL,
-    PRIMARY KEY (publication_contributor_name, publication_id, person_id),
+    PRIMARY KEY (publication_contributor_name, publication_id, person_id, role),
     FOREIGN KEY (publication_id) REFERENCES publication(publication_id),
     FOREIGN KEY (person_id) REFERENCES person(person_id)
 );
@@ -179,7 +179,7 @@ CREATE TABLE work_contributor
     work_id                 INT     NOT NULL,
     person_id               INT     NOT NULL,
     role                    VARCHAR NOT NULL,
-    PRIMARY KEY (work_contributor_name, work_id, person_id),
+    PRIMARY KEY (work_contributor_name, work_id, person_id, role),
     FOREIGN KEY (work_id) REFERENCES work(work_id),
     FOREIGN KEY (person_id) REFERENCES person(person_id)
 );

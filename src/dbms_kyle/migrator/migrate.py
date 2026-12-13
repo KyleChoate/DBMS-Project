@@ -29,11 +29,14 @@ def create_script(file_path: Path):
 # Inserts a thing into a DB
 def insert_to_db(data: dict)->None:
     with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
-        with cn.cursor() as cur: 
+        # with cn.cursor() as cur: 
+        #     # Iterate through each item and insert something
+        #     for item in data.values():
+        #         migrate_item(item, cur)
+        for item in data.values():
             # Iterate through each item and insert something
-            for item in data.values():
+            with cn.cursor() as cur: 
                 migrate_item(item, cur)
-
 
 def migrate_item(item: dict, cur):
     publication_data = scan_publication(item)
@@ -51,10 +54,8 @@ def migrate_item(item: dict, cur):
         volume = series_schema["volume"]
         series_id = insert.series(series_name, cur)
         insert.installment(publication_id, series_id, volume, cur)
-    print("SERIES PASSED")
 
     contributor_match = args.contributor_match
-    print("PASSED MATCH CHECK")
     publication_contributors = scan_publication_contributors(item)
     insert.contributors(
         article_type="publication",
@@ -178,9 +179,13 @@ if __name__ == "__main__":
         "--contributor_match",
         "-cm",
         type=str,
-        default="naive",
-        choices=["naive", "picky", "none"],  # Optional: restricts valid inputs and auto-generates help text
-        help="Attempts to match a contributor's name based on frequency of when other persons are named it",
+        default="balanced",
+        choices=["lenient", "balanced", "strict"],
+        help=(
+            "Matches a contributor's name to existing persons "
+            "based on how closely it matches with existing names "
+            "a person is attributed with (default: lenient)"
+        )
     )
 
     args = parser.parse_args()

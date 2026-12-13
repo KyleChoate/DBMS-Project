@@ -73,12 +73,9 @@ def person(
     cur.execute(s, input)
     person_id = cur.fetchone()[0] # returns person_id
 
-    # Update the materialized view 
-    s = """
-        REFRESH MATERIALIZED VIEW person_names
-    """
-    
-    cur.execute(s)
+    print(
+        f"Added {primary_name} with ID#{person_id}"
+    )
     return person_id
 
 
@@ -107,7 +104,7 @@ def contributor(
 
     # Helper Functions
     def attribute_existing_person(person_id)->None:
-        s = f"call insert_{article_type}_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
+        s = f"CALL insert_{article_type}_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
         input = [contributor_name, article_id, person_id, role]
         cur.execute(s, input)
 
@@ -158,3 +155,9 @@ def contributor(
     # Else, insert a new person
     else:
         attribute_new_person()
+
+    # Update the materialized view 
+    s = """
+        REFRESH MATERIALIZED VIEW person_names
+    """
+    cur.execute(s)
