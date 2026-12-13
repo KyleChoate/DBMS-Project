@@ -34,6 +34,7 @@ def run_sql_file(file_path: str) -> None:
             print(f"Successfully executed {relative_path}")
     except Exception as e:  # noqa: BLE001
         print(f"Error executing {relative_path}: {e}")
+        raise
 
 def main(target_path: Path):
 

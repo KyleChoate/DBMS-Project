@@ -35,16 +35,15 @@ def insert(item: dict, cur):
         publication_data = scan_publication(item)
         publication_id = insert_publication(publication_data, cur)
 
-def insert_publication(publication_data: dict, cur) -> int:
-    s = """
-        SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
-    """
-    input = list(publication_data.values()) # Must convert dictionary to tuple
-    print(input)
-    cur.execute(s, input)
-    return cur.fetchone()[0]
+        item_id = insert_item(publication_id, cur)
+
+        works = scan_works(item)
+        work_ids = insert_works(works, cur)
+        insert_prints(publication_id, work_ids, cur)
 
 
+
+# Scans read the JSON to prepare an insert
 def scan_publication(item: dict)->dict:
     publisher_schema = {
         "media_name": None,
@@ -62,6 +61,63 @@ def scan_publication(item: dict)->dict:
         publisher_schema[key] = value
     return publisher_schema
 
+def scan_works(item: dict) -> list[dict]:
+    work_schema = {
+        "work_name": None,
+        "description": None
+    }
+    works_list = []
+
+    for work in item.get("works"):
+        tmp = work_schema.copy()
+        for key, value in work.items():
+            if key in tmp:
+                tmp[key] = value
+        works_list.append(tmp)
+
+    return works_list
+
+
+
+# Inserts add to the SQL database
+
+def insert_publication(publication_data: dict, cur) -> int:
+    s = """
+        SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
+    """
+    input = [*publication_data.values()]
+    cur.execute(s, input)
+    return cur.fetchone()[0] # returns publication_id
+
+
+def insert_item(publication_id: dict, cur) -> int:
+    s = """
+        SELECT insert_item (%s)
+    """
+    input = [publication_id]
+    cur.execute(s, input)
+    return cur.fetchone()[0] # returns item_id
+
+def insert_works(work_list: list, cur) -> list:
+    work_ids = []
+    for work_data in work_list:
+        s = """
+            SELECT insert_work(%s, %s)
+        """
+        input = [*work_data.values()] # I must convert dictionary to tuple
+        cur.execute(s, input)
+        work_ids.append(cur.fetchone()[0]) # add work_id to work_ids
+    return work_ids
+
+def insert_prints(publication_id, work_list: list, cur) -> bool:
+    for work_id in work_list:
+        s = """
+            CALL insert_print(%s, %s)
+        """
+        input = [publication_id, work_id] # I must convert dictionary to tuple
+        cur.execute(s, input)
+    return True # returns true on success
+
 
 
 
@@ -76,8 +132,6 @@ def get_json(file_path: Path) -> dict:
 def main(target_path: Path):
 
     import_path = data_dir / "finalize" / target_path
-
-    print(import_path)
 
     if not import_path.exists():
         print(f"Error: '{target_path}' does not exist.", file=sys.stderr)
@@ -105,7 +159,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "input_path",
         type=Path,
-        help="Path to the input file or folder",
+        help="Path to the input file or folder"
     )
 
     args = parser.parse_args()

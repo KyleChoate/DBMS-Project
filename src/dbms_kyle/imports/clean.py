@@ -154,6 +154,8 @@ def parse_publication(publication):
             text,
             flags=re.IGNORECASE
         )
+        # Remove non-numeric chars, like "1st" -> "1"
+        edition = re.sub(r'\D', '', edition) 
 
     # Removes page counts
     text = re.sub(

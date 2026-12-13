@@ -22,6 +22,9 @@ DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
 DROP FUNCTION IF EXISTS insert_publication;
+DROP FUNCTION IF EXISTS insert_item;
+DROP FUNCTION IF EXISTS insert_work;
+DROP PROCEDURE IF EXISTS insert_print;
 
 CREATE TABLE publication
 (
@@ -226,4 +229,65 @@ AS $$
         page_count
     )
     RETURNING publication_id;
+$$;
+
+CREATE FUNCTION insert_item
+(
+    publication_id  INT
+)
+RETURNS INT
+LANGUAGE SQL
+AS $$
+    INSERT INTO item
+    (
+        publication_id
+    )
+    VALUES
+    (
+        publication_id
+    )
+    RETURNING item_id;
+$$;
+
+-- work
+CREATE FUNCTION insert_work
+(
+    work_name       TEXT,
+    description     TEXT
+)
+RETURNS INT
+LANGUAGE SQL
+AS $$
+    INSERT INTO work
+    (
+        work_name,
+        description
+    )
+    VALUES
+    (
+        work_name,
+        description
+    )
+    RETURNING work_id;
+$$;
+
+
+-- print
+CREATE PROCEDURE insert_print
+(
+    publication_id  INT,
+    work_id         INT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO print
+    (
+        publication_id,
+        work_id
+    )
+    VALUES
+    (
+        publication_id,
+        work_id
+    )
 $$;
