@@ -64,7 +64,7 @@ def migrate_item(item: dict, cur):
         work_name, description = scan_work(work)
         work_id = insert.work(work_name, description, cur)
         # Connect work to the collection
-        insert.print(publication_id, work_id, cur)
+        insert.iprint(publication_id, work_id, cur)
         # Insert the contributors
         work_contributors = scan_work_contributors(work)
         insert.contributors(
@@ -75,8 +75,12 @@ def migrate_item(item: dict, cur):
                 cur=cur
             )
         # Insert the categories
-        categories = scan_categories(work)
-
+        categories_list = scan_categories(item)
+        if categories_list:
+            insert.categories(
+                    category_list=categories_list, 
+                    cur=cur
+                )
 
 # Scans read the JSON to prepare an insert
 def scan_publication(item: dict)->dict:
@@ -143,16 +147,17 @@ def scan_contributor(credit: dict)->tuple[str, str]:
 
 # Receives a {{"category_name": str, "description": str},{...}} schema and turns it to a list of (str,str) tuples
 def scan_categories(item: dict) -> list[tuple[str, str]]:
-    category_list = []
-    for credit in item.get("categories"):
-        contribution = scan_contributor(credit)
-        category_list.append(contribution)
-    return category_list
+    if item.get("categories"):
+        category_list = []
+        for category_name in item.get("categories"):
+            contribution = scan_category(category_name)
+            category_list.append(contribution)
+        return category_list
+    return None
 
-def scan_category(credit: dict)->tuple[str, str]:
-    name = credit.get("category_name")
-    description = credit.get("description")
-    return (name, description)
+def scan_category(category_name: str)->tuple[str, str]:
+    description = None
+    return (category_name, description)
 
 
 

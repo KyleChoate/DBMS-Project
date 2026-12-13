@@ -21,7 +21,7 @@ def prints(publication_id, work_list: list, cur):
     for work_id in work_list:
         print(publication_id, work_id, cur)
 
-def print(publication_id: int, work_id: int, cur):
+def iprint(publication_id: int, work_id: int, cur):
     s = """
         CALL insert_print(%s, %s)
     """
@@ -171,3 +171,46 @@ def work(
     input = [work_name, description] # Convert to list
     cur.execute(s, input)
     return cur.fetchone()[0] # return work_id
+
+
+
+# Inserts a list of categories
+def categories(
+        category_list: list[tuple[str, str]], 
+        cur) -> list:
+    category_ids = []
+    for category_name, description in category_list:
+        category_id = category(category_name,description, cur)
+        category_ids.append(category_id)
+    return category_ids
+
+# Inserts a singular category
+def category(
+        category_name: str,
+        description: str,
+        cur) -> str:
+
+    def insert_category():
+        s = """
+            SELECT insert_category(%s, %s)
+        """
+        input = [category_name, description] # Convert to list
+        cur.execute(s, input)
+        return cur.fetchone()[0] # return category_name
+
+    #
+    #
+    # Actual function starts here
+    s = """
+        SELECT fetch_category(%s)
+    """
+    input = [category_name] # Convert to list
+    cur.execute(s, input)
+    result = cur.fetchone()
+    # If category already exists, leave it alone and return its name
+    if result[0]:
+        return result[0]
+    # Else make a new one
+    else: 
+        return insert_category()
+    
