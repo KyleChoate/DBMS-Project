@@ -1,12 +1,40 @@
 # Inserts add to the SQL database
 
-def publication(publication_data: dict, cur) -> int:
+def publication(
+        media_name: int,
+        isbn: str,
+        publisher_name: str,
+        publisher_city: str,
+        edition: int,
+        publishing_year: int,
+        primary_language: str,
+        media_type: str,
+        page_count: int,
+        cur) -> int:
+
+    def insert_publication()->int:
+        s = """
+            SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
+        """
+        input = [media_name, isbn, publisher_name, 
+                 publisher_city, edition, publishing_year, 
+                 primary_language, media_type, page_count] # Convert to list
+        cur.execute(s, input)
+        result = cur.fetchone()[0] # returns publication_id
+        return result 
+    # 
+    #
+    # The actual function
     s = """
-        SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
+        SELECT get_publication(%s, %s::TEXT)
     """
-    input = [*publication_data.values()] # Convert to list
+    input = [isbn, media_type] # Convert to list
     cur.execute(s, input)
-    return cur.fetchone()[0] # returns publication_id
+    result = cur.fetchone()[0]
+    if result is not None:
+        return result
+    else:
+        return insert_publication()
 
 
 def item(publication_id: int, cur) -> int:
@@ -93,7 +121,13 @@ def contributor(
 
     # Helper Functions
     def attribute_existing_person(person_id)->None:
-        s = f"CALL insert_{article_type}_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
+        # article_type is used to define a
+        # this can
+        s = ""
+        if article_type == "work":
+            s = "CALL insert_work_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
+        if article_type == "publication":
+            s = "CALL insert_publication_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
         input = [contributor_name, article_id, person_id, role]
         cur.execute(s, input)
 

@@ -22,6 +22,7 @@ DROP PROCEDURE IF EXISTS insert_publication_contributor;
 DROP FUNCTION IF EXISTS insert_person;
 DROP FUNCTION IF EXISTS insert_category;
 DROP FUNCTION IF EXISTS fetch_category;
+DROP FUNCTION IF EXISTS get_publication;
 
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
@@ -62,14 +63,15 @@ CREATE TABLE publication
 (
     publication_id      INT         GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
     media_name          TEXT        NOT NULL,
-    isbn                VARCHAR(13) UNIQUE, -- Store no hyphens in ISBN. Some books pre-date ISBN. ISBN 10/13 both supported
+    isbn                VARCHAR(13), -- Store no hyphens in ISBN. Some books pre-date ISBN. ISBN 10/13 both supported
     media_type          TEXT,
     publisher_name      TEXT,
     publishing_year     INT,
     edition             INT,
     publisher_city      TEXT,
     primary_language    TEXT,
-    page_count          INT
+    page_count          INT,
+    UNIQUE (isbn, media_type)
 );
 
 CREATE TABLE item
@@ -570,4 +572,23 @@ AS $$
     WHERE word_similarity(category_name, searched_category_name) >= match_percent
     ORDER BY word_similarity(category_name, searched_category_name) DESC
     LIMIT 1;
+$$;
+
+
+/*
+Used to check if a publication with the same ISBN exists
+This assumes that all publications share the same ISBN
+*/
+CREATE FUNCTION get_publication
+(
+    searched_isbn       VARCHAR(13),
+    searched_media_type TEXT
+)
+RETURNS INT
+LANGUAGE SQL
+AS $$
+    SELECT publication_id
+    FROM publication
+    WHERE isbn = searched_isbn
+        AND media_type = searched_media_type
 $$;

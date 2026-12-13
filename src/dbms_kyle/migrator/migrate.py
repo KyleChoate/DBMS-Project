@@ -36,7 +36,18 @@ def insert_to_db(data: dict)->None:
 
 def migrate_item(item: dict, cur):
     publication_data = scan_publication(item)
-    publication_id = insert.publication(publication_data, cur)
+    publication_id = insert.publication(
+        publication_data.get("media_name"),
+        publication_data.get("isbn"),
+        publication_data.get("publisher_name"),
+        publication_data.get("publisher_city"),
+        publication_data.get("edition"),
+        publication_data.get("publishing_date"),
+        publication_data.get("primary_language"),
+        publication_data.get("media_type"),
+        publication_data.get("page_count"),
+        cur
+    )
 
     item_id = insert.item(publication_id, cur)  # noqa: F841
 
