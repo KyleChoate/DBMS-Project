@@ -2,6 +2,8 @@
 import argparse
 import json
 import sys
+import psycopg as pg
+from db_config import DB_CONFIG
 from pathlib import Path
 
 importer_dir = Path(__file__).resolve().parent
@@ -25,28 +27,55 @@ def create_script(file_path: Path):
     insert_to_db(data)
 
 
+# Inserts a thing into a DB
+def insert_to_db(data: dict)->None:
+    with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
+        # Iterate through each item and insert something
+        for item in data.values():
+            with pg.cursor() as cur: #
+                publication_data = scan_publication(item)
+                publication_id = insert_publication(publication_data, cur)
+    
 
-def insert_to_db(data: dict) -> None:
-    for item, attributes in data.items():
 
-        publisher_schema = {
-            "media_name": None,
-            "isbn": None,
-            "publisher_name": None,
-            "publisher_city": None,
-            "edition": None,
-            "publishing_date": None,
-            "primary_language": None,
-            "media_type": None,
-            "page_count": None,
-        }
 
-        publication_info = attributes["publication"]
+def insert_publication(publication_data: dict, cur)->int:
+    s = """
+    CALL insert_publication (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+    """
+    cur.execute(s, 
+        [
+            publication_data["media_name"],
+            publication_data["isbn"],
+            publication_data["publisher_name"],
+            publication_data["publisher_city"],
+            publication_data["edition"],
+            publication_data["publishing_date"],
+            publication_data["primary_language"],
+            publication_data["media_type"],
+            publication_data["page_count"],
+        ]
+        )
+    return cur.fetchone()[0]
 
-        for key, value in publication_info.items():
-            publisher_schema[key] = value
+def scan_publication(item: dict)->dict:
+    publisher_schema = {
+        "media_name": None,
+        "isbn": None,
+        "publisher_name": None,
+        "publisher_city": None,
+        "edition": None,
+        "publishing_date": None,
+        "primary_language": None,
+        "media_type": None,
+        "page_count": None,
+    }
+    publication_info = item["publication"]
+    for key, value in publication_info.items():
+        publisher_schema[key] = value
+    return publisher_schema
 
-        
+
 
 
 # Gets a JSON's data from a given file
