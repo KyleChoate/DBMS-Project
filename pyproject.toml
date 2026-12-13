@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbms-kyle"
+version = "0.0.1"
+description = "Book collection database manager"
+
+[tool.setuptools.packages.find]
+where = ["src"]

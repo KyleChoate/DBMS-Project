@@ -5,7 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-importer_dir = Path(__file__).resolve().parent
+importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
 
 # Cleans a JSON to only include the data necessary for inserting items
@@ -70,10 +70,10 @@ def format_json(data: dict) -> str:
                     # edition
                     tmp = parse_publication(value)
                     pub_name = tmp['publisher_name']
-                    pub_city = tmp['publishing_city']
+                    pub_city = tmp['publisher_city']
                     edition = tmp['edition']
                     if pub_name: attribute['publisher_name'] = pub_name
-                    if pub_city: attribute['publishing_city'] = pub_city
+                    if pub_city: attribute['publisher_city'] = pub_city
                     if edition: attribute['edition'] = edition
                 case "originalisbn":
                     attribute["isbn"] = value
@@ -94,7 +94,7 @@ def format_json(data: dict) -> str:
         if attribute:
             result[item_id] = attribute
 
-    formatted_output = json.dumps(result, indent=4)
+    formatted_output = json.dumps(result, indent=4, ensure_ascii=False)
     return formatted_output
 
 
@@ -125,7 +125,7 @@ def parse_publication(publication):
     if not publication:
         return {
             "publisher_name": None,
-            "publishing_city": None,
+            "publisher_city": None,
             "edition": None
         }
 
@@ -154,6 +154,8 @@ def parse_publication(publication):
             text,
             flags=re.IGNORECASE
         )
+        # Remove non-numeric chars, like "1st" -> "1"
+        edition = re.sub(r'\D', '', edition) 
 
     # Removes page counts
     text = re.sub(
@@ -174,18 +176,19 @@ def parse_publication(publication):
 
     return {
         "publisher_name": publisher or None,
-        "publishing_city": city or None,
+        "publisher_city": city or None,
         "edition": edition or None
     }
 
 
 
 
-def main(target_path: Path):
+def main(args: argparse.Namespace):
+    target_path = args.path
+
+    print("***CLEANING JSON***")
 
     import_path = data_dir / "librarything" / target_path
-
-    print(import_path)
 
     if not import_path.exists():
         print(f"Error: '{target_path}' does not exist.", file=sys.stderr)

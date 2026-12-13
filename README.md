@@ -8,15 +8,40 @@
 python -m venv .venv
 ```
 
-2.) Download requirements
+2.) Install the Project
 ```BASH
-pip install -r requirements.txt
+python -m pip install -e . 
 ```
 
 ## Running the Program
 
-Run this command
+### Basic Command
 ```BASH
-python src/main.py
+python -m dbms_kyle.main
 ```
 
+#### Command Flags
+
+| Long Option | Short Option | Default | Description |
+| :- | :- | :- | :- |
+| `--mode` | `-m` | `default` | Determines the mode to perform. `run` will open the main menu. `import` will import specified JSONs into the database |
+| --path | -p | `.` | The file or directory path to perform a task |
+
+### Import LibraryThing JSON
+
+All existing data uses publically accessible information from a [LibraryThing](https://www.librarything.com/catalog/JP2_Gonzaga) database, which catalogs books at the Catholic Studies House. 
+
+Portions of the collection have been extracted as a JSON, and a Python program reformats it then inserts it into the database. 
+
+To convert JSONs, do:
+```BASH
+python -m dbms_kyle.main -m import -p <file/folder>
+```
+**Note: The path starts inside `/data/librarything/`
+
+Some data has been modified and adjusted to accomodate the needs of this project
+
+## Connecting to the DB
+```BASH
+psql -U kchoate -h cps-postgresql.gonzaga.edu -d kchoate_db 
+```

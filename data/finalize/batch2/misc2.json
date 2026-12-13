@@ -1,0 +1,1263 @@
+{
+    "315517061": {
+        "publication": {
+            "media_name": "Josephus Complete Works",
+            "isbn": "0785214275",
+            "publisher_name": "Nelson Reference & Electronic Pub",
+            "publishing_date": "1998",
+            "primary_language": "English",
+            "media_type": "Hardcover",
+            "page_count": "1200"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Flavius Josephus",
+                "role": "Author"
+            },
+            {
+                "name": "J. I. Packer",
+                "role": "Editor"
+            },
+            {
+                "name": "Merrill C. Tenney",
+                "role": "Editor"
+            },
+            {
+                "name": "William A. M. Whiston",
+                "role": "Translator"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Josephus Complete Works",
+                "work_contributors": [
+                    {
+                        "name": "Flavius Josephus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "J. I. Packer",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Merrill C. Tenney",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "William A. M. Whiston",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "History",
+            "Judaism",
+            "Josephus"
+        ]
+    },
+    "315517217": {
+        "publication": {
+            "media_name": "Jerusalem And Rome: The Writings Of Josephus",
+            "isbn": "1258135531",
+            "publisher_name": "Literary Licensing, LLC",
+            "publishing_date": "2011",
+            "primary_language": "English",
+            "media_type": "Paperback"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Flavius Josephus",
+                "role": "Author"
+            },
+            {
+                "name": "Nahum N. Glatzer",
+                "role": "Editor"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Jerusalem And Rome: The Writings Of Josephus",
+                "work_contributors": [
+                    {
+                        "name": "Flavius Josephus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Nahum N. Glatzer",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "History",
+            "Judaism",
+            "Josephus"
+        ]
+    },
+    "315517357": {
+        "publication": {
+            "media_name": "Islam",
+            "isbn": "0140203117",
+            "publisher_name": "Penguin Books",
+            "publishing_date": "1954",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "224"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Alfred Guillaume",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Islam",
+                "work_contributors": [
+                    {
+                        "name": "Alfred Guillaume",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "History",
+            "Islam"
+        ]
+    },
+    "315518436": {
+        "publication": {
+            "media_name": "The Captive Mind",
+            "isbn": "0679728562",
+            "publisher_name": "Vintage",
+            "publishing_date": "1990",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "272"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Czeslaw Milosz",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "The Captive Mind",
+                "work_contributors": [
+                    {
+                        "name": "Czeslaw Milosz",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Secular",
+            "Communism",
+            "Contemporary",
+            "Philosophy",
+            "Catholicism",
+            "Poland"
+        ]
+    },
+    "315518688": {
+        "publication": {
+            "media_name": "Documents of the Christian Church",
+            "isbn": "0192880713",
+            "publisher_name": "Oxford University Press",
+            "edition": "3",
+            "publishing_date": "1999",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "496"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Henry Bettenson",
+                "role": "Editor"
+            },
+            {
+                "name": "Chris Maunder",
+                "role": "Editor"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Documents of the Christian Church",
+                "work_contributors": [
+                    {
+                        "name": "Henry Bettenson",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Chris Maunder",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Protestantism",
+            "Theology"
+        ]
+    },
+    "315519102": {
+        "publication": {
+            "media_name": "Survival in Auschwitz",
+            "isbn": "0684826801",
+            "publisher_name": "Simon & Schuster",
+            "publishing_date": "1958",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "187"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Primo Levi",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Survival in Auschwitz",
+                "work_contributors": [
+                    {
+                        "name": "Primo Levi",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Judaism",
+            "History",
+            "The Holocaust"
+        ]
+    },
+    "315519227": {
+        "publication": {
+            "media_name": "Models of the Church",
+            "isbn": "0385133685",
+            "publisher_name": "Image / Doubleday",
+            "publishing_date": "2002",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "288"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Avery Dulles",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Models of the Church",
+                "work_contributors": [
+                    {
+                        "name": "Avery Dulles",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Ecclesiology",
+            "Theology",
+            "Catholicism",
+            "Church History",
+            "The Church",
+            "Eschatology",
+            "Sacraments",
+            "Unity"
+        ]
+    },
+    "315519405": {
+        "publication": {
+            "media_name": "Anthropology",
+            "publisher_name": "Washington Square Press Inc",
+            "publishing_date": "1968",
+            "primary_language": "English",
+            "media_type": "Paperback"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Samuel Rapport",
+                "role": "Author"
+            },
+            {
+                "name": "Helen Wright",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Anthropology",
+                "work_contributors": [
+                    {
+                        "name": "Samuel Rapport",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Helen Wright",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Anthropology",
+            "Culture",
+            "History"
+        ]
+    },
+    "315519881": {
+        "publication": {
+            "media_name": "Women and Theology: The 1994 Annual Publication of the College Theology Society",
+            "isbn": "1570750351",
+            "publisher_name": "Orbis Books",
+            "edition": "40",
+            "publishing_date": "1995",
+            "primary_language": "English",
+            "media_type": "Paperback"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Mary Ann Hinsdale",
+                "role": "Author"
+            },
+            {
+                "name": "Mary Ann Hinsdale",
+                "role": "Editor"
+            },
+            {
+                "name": "Phyllis H. Kaminski",
+                "role": "Editor"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Women and Theology: The 1994 Annual Publication of the College Theology Society",
+                "work_contributors": [
+                    {
+                        "name": "Mary Ann Hinsdale",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Mary Ann Hinsdale",
+                        "role": "Editor"
+                    },
+                    {
+                        "name": "Phyllis H. Kaminski",
+                        "role": "Editor"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Feminist Theology",
+            "Contemporary",
+            "Ecclesiology",
+            "History",
+            "Culture"
+        ]
+    },
+    "315520041": {
+        "publication": {
+            "media_name": "Cosmos: The World and the Glory of God",
+            "isbn": "0932506666",
+            "publisher_name": "St. Bede's Press",
+            "edition": "1",
+            "publishing_date": "1988",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "274"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Louis Bouyer",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Cosmos: The World and the Glory of God",
+                "work_contributors": [
+                    {
+                        "name": "Louis Bouyer",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Theology",
+            "Catholicism",
+            "Philosophy",
+            "History",
+            "Contemporary"
+        ]
+    },
+    "315520173": {
+        "publication": {
+            "media_name": "The Holy Spirit in the Mediaeval Church : a Study of Christian Teaching Concerning the Holy Spirit and His Place in the Trinity, From the Post-patristic Age to the Counter-Reformation",
+            "publisher_name": "HardPress Publishing",
+            "publishing_date": "2014",
+            "primary_language": "English",
+            "media_type": "Ebook"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Watkin-Jones",
+                "role": "Author"
+            },
+            {
+                "name": "Howard",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "The Holy Spirit in the Mediaeval Church : a Study of Christian Teaching Concerning the Holy Spirit and His Place in the Trinity, From the Post-patristic Age to the Counter-Reformation",
+                "work_contributors": [
+                    {
+                        "name": "Watkin-Jones",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Howard",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Protestantism",
+            "Methodism",
+            "Holy Spirit",
+            "Theology",
+            "History",
+            "Contemporary",
+            "Medieval",
+            "Martin Luther",
+            "Scholasticism",
+            "St. Thomas Aquinas"
+        ]
+    },
+    "315581946": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565481267",
+            "publisher_name": "New City Press",
+            "publishing_date": "2000",
+            "primary_language": "English",
+            "media_type": "Hardcover",
+            "page_count": "462"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582060": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565481461",
+            "publisher_name": "New City Press",
+            "publishing_date": "2000",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "464"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582465": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565481550",
+            "publisher_name": "New City Press",
+            "publishing_date": "2001",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "520"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582493": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565481666",
+            "publisher_name": "New City Press",
+            "publishing_date": "2002",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "536"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582513": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565481968",
+            "publisher_name": "New City Press",
+            "publishing_date": "2003",
+            "primary_language": "English",
+            "media_type": "Paperback"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582522": {
+        "publication": {
+            "media_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "isbn": "1565482107",
+            "publisher_name": "New City Press",
+            "publishing_date": "2004",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "536"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Psalms",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "St. Augustine",
+            "Prayer",
+            "Old Testament"
+        ]
+    },
+    "315582835": {
+        "publication": {
+            "media_name": "The Fathers Of The Greek Church",
+            "isbn": "9332861420",
+            "publisher_name": "Isha Books",
+            "primary_language": "English",
+            "media_type": "Hardcover"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [],
+        "works": [
+            {
+                "work_name": "The Fathers Of The Greek Church",
+                "work_contributors": []
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Eastern Orthodox",
+            "History",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church"
+        ]
+    },
+    "315585060": {
+        "publication": {
+            "media_name": "On Free Choice of the Will (Hackett Classics)",
+            "isbn": "0872201880",
+            "publisher_name": "Hackett Publishing Company, Inc",
+            "publishing_date": "1993",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "192"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine of Hippo",
+                "role": "Unknown"
+            },
+            {
+                "name": "Thomas Williams",
+                "role": "Author"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "On Free Choice of the Will (Hackett Classics)",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine of Hippo",
+                        "role": "Unknown"
+                    },
+                    {
+                        "name": "Thomas Williams",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Philosophy",
+            "Eschatology",
+            "Baptism",
+            "Infant Baptism",
+            "Free Will",
+            "The Problem of Evil",
+            "Creation",
+            "Justice",
+            "Happiness",
+            "Soteriology",
+            "Metaphysics",
+            "Logic",
+            "Platonism",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "Sin"
+        ]
+    },
+    "315587072": {
+        "publication": {
+            "media_name": "Confessions",
+            "isbn": "0-385-02955-1",
+            "publisher_name": "Image Books",
+            "publishing_date": "1960",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "448"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Saint Augustine",
+                "role": "Author"
+            },
+            {
+                "name": "John Ryan",
+                "role": "Translator"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Confessions",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "John Ryan",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Theology",
+            "History",
+            "Original Sin",
+            "Baptism",
+            "Trinity",
+            "Teleology",
+            "Eucharist",
+            "Sacraments",
+            "Metaphysics",
+            "Truth",
+            "Church Fathers",
+            "Doctors of the Church",
+            "Early Church",
+            "Manichaeism",
+            "Astrology",
+            "Autobiography",
+            "Time",
+            "Eschatology",
+            "Soteriology",
+            "Ecclesiology",
+            "Conversion",
+            "Creation",
+            "Sin",
+            "Desire for God"
+        ]
+    },
+    "315587434": {
+        "publication": {
+            "media_name": "The Sayings of the Desert Fathers: The Alphabetical Collection",
+            "isbn": "0879079592",
+            "publisher_name": "Liturgical Press",
+            "publishing_date": "1984",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "269"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Benedicta Ward",
+                "role": "Translator"
+            },
+            {
+                "name": "Metropolitan Anthony",
+                "role": "Preface"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "The Sayings of the Desert Fathers: The Alphabetical Collection",
+                "work_contributors": [
+                    {
+                        "name": "Benedicta Ward",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Metropolitan Anthony",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Theology",
+            "History",
+            "Church Fathers",
+            "Monastics",
+            "Mystics",
+            "Early Church",
+            "Wisdom",
+            "Prayer",
+            "Asceticism",
+            "Fasting",
+            "Peace",
+            "Repentance",
+            "Spirituality",
+            "Egypt"
+        ]
+    },
+    "315587825": {
+        "publication": {
+            "media_name": "Zohar: The Book of Enlightenment (Classics of Western Spirituality) (Classics of Western Spirituality (Paperback)) (English and Aramaic Edition)",
+            "isbn": "0809123878",
+            "publisher_name": "Paulist Press",
+            "edition": "11",
+            "publishing_date": "1983",
+            "primary_language": "Aramaic",
+            "media_type": "Paperback",
+            "page_count": "336"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Daniel Chanan Matt",
+                "role": "Translator"
+            },
+            {
+                "name": "Arthur Green",
+                "role": "Preface"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Zohar: The Book of Enlightenment (Classics of Western Spirituality) (Classics of Western Spirituality (Paperback)) (English and Aramaic Edition)",
+                "work_contributors": [
+                    {
+                        "name": "Daniel Chanan Matt",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Arthur Green",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Judaism",
+            "Theology",
+            "Philosophy",
+            "Faith",
+            "Medieval",
+            "Mystics",
+            "Spain"
+        ]
+    },
+    "315588034": {
+        "publication": {
+            "media_name": "Origen: An Exhortation to Martyrdom, Prayer, and Selected Works",
+            "isbn": "0809121980",
+            "publisher_name": "Paulist Press",
+            "publishing_date": "1979",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "293"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Origen",
+                "role": "Author"
+            },
+            {
+                "name": "Hans Urs von Balthasar",
+                "role": "Foreword"
+            },
+            {
+                "name": "Rowan A. Greer",
+                "role": "Translator"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Origen: An Exhortation to Martyrdom, Prayer, and Selected Works",
+                "work_contributors": [
+                    {
+                        "name": "Origen",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Hans Urs von Balthasar",
+                        "role": "Foreword"
+                    },
+                    {
+                        "name": "Rowan A. Greer",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Eastern Orthodox",
+            "Theology",
+            "Philosophy",
+            "Martyrdom",
+            "Prayer",
+            "An Exhortation to Martyrdom",
+            "On Prayer",
+            "On First Principles",
+            "Commentary on the Song of Songs",
+            "Homily XXVII on Numbers",
+            "Controversial",
+            "Early Church",
+            "Old Testament"
+        ]
+    },
+    "315588386": {
+        "publication": {
+            "media_name": "Gregory Palamas: The Triads (Classics of Western Spirituality)",
+            "isbn": "0809124475",
+            "publisher_name": "Paulist Press",
+            "publishing_date": "1982",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "192"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Gregory Palamas",
+                "role": "Author"
+            },
+            {
+                "name": "John Meyendorff",
+                "role": "Introduction"
+            },
+            {
+                "name": "Nicholas Gendle",
+                "role": "Translator"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Gregory Palamas: The Triads (Classics of Western Spirituality)",
+                "work_contributors": [
+                    {
+                        "name": "Gregory Palamas",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "John Meyendorff",
+                        "role": "Introduction"
+                    },
+                    {
+                        "name": "Nicholas Gendle",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholic",
+            "Eastern Orthodox",
+            "Theology",
+            "Philosophy",
+            "Apophatic Theology",
+            "Christology",
+            "Trinity",
+            "Essence / Substance",
+            "Hesychasm",
+            "Medieval",
+            "St. Gregory Palamas"
+        ]
+    },
+    "315590436": {
+        "publication": {
+            "media_name": "John Climacus: The Ladder of Divine Ascent (Classics of Western Spirituality (Paperback))",
+            "isbn": "9780809123308",
+            "publisher_name": "Paulist Press",
+            "publishing_date": "1988",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "336"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "John Climacus",
+                "role": "Author"
+            },
+            {
+                "name": "Colm Luibheid",
+                "role": "Translator"
+            },
+            {
+                "name": "Norman Russell",
+                "role": "Translator"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "John Climacus: The Ladder of Divine Ascent (Classics of Western Spirituality (Paperback))",
+                "work_contributors": [
+                    {
+                        "name": "John Climacus",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Colm Luibheid",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Norman Russell",
+                        "role": "Translator"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "On Renunciation of Life",
+            "On Detachment",
+            "On Exile",
+            "On Obedience",
+            "On Penitence",
+            "On Mourning",
+            "On Placidity and Meekness",
+            "On Malice",
+            "On Talkativeness and Silence",
+            "On Falsehood",
+            "On Despondency",
+            "On Gluttony",
+            "On Chastity",
+            "On Avarice",
+            "On Poverty",
+            "On Insensitivity",
+            "On Sleep Prayer And the Singing In Church of Psalms",
+            "On Alertness",
+            "On Unmanly Fears",
+            "On Vainglory",
+            "On Pride",
+            "On Meekness Simplicity Guilelessness and Wickedness",
+            "On Humility",
+            "On Discernment",
+            "On Stillness",
+            "On Prayer",
+            "On Dispassion",
+            "On Faith Hope and Love",
+            "Church Fathers",
+            "Medieval",
+            "Sin",
+            "Spirituality",
+            "Monastics",
+            "Mystics",
+            "Asceticism",
+            "Prayer",
+            "St. John Climacus",
+            "Despair",
+            "Desire"
+        ]
+    },
+    "315761885": {
+        "publication": {
+            "media_name": "Hildegard of Bingen: Scivias (Classics of Western Spirituality (Paperback))",
+            "isbn": "0809131307",
+            "publisher_name": "Paulist Press",
+            "publishing_date": "1990",
+            "primary_language": "English",
+            "media_type": "Paperback",
+            "page_count": "576"
+        },
+        "item": {},
+        "series": {},
+        "publication_contributors": [
+            {
+                "name": "Hildegard of Bingen",
+                "role": "Author"
+            },
+            {
+                "name": "Barbara Newman",
+                "role": "Introduction"
+            },
+            {
+                "name": "Mother Columba Hart",
+                "role": "Translator"
+            },
+            {
+                "name": "Jane Bishop",
+                "role": "Translator"
+            },
+            {
+                "name": "Caroline Walker Bynum",
+                "role": "Preface"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "Hildegard of Bingen: Scivias (Classics of Western Spirituality (Paperback))",
+                "work_contributors": [
+                    {
+                        "name": "Hildegard of Bingen",
+                        "role": "Author"
+                    },
+                    {
+                        "name": "Barbara Newman",
+                        "role": "Introduction"
+                    },
+                    {
+                        "name": "Mother Columba Hart",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Jane Bishop",
+                        "role": "Translator"
+                    },
+                    {
+                        "name": "Caroline Walker Bynum",
+                        "role": "Preface"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Catholicism",
+            "Theology",
+            "Creation",
+            "The Fall",
+            "Satan",
+            "Souls",
+            "Beauty",
+            "Soteriology",
+            "Trinity",
+            "Ecclesiology",
+            "Eschatology",
+            "Sacraments",
+            "Mystics",
+            "Eucharist",
+            "Doctors of the Church",
+            "Medieval",
+            "Visions",
+            "St. Hildegard of Bingen"
+        ]
+    }
+}
