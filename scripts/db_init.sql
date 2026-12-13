@@ -1,8 +1,8 @@
 /*============================================================
 * NAME: Kyle Choate
-* ASSIGN: Project, Part 3
+* ASSIGN: Project (final)
 * COURSE: CPSC 321, Fall 2026
-* DESC: Implement the book collection database
+* DESC: Initialize the book collection database
 *============================================================*/
 
 -- Clears existing tables
@@ -21,7 +21,7 @@ DROP TABLE IF EXISTS account;
 DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
-DROP PROCEDURE IF EXISTS insert_publication;
+DROP FUNCTION IF EXISTS insert_publication;
 
 CREATE TABLE publication
 (
@@ -30,7 +30,7 @@ CREATE TABLE publication
     isbn                VARCHAR(13) UNIQUE, -- Store no hyphens in ISBN. Some books pre-date ISBN. ISBN 10/13 both supported
     media_type          TEXT,
     publisher_name      TEXT,
-    publishing_date     DATE,
+    publishing_year     INT,
     edition             INT,
     publisher_city      TEXT,
     primary_language    TEXT,
@@ -188,15 +188,15 @@ This is so messy but it works
 */
 CREATE FUNCTION insert_publication
 (
-    in_media_name          TEXT,
-    in_isbn                VARCHAR(13),
-    in_publisher_name      TEXT,
-    in_publisher_city      TEXT,
-    in_edition             INT,
-    in_publishing_date     DATE,
-    in_primary_language    TEXT,
-    in_media_type          TEXT,
-    in_page_count          INT
+    media_name          TEXT,
+    isbn                VARCHAR(13),
+    publisher_name      TEXT,
+    publisher_city      TEXT,
+    edition             INT,
+    publishing_year     INT,
+    primary_language    TEXT,
+    media_type          TEXT,
+    page_count          INT
 )
 RETURNS INT
 LANGUAGE SQL
@@ -208,22 +208,22 @@ AS $$
         publisher_name,
         publisher_city,
         edition,
-        publishing_date,
+        publishing_year,
         primary_language,
         media_type,
         page_count
     )
     VALUES
     (
-        in_media_name,
-        in_isbn,
-        in_publisher_name,
-        in_publisher_city,
-        in_edition,
-        in_publishing_date,
-        in_primary_language,
-        in_media_type,
-        in_page_count
+        media_name,
+        isbn,
+        publisher_name,
+        publisher_city,
+        edition,
+        publishing_year,
+        primary_language,
+        media_type,
+        page_count
     )
     RETURNING publication_id;
 $$;

@@ -18,7 +18,7 @@ scripts_dir = importer_dir.parent.parent / "scripts"
 # This is an intermediate step used to help with creating the insert statements
 def run_sql_file(file_path: str) -> None:
     # The output directory
-    relative_path = file_path.relative_to(scripts_dir / "clean")
+    relative_path = file_path.relative_to(scripts_dir)
 
     try:
         with pg.connect(**DB_CONFIG) as cn:
@@ -26,8 +26,11 @@ def run_sql_file(file_path: str) -> None:
                 with open(file_path, "r", encoding="utf-8") as f:
                     sql_script = f.read()
                 cur.execute(sql_script)
-                for row in cur.fetchall():
-                    print(row)
+                if cur.description is not None:
+                    for row in cur.fetchall():
+                        print(row)
+                else:
+                    print(f"Executed successfully: {cur.statusmessage}")
             print(f"Successfully executed {relative_path}")
     except Exception as e:  # noqa: BLE001
         print(f"Error executing {relative_path}: {e}")

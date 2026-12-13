@@ -35,13 +35,14 @@ def insert(item: dict, cur):
         publication_data = scan_publication(item)
         publication_id = insert_publication(publication_data, cur)
 
-def insert_publication(publication_data: dict, cur)->int:
+def insert_publication(publication_data: dict, cur) -> int:
     s = """
-    SELECT insert_publication (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+        SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
     """
-    cur.execute(s, publication_data.values())
+    input = list(publication_data.values()) # Must convert dictionary to tuple
+    print(input)
+    cur.execute(s, input)
     return cur.fetchone()[0]
-
 
 
 def scan_publication(item: dict)->dict:
