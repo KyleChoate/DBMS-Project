@@ -2,24 +2,19 @@
 import argparse
 import json
 import sys
-import psycopg as pg
-from db_config import DB_CONFIG
 from pathlib import Path
 
-importer_dir = Path(__file__).resolve().parent
+import psycopg as pg
+
+from dbms_kyle.db_config import DB_CONFIG
+
+importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
-scripts_dir = importer_dir.parent.parent / "scripts"
 
 # Generate a path to store the new JSONs. Name of the folder is the JSON's filename
 # Creates a JSON in the table for each table I have in the DB
 # This is an intermediate step used to help with creating the insert statements
 def create_script(file_path: Path):
-    # The output directory
-    relative_path = file_path.relative_to(data_dir / "finalize")
-    output_path = scripts_dir / "inserts" / relative_path
-    output_path = output_path.with_suffix(".sql") # Change from JSON to SQL
-    print(output_path)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
 
     # Get data from JSON and then generate insert statements using that data
     # Note that inserts are actually calls to stored procedures
@@ -30,33 +25,24 @@ def create_script(file_path: Path):
 # Inserts a thing into a DB
 def insert_to_db(data: dict)->None:
     with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
-        # Iterate through each item and insert something
-        for item in data.values():
-            with pg.cursor() as cur: #
-                publication_data = scan_publication(item)
-                publication_id = insert_publication(publication_data, cur)
-    
+        with cn.cursor() as cur: 
+            # Iterate through each item and insert something
+            for item in data.values():
+                insert(item, cur)
 
 
+def insert(item: dict, cur):
+        publication_data = scan_publication(item)
+        publication_id = insert_publication(publication_data, cur)
 
 def insert_publication(publication_data: dict, cur)->int:
     s = """
-    CALL insert_publication (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+    SELECT insert_publication (%s, %s, %s, %s, %s, %s, %s, %s, %s)
     """
-    cur.execute(s, 
-        [
-            publication_data["media_name"],
-            publication_data["isbn"],
-            publication_data["publisher_name"],
-            publication_data["publisher_city"],
-            publication_data["edition"],
-            publication_data["publishing_date"],
-            publication_data["primary_language"],
-            publication_data["media_type"],
-            publication_data["page_count"],
-        ]
-        )
+    cur.execute(s, publication_data.values())
     return cur.fetchone()[0]
+
+
 
 def scan_publication(item: dict)->dict:
     publisher_schema = {

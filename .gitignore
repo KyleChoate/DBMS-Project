@@ -18,6 +18,7 @@ db_config.py
 *.env
 # Added
 *.code-workspace
+*.egg-info/
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs

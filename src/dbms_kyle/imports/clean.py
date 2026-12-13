@@ -5,7 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-importer_dir = Path(__file__).resolve().parent
+importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
 
 # Cleans a JSON to only include the data necessary for inserting items

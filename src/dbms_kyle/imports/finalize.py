@@ -4,7 +4,7 @@ import json
 import sys
 from pathlib import Path
 
-importer_dir = Path(__file__).resolve().parent
+importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
 
 # Generate a path to store the new JSONs. Name of the folder is the JSON's filename

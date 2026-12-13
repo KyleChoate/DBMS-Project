@@ -8,9 +8,9 @@
 python -m venv .venv
 ```
 
-2.) Download requirements
+2.) Install the Project
 ```BASH
-pip install -r requirements.txt
+python -m pip install -e . 
 ```
 
 ## Running the Program
