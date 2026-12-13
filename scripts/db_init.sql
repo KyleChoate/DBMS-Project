@@ -26,6 +26,7 @@ DROP FUNCTION IF EXISTS insert_item;
 DROP FUNCTION IF EXISTS insert_work;
 DROP PROCEDURE IF EXISTS insert_print;
 DROP FUNCTION IF EXISTS insert_series;
+DROP PROCEDURE IF EXISTS insert_installment;
 
 CREATE TABLE publication
 (
@@ -311,3 +312,27 @@ AS $$
     )
     RETURNING series_id;
 $$;
+
+-- installment
+CREATE PROCEDURE insert_installment
+(
+    publication_id  INT,
+    series_id       INT,
+    volume          INT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO installment
+    (
+        publication_id,
+        series_id,
+        volume
+    )
+    VALUES
+    (
+        publication_id,
+        series_id,
+        volume
+    )
+$$;
+

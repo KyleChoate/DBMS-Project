@@ -47,7 +47,7 @@ def insert(item: dict, cur):
         series_name = series_schema["series_name"]
         volume = series_schema["volume"]
         series_id = insert_series(series_name, cur)
-        print("Inserted series #" + str(series_id))
+        insert_installment(publication_id, series_id, volume, cur)
 
 
 
@@ -103,7 +103,7 @@ def insert_publication(publication_data: dict, cur) -> int:
     s = """
         SELECT insert_publication(%s, %s, %s, %s, %s, %s, %s, %s, %s)
     """
-    input = [*publication_data.values()]
+    input = [*publication_data.values()] # Convert to list
     cur.execute(s, input)
     return cur.fetchone()[0] # returns publication_id
 
@@ -122,7 +122,7 @@ def insert_works(work_list: list, cur) -> list:
         s = """
             SELECT insert_work(%s, %s)
         """
-        input = [*work_data.values()] # I must convert dictionary to tuple
+        input = [*work_data.values()] # Convert to list
         cur.execute(s, input)
         work_ids.append(cur.fetchone()[0]) # add work_id to work_ids
     return work_ids
@@ -132,7 +132,7 @@ def insert_prints(publication_id, work_list: list, cur) -> bool:
         s = """
             CALL insert_print(%s, %s)
         """
-        input = [publication_id, work_id] # I must convert dictionary to tuple
+        input = [publication_id, work_id] 
         cur.execute(s, input)
     return True # returns true on success
 
@@ -151,6 +151,16 @@ def insert_series(series_name: dict, cur) -> int:
         return cur.fetchone()[0] # returns newly made series_id
     else:
         return series_num[0]# returns already existing series_id
+
+def insert_installment(publication_id, series_id, volume: list, cur) -> bool:
+    s = """
+        CALL insert_installment(%s, %s, %s)
+    """
+    input = [publication_id, series_id, volume]
+    cur.execute(s, input)
+    return True # returns true on success
+
+
 
 
 # Gets a JSON's data from a given file
