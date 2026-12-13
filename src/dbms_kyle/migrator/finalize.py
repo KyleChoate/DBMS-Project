@@ -14,7 +14,6 @@ def create_export(file_path: Path):
     # The output directory
     relative_path = file_path.relative_to(data_dir / "clean")
     output_path = data_dir / "finalize" / relative_path
-    print(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
     data = get_json(file_path)
@@ -100,9 +99,6 @@ def generate_json_table(data: dict) -> dict:
                 case "tags_list":
                     tags = value
 
-        title = item_tables["publication"]["media_name"]
-        print(title)
-
         # 2. Read tags
         # Tags in the format author: work_name are individual works.
         # All other tags are general categories.
@@ -125,7 +121,6 @@ def generate_json_table(data: dict) -> dict:
         work_authors = set()
 
         for work in work_tags:
-            print(author_name)
             work_contributors = []
 
             for author in authors:
@@ -140,7 +135,6 @@ def generate_json_table(data: dict) -> dict:
 
             work["work_contributors"] = work_contributors
 
-        print("About to add contributors")
         # 4. Add contributors who are not assigned to individual works
         for author in authors:
             if author:

@@ -175,7 +175,7 @@ def main(parsed_args: argparse.Namespace):
     args = parsed_args
     target_path = args.path
 
-    print("***IMPORTING JSON***")
+    print("***MIGRATING JSON***")
 
     import_path = data_dir / "finalize" / target_path
 
