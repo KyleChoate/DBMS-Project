@@ -300,6 +300,11 @@
     "lf": "Gilligan, Thomas F.",
     "fl": "Thomas F. Gilligan",
     "role": "Translator"
+  },
+  {
+    "lf": "Saint Augustine",
+    "fl": "Saint Augustine",
+    "role": "Author"
   }],
   "tags": ["Saint Augustine: The Happy Life",
   "Saint Augustine: Answer to Skeptics",
@@ -605,6 +610,11 @@
     "lf": "Parsons, Wilfrid",
     "fl": "Wilfrid Parsons",
     "role": "Author"
+  },
+  {
+    "lf": "Saint Augustine",
+    "fl": "Saint Augustine",
+    "role": "Author"
   }],
   "tags": [
   "Donatism",
@@ -713,7 +723,7 @@
   "authors": [{
     "lf": "Saint Augustine",
     "fl": "Saint Augustine",
-    "role": "Translator"
+    "role": "Author"
   }],
   "tags": [
   "Saint Augustine: Letters",
@@ -1038,8 +1048,8 @@
   "secondaryauthor": "Griffin, William",
   "secondaryauthorroles": "Editor",
   "authors": [{
-    "lf": "Saint Augustine.",
-    "fl": "Saint Augustine.",
+    "lf": "Saint Augustine",
+    "fl": "Saint Augustine",
     "role": "Author"
   },
   {
@@ -1845,8 +1855,8 @@
     "role": "Author"
   },
   {
-    "lf": "Pontius of Carthage",
-    "fl": "Pontius of Carthage",
+    "lf": "Paulinus of Milan",
+    "fl": "Paulinus of Milan",
     "role": "Author"
   },
   {
@@ -3519,8 +3529,8 @@
     "role": "Author"
   },
   {
-    "lf": "Saint Propsper of Aquitaine",
-    "fl": "Saint Propsper of Aquitaine",
+    "lf": "Saint Prosper of Aquitaine",
+    "fl": "Saint Prosper of Aquitaine",
     "role": "Author"
   }],
   "tags": [
@@ -3538,7 +3548,7 @@
   "Saint Martin of Tours: The Second Dialogue",
   "Saint Martin of Tours: The Third Dialogue",
   "Saint Vincent of Lerins: The Commonitories",
-  "Saint Propser of Aquitaine: Grace and Free Will",
+  "Saint Prosper of Aquitaine: Grace and Free Will",
   "Theology"],
   "tagidA": [42625324,
   42625326,

@@ -260,19 +260,39 @@
         "works": [
             {
                 "work_name": "The Happy Life",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Answer to Skeptics",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Divine Providence and the Problem of Evil",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Soliloquies",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             }
         ],
         "categories": [
@@ -416,7 +436,12 @@
         "works": [
             {
                 "work_name": "Letters",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             }
         ],
         "categories": [
@@ -444,7 +469,7 @@
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
-                        "role": "Translator"
+                        "role": "Author"
                     }
                 ]
             }
@@ -574,10 +599,6 @@
         },
         "publication_contributors": [
             {
-                "name": "Saint Augustine.",
-                "role": "Author"
-            },
-            {
                 "name": "William Griffin",
                 "role": "Editor"
             }
@@ -585,39 +606,84 @@
         "works": [
             {
                 "work_name": "Sermon for the Feast of the Nativity",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for New Year's Day",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Epiphany",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Lenten Season",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Recent Converts",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Vigil of Easter",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for Easter Sunday",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Easter Season",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Sermon for the Feast of the Ascension",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
             }
         ],
         "categories": [
@@ -1074,7 +1140,12 @@
             },
             {
                 "work_name": "Life of St. Ambrose",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Paulinus of Milan",
+                        "role": "Author"
+                    }
+                ]
             },
             {
                 "work_name": "Life of St. Augustine",
@@ -2266,10 +2337,6 @@
             {
                 "name": "Roy J. Deferrari",
                 "role": "Editor"
-            },
-            {
-                "name": "Saint Propsper of Aquitaine",
-                "role": "Author"
             }
         ],
         "works": [
@@ -2401,7 +2468,12 @@
             },
             {
                 "work_name": "Grace and Free Will",
-                "work_contributors": []
+                "work_contributors": [
+                    {
+                        "name": "Saint Prosper of Aquitaine",
+                        "role": "Author"
+                    }
+                ]
             }
         ],
         "categories": [

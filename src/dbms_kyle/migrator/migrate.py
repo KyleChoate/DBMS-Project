@@ -58,19 +58,24 @@ def migrate_item(item: dict, cur):
         cur=cur
     )
 
-    work_list = scan_works(item)
-    for work in work_list:
-        work_id = insert.work(work, None, cur)
+    # work_list = scan_works(item)
+    # Iterate through each work and do inserts
+    for work in item.get("works"):
+        work_name, description = scan_work(work)
+        work_id = insert.work(work_name, description, cur)
+        # Connect work to the collection
         insert.print(publication_id, work_id, cur)
-
-    # work_contributors = scan_work_contributors(item)
-    # insert.works(
-    #     article_type="work",
-    #     article_id=publication_id, 
-    #     contributors=publication_contributors,
-    #     match=match, 
-    #     cur=cur
-    # )
+        # Insert the contributors
+        work_contributors = scan_work_contributors(work)
+        insert.contributors(
+                article_type="work",
+                article_id=work_id, 
+                contributors=work_contributors,
+                match=match, 
+                cur=cur
+            )
+        # Insert the categories
+        categories = scan_categories(work)
 
 
 # Scans read the JSON to prepare an insert
@@ -94,11 +99,14 @@ def scan_publication(item: dict)->dict:
 def scan_works(item: dict) -> list[tuple[str, str]]:
     works_list = []
     for work in item.get("works"):
-        name = work.get("work_name")
-        role = work.get("description")
-        works_list.append((name, role))
+        tmp = scan_work(work)
+        works_list.append(tmp)
     return works_list
 
+def scan_work(work: dict) -> tuple[str, str]:
+    name = work.get("work_name")
+    description = work.get("description")
+    return (name, description)
 
 def scan_series(item: dict)->dict:
     series_schema = {
@@ -111,23 +119,40 @@ def scan_series(item: dict)->dict:
     return series_schema
 
 
-# Receives a {{"name": str, "role": str}} schema and turns it to a list of (str,str) tuples
+# Receives a {{"name": str, "role": str},{...}} schema and turns it to a list of (str,str) tuples
 def scan_publication_contributors(item: dict) -> list[tuple[str, str]]:
     contributors_list = []
-    for work in item.get("publication_contributors"):
-        name = work.get("name")
-        role = work.get("role")
-        contributors_list.append((name, role))
+    for credit in item.get("publication_contributors"):
+        contribution = scan_contributor(credit)
+        contributors_list.append(contribution)
     return contributors_list
 
-# Receives a {{"name": str, "role": str}} schema and turns it to a list of (str,str) tuples
+# Receives a {{"name": str, "role": str},{...}} schema and turns it to a list of (str,str) tuples
 def scan_work_contributors(item: dict) -> list[tuple[str, str]]:
     contributors_list = []
-    for work in item.get("work_contributors"):
-        name = work.get("name")
-        role = work.get("role")
-        contributors_list.append((name, role))
+    for credit in item.get("work_contributors"):
+        contribution = scan_contributor(credit)
+        contributors_list.append(contribution)
     return contributors_list
+
+def scan_contributor(credit: dict)->tuple[str, str]:
+    name = credit.get("name")
+    role = credit.get("role")
+    return (name, role)
+
+
+# Receives a {{"category_name": str, "description": str},{...}} schema and turns it to a list of (str,str) tuples
+def scan_categories(item: dict) -> list[tuple[str, str]]:
+    category_list = []
+    for credit in item.get("categories"):
+        contribution = scan_contributor(credit)
+        category_list.append(contribution)
+    return category_list
+
+def scan_category(credit: dict)->tuple[str, str]:
+    name = credit.get("category_name")
+    description = credit.get("description")
+    return (name, description)
 
 
 
