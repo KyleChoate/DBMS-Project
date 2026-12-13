@@ -12,6 +12,9 @@ from dbms_kyle.helpers import insert
 importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
 
+# Globally accessible arguments
+args = None
+
 # Generate a path to store the new JSONs. Name of the folder is the JSON's filename
 # Creates a JSON in the table for each table I have in the DB
 # This is an intermediate step used to help with creating the insert statements
@@ -29,11 +32,10 @@ def insert_to_db(data: dict)->None:
         with cn.cursor() as cur: 
             # Iterate through each item and insert something
             for item in data.values():
-                insert(item, cur)
+                migrate_item(item, cur)
 
 
-def insert(item: dict, cur):
-        
+def migrate_item(item: dict, cur):
     publication_data = scan_publication(item)
     publication_id = insert.publication(publication_data, cur)
 
@@ -49,9 +51,18 @@ def insert(item: dict, cur):
         volume = series_schema["volume"]
         series_id = insert.series(series_name, cur)
         insert.installment(publication_id, series_id, volume, cur)
+    print("SERIES PASSED")
 
     contributor_match = args.contributor_match
-    # publication_contributor_list = scan_publication_contributors(publication_id, item, cur)
+    print("PASSED MATCH CHECK")
+    publication_contributors = scan_publication_contributors(item)
+    insert.contributors(
+        article_type="publication",
+        article_id=publication_id, 
+        contributors=publication_contributors,
+        match=contributor_match, 
+        cur=cur
+    )
 
 
 
@@ -89,6 +100,7 @@ def scan_works(item: dict) -> list[dict]:
 
     return works_list
 
+
 def scan_series(item: dict)->dict:
     series_schema = {
         "series": None,
@@ -99,20 +111,14 @@ def scan_series(item: dict)->dict:
         series_schema[key] = value
     return series_schema
 
-def scan_publication_contributors(item: dict)->dict:
-    contributor_schema = {
-        "name": None,
-        "role": None
-    }
+
+# Receives a {{"name": str, "role": str}} schema and turns it to a list of (str,str) tuples
+def scan_publication_contributors(item: dict) -> list[tuple[str, str]]:
     contributors_list = []
-
-    for work in item.get("works"):
-        tmp = contributor_schema.copy()
-        for key, value in work.items():
-            if key in tmp:
-                tmp[key] = value
-        contributors_list.append(tmp)
-
+    for work in item.get("publication_contributors"):
+        name = work.get("name")
+        role = work.get("role")
+        contributors_list.append((name, role))
     return contributors_list
 
 
@@ -128,7 +134,9 @@ def get_json(file_path: Path) -> dict:
 
 
 
-def main(args: argparse.Namespace):
+def main(parsed_args: argparse.Namespace):
+    global args
+    args = parsed_args
     target_path = args.path
 
     print("***IMPORTING JSON***")
@@ -159,9 +167,11 @@ if __name__ == "__main__":
     )
     
     parser.add_argument(
-        "input_path",
+        "--path",
+        "-p",
         type=Path,
-        help="Path to the input file or folder"
+        default=".",
+        help="Path to the input file or folder (default: .)"
     )
 
     parser.add_argument(
@@ -174,4 +184,4 @@ if __name__ == "__main__":
     )
 
     args = parser.parse_args()
-    main(args.input_path)
+    main(args)

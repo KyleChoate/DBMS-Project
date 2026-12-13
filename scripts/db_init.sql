@@ -257,12 +257,12 @@ RETURNS TABLE (
 LANGUAGE SQL
 AS $$
     SELECT  person_id,
-            MAX(word_similarity(name, input_name)) AS similarity,
+            MAX(word_similarity(name, input_name)) AS similarity
 
     FROM person_names
     WHERE word_similarity(name, input_name) >= match_percent
     GROUP BY person_id
-    ORDER BY similarity DESC, SUM(attribution_count) DESC
+    ORDER BY similarity DESC, SUM(word_similarity(name, input_name)) DESC
     LIMIT limit_num;
 $$;
 

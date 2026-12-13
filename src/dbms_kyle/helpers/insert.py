@@ -74,8 +74,29 @@ def person(
     cur.execute(s, input)
 
 
+# Inserts a list of contributors for a given article (either a work or publication)
+# contributors is a list of tuples: (contributor_name, role)
+def contributors(
+        article_type: str,
+        article_id: int, 
+        contributors: list[tuple[str, str]],
+        match: str, 
+        cur
+    )->None:
+    for contributor_name, role in contributors:
+        contributor(article_type, article_id, contributor_name, role, match, cur)
 
-def contributors(type: str, match: str, article_id: int, contributors: list, cur)->None:
+
+# Inserts a singular contributor
+def contributor(
+        article_type: str, 
+        article_id: int, 
+        contributor_name: str, 
+        role: str, 
+        match: str, 
+        cur
+    )->None:
+
     # Helper Functions
 
     def attribute_existing_person(name:str, id: int, person_id: int, role: str, cur)->None:
@@ -88,39 +109,43 @@ def contributors(type: str, match: str, article_id: int, contributors: list, cur
     #
     #
     # Actual code for the function
-    if type not in ("publication", "work"):
-        raise ValueError("type of contributor must")
-    # For each contributor a publication has, insert
-    for contributor in contributors:
-        name = contributor.get("name")
-        role = contributor.get("role")
 
-        # Check if person with a similar name already exists, which is 
-        # plausible. If a contributor already exists, then the name will be
-        # matched (or not) to an existing person depending on the match arg
+    # Makes sure contributor_r
+    if article_type not in ("publication", "work"):
+        raise ValueError(
+            f"type of contributor is wrong\n"
+            f"Expected: \"publication\" or \"work\"\n"
+            f"Actual: \"{article_type}\""
+        )
 
-        # Initialize parameters for person query
-        contributor_match_options = {
-            "lenient": (0.5, 1),
-            "balanced": (0.75, 1),
-            "strict": (1.0, 1),
-        }
-        min_percent, limit_num = contributor_match_options[match]
-        # Run the actual search person query
-        s = """
-            SELECT *
-            FROM top_people_match_on_name (%s, %s, %s)
-        """
-        input = [name, min_percent, limit_num]
-        cur.execute(s, input)
-        result = cur.fetchone()
+    # Check if person with a similar name already exists, which is 
+    # plausible. If a contributor already exists, then the name will be
+    # matched (or not) to an existing person depending on the match arg
 
-        # If there exists a matching person, then use top match id
-        if result:
-            person_id, _similarity = result
-            attribute_existing_person(name, id, person_id, role, cur)
-            
-        # Else, insert a new person
-        else:
-            attribute_new_person(name, id, person_id, role, cur)
+    # Initialize parameters for person query
+    contributor_match_options = {
+        "lenient": (0.5, 1),
+        "balanced": (0.75, 1),
+        "strict": (1.0, 1),
+    }
+    min_percent, limit_num = contributor_match_options[match]
+    # Run the actual search person query
+    # Kept getting error so had to add explicit type casts
+    # I think it is because REAL vs DOUBLE PRECISION
+    s = """
+        SELECT *
+        FROM top_people_match_on_name (%s::TEXT, %s::REAL, %s::INT)
+    """
+    input = [contributor_name, min_percent, limit_num]
+    cur.execute(s, input)
+    result = cur.fetchone()
+
+    # If there exists a matching person, then use top match id
+    if result:
+        person_id, _similarity = result
+        attribute_existing_person(contributor_name, id, person_id, role, cur)
+        
+    # Else, insert a new person
+    else:
+        attribute_new_person(contributor_name, id, person_id, role, cur)
 
