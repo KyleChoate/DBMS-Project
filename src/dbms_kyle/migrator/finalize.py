@@ -143,14 +143,19 @@ def generate_json_table(data: dict) -> dict:
         print("About to add contributors")
         # 4. Add contributors who are not assigned to individual works
         for author in authors:
-            if author["fl"] not in work_authors:
-                contributor = {
-                    "name": author["fl"],
-                    "role": author["role"]
-                }
+            if author:
+                author_name = author.get("fl")
+                author_role = author.get("role")
+                if not author_role:
+                    author_role = "Unknown"
+                if author["fl"] not in work_authors:
+                    contributor = {
+                        "name": author_name,
+                        "role": author_role
+                    }
 
-                if contributor not in item_tables["publication_contributors"]:
-                    item_tables["publication_contributors"].append(contributor)
+                    if contributor not in item_tables["publication_contributors"]:
+                        item_tables["publication_contributors"].append(contributor)
 
         # 5. Insert works
         for work in work_tags:
