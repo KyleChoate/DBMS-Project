@@ -1064,7 +1064,7 @@
   "secondaryauthorroles": "Joint Author.",
   "authors": [{
     "lf": "Kretzmann, O. P.",
-    "fl": "O. P. Kretzmann"
+    "fl": "Kretzmann"
   },
   {
     "lf": "Oldsen, A. C.",
@@ -2061,15 +2061,16 @@
   "title": "The Historia pontificalis of John of Salisbury",
   "sortcharacter": "5",
   "public": "true",
-  "primaryauthor": "John, of Salisbury, Bishop of Chartres",
+  "primaryauthor": "John of Salisbury",
   "secondaryauthor": "Chibnall, Marjorie",
   "authors": [{
-    "lf": "John, of Salisbury, Bishop of Chartres",
-    "fl": "of Salisbury John, Bishop of Chartres"
+    "lf": "John of Salisbury",
+    "fl": "John of Salisbury"
   },
   {
     "lf": "Chibnall, Marjorie",
-    "fl": "Marjorie Chibnall"
+    "fl": "Marjorie Chibnall",
+    "role": "Editor"
   }],
   "tags": ["Catholic",
   "Medieval",
@@ -2213,10 +2214,7 @@
   "public": "true",
   "primaryauthor": "State University of New York at Binghamton., State University of New York at Binghamton)",
   "secondaryauthor": "Roberts, Lawrence D.",
-  "authors": [{
-    "lf": "State University of New York at Binghamton., State University of New York at Binghamton)",
-    "fl": "State University of New York at Binghamton) State University of New York at Binghamton."
-  },
+  "authors": [
   {
     "lf": "Roberts, Lawrence D.",
     "fl": "Lawrence D. Roberts"

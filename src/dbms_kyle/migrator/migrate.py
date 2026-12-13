@@ -87,11 +87,17 @@ def migrate_item(item: dict, cur):
             )
         # Insert the categories
         categories_list = scan_categories(item)
-        if categories_list:
-            insert.categories(
-                    category_list=categories_list, 
-                    cur=cur
-                )
+        if categories_list is not None:
+            for category_name, description in categories_list:
+                category_id = insert.category(
+                        category_name=category_name, 
+                        description=description,
+                        cur=cur,
+                        match=0.8
+                    )
+                # Attach category to work
+                insert.classification(category_id, work_id, cur)
+
 
 # Scans read the JSON to prepare an insert
 def scan_publication(item: dict)->dict:
@@ -204,7 +210,7 @@ def main(parsed_args: argparse.Namespace):
         # Recursively iterate over all files in the directory
         for item in import_path.rglob("*"): # rglob allows recursuon
             if item.is_file():
-                print(f"  - Found file: {item.name}")
+                print(f"  - Migrating file: {item.name}")
                 create_script(item)
 
 

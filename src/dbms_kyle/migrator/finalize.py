@@ -209,7 +209,7 @@ def main(args: argparse.Namespace):
         # Recursively iterate over all files in the directory
         for item in import_path.rglob("*"): # rglob allows recursuon
             if item.is_file():
-                print(f"  - Found file: {item.name}")
+                print(f"  - Reformatting file: {item.name}")
                 create_export(item)
 
 

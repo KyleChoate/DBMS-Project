@@ -47,7 +47,7 @@ def item(publication_id: int, cur) -> int:
 
 def prints(publication_id, work_list: list, cur):
     for work_id in work_list:
-        print(publication_id, work_id, cur)
+        iprint(publication_id, work_id, cur)
 
 def iprint(publication_id: int, work_id: int, cur):
     s = """
@@ -222,7 +222,8 @@ def categories(
 def category(
         category_name: str,
         description: str,
-        cur) -> str:
+        cur,
+        match: float) -> int:
 
     def insert_category():
         s = """
@@ -230,15 +231,16 @@ def category(
         """
         input = [category_name, description] # Convert to list
         cur.execute(s, input)
-        return cur.fetchone()[0] # return category_name
+        result = cur.fetchone()[0] # get category_name
+        return result
 
     #
     #
     # Actual function starts here
     s = """
-        SELECT fetch_category(%s)
+        SELECT fetch_category(%s::TEXT, %s::REAL)
     """
-    input = [category_name] # Convert to list
+    input = [category_name, match] # Convert to list
     cur.execute(s, input)
     result = cur.fetchone()
     # If category already exists, leave it alone and return its name
@@ -247,4 +249,14 @@ def category(
     # Else make a new one
     else: 
         return insert_category()
-    
+
+def classification(
+        category_id: int,
+        work_id: int,
+        cur)->None:
+    s = """
+        CALL insert_classification(%s, %s)
+    """
+    input = [category_id, work_id]
+    cur.execute(s, input)
+

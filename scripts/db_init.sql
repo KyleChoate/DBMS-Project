@@ -23,6 +23,7 @@ DROP FUNCTION IF EXISTS insert_person;
 DROP FUNCTION IF EXISTS insert_category;
 DROP FUNCTION IF EXISTS fetch_category;
 DROP FUNCTION IF EXISTS get_publication;
+DROP PROCEDURE IF EXISTS insert_classification;
 
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
@@ -129,29 +130,29 @@ CREATE TABLE print
 
 CREATE TABLE category
 (
-    category_name TEXT NOT NULL, 
-    description TEXT,
-    PRIMARY KEY (category_name)
+    category_id     INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
+    category_name   TEXT    NOT NULL    UNIQUE, 
+    description     TEXT
 );
 
 
 CREATE TABLE classification
 (
-    category_name   TEXT  NOT NULL, 
-    work_id             INT NOT NULL,
-    PRIMARY KEY (category_name, work_id),
+    category_id INT NOT NULL,
+    work_id     INT NOT NULL,
+    PRIMARY KEY (category_id, work_id),
     FOREIGN KEY (work_id) REFERENCES work(work_id),
-    FOREIGN KEY (category_name) REFERENCES category(category_name)
+    FOREIGN KEY (category_id) REFERENCES category(category_id)
 );
 
 
 CREATE TABLE parent_category
 (
-    parent_name TEXT    NOT NULL, 
-    child_name  TEXT    NOT NULL,
-    PRIMARY KEY (parent_name, child_name),
-    FOREIGN KEY (parent_name) REFERENCES category(category_name),
-    FOREIGN KEY (child_name) REFERENCES category(category_name)
+    parent_id   INT     NOT NULL, 
+    child_id    INT     NOT NULL,
+    PRIMARY KEY (parent_id, child_id),
+    FOREIGN KEY (parent_id) REFERENCES category(category_id),
+    FOREIGN KEY (child_id) REFERENCES category(category_id)
 );
 
 
@@ -229,9 +230,6 @@ in work_contributor
 CREATE MATERIALIZED VIEW person_names AS
 WITH all_attributions AS 
 (
-    SELECT person_id, primary_name AS name
-    FROM person
-    UNION ALL
     SELECT person_id, publication_contributor_name AS name
     FROM publication_contributor
     UNION ALL
@@ -534,7 +532,7 @@ CREATE FUNCTION insert_category
     category_name   TEXT,
     description     TEXT
 )
-RETURNS TEXT
+RETURNS INT
 LANGUAGE SQL
 AS $$
     INSERT INTO category
@@ -547,7 +545,7 @@ AS $$
         category_name,
         description
     )
-    RETURNING category_name;
+    RETURNING category_id;
 $$;
 
 
@@ -564,13 +562,13 @@ CREATE FUNCTION fetch_category
     searched_category_name  TEXT,
     match_percent           REAL DEFAULT 1
 )
-RETURNS TEXT
+RETURNS INT
 LANGUAGE SQL
 AS $$
-    SELECT category_name
+    SELECT category_id
     FROM category
-    WHERE word_similarity(category_name, searched_category_name) >= match_percent
-    ORDER BY word_similarity(category_name, searched_category_name) DESC
+    WHERE similarity(category_name, searched_category_name) >= match_percent
+    ORDER BY similarity(category_name, searched_category_name) DESC
     LIMIT 1;
 $$;
 
@@ -591,4 +589,25 @@ AS $$
     FROM publication
     WHERE isbn = searched_isbn
         AND media_type = searched_media_type
+$$;
+
+
+-- classification
+CREATE PROCEDURE insert_classification
+(
+    category_id INT,
+    work_id     INT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO classification
+    (
+        category_id,
+        work_id
+    )
+    VALUES
+    (
+        category_id,
+        work_id
+    )
 $$;

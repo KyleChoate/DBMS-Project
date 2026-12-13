@@ -18,11 +18,11 @@
                 "role": "Author"
             },
             {
-                "name": "Robert Doran S.J.",
+                "name": "Robert Doran",
                 "role": "Editor"
             },
             {
-                "name": "Frederick Crowe S.J.",
+                "name": "Frederick Crowe",
                 "role": "Editor"
             }
         ],
@@ -35,11 +35,11 @@
                         "role": "Author"
                     },
                     {
-                        "name": "Robert Doran S.J.",
+                        "name": "Robert Doran",
                         "role": "Editor"
                     },
                     {
-                        "name": "Frederick Crowe S.J.",
+                        "name": "Frederick Crowe",
                         "role": "Editor"
                     }
                 ]
@@ -92,11 +92,11 @@
                 "role": "Author"
             },
             {
-                "name": "Robert Doran S.J.",
+                "name": "Robert Doran",
                 "role": "Editor"
             },
             {
-                "name": "Frederick Crowe S.J.",
+                "name": "Frederick Crowe",
                 "role": "Editor"
             }
         ],
@@ -109,11 +109,11 @@
                         "role": "Author"
                     },
                     {
-                        "name": "Robert Doran S.J.",
+                        "name": "Robert Doran",
                         "role": "Editor"
                     },
                     {
-                        "name": "Frederick Crowe S.J.",
+                        "name": "Frederick Crowe",
                         "role": "Editor"
                     }
                 ]
@@ -230,11 +230,11 @@
                 "role": "Editor"
             },
             {
-                "name": "Robert Doran S.J.",
+                "name": "Robert Doran",
                 "role": "Editor"
             },
             {
-                "name": "Frederick Crowe S.J.",
+                "name": "Frederick Crowe",
                 "role": "Editor"
             }
         ],
@@ -251,11 +251,11 @@
                         "role": "Editor"
                     },
                     {
-                        "name": "Robert Doran S.J.",
+                        "name": "Robert Doran",
                         "role": "Editor"
                     },
                     {
-                        "name": "Frederick Crowe S.J.",
+                        "name": "Frederick Crowe",
                         "role": "Editor"
                     }
                 ]
@@ -421,7 +421,7 @@
                 "role": "Editor"
             },
             {
-                "name": "Robert Doran S.J.",
+                "name": "Robert Doran",
                 "role": "Editor"
             }
         ],
@@ -438,7 +438,7 @@
                         "role": "Editor"
                     },
                     {
-                        "name": "Robert Doran S.J.",
+                        "name": "Robert Doran",
                         "role": "Editor"
                     }
                 ]
@@ -891,7 +891,7 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "Flannery O&#039;Connor",
+                "name": "Flannery O'Connor",
                 "role": "Unknown"
             }
         ],
@@ -900,7 +900,7 @@
                 "work_name": "The complete stories",
                 "work_contributors": [
                     {
-                        "name": "Flannery O&#039;Connor",
+                        "name": "Flannery O'Connor",
                         "role": "Unknown"
                     }
                 ]
@@ -922,10 +922,6 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "Orthodox Eastern Church.,",
-                "role": "Unknown"
-            },
-            {
                 "name": "Monachos Theosteriktos",
                 "role": "Unknown"
             },
@@ -939,10 +935,6 @@
                 "work_name": "The service of the small paraklesis, Intercessory prayer, to the most Holy Theotokos = Akolouthia tou mikrou parakletikou kanonos eis ten Hyperagian Theotokon",
                 "work_contributors": [
                     {
-                        "name": "Orthodox Eastern Church.,",
-                        "role": "Unknown"
-                    },
-                    {
                         "name": "Monachos Theosteriktos",
                         "role": "Unknown"
                     },
@@ -954,7 +946,6 @@
             }
         ],
         "categories": [
-            "Eastern Orthodox",
             "Mary",
             "Prayer",
             "Liturgy",
@@ -974,8 +965,8 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "Concilium Legionis Mariae Michael Dempsey",
-                "role": "Author"
+                "name": "Michael Dempsey",
+                "role": "Nihil Obstat"
             }
         ],
         "works": [
@@ -983,8 +974,8 @@
                 "work_name": "Legio Mariae: The Official Handbook of the Legion of Mary",
                 "work_contributors": [
                     {
-                        "name": "Concilium Legionis Mariae Michael Dempsey",
-                        "role": "Author"
+                        "name": "Michael Dempsey",
+                        "role": "Nihil Obstat"
                     }
                 ]
             }

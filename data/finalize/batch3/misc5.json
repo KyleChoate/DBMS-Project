@@ -1082,12 +1082,12 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "of Salisbury John, Bishop of Chartres",
+                "name": "John of Salisbury",
                 "role": "Unknown"
             },
             {
                 "name": "Marjorie Chibnall",
-                "role": "Unknown"
+                "role": "Editor"
             }
         ],
         "works": [
@@ -1095,12 +1095,12 @@
                 "work_name": "The Historia pontificalis of John of Salisbury",
                 "work_contributors": [
                     {
-                        "name": "of Salisbury John, Bishop of Chartres",
+                        "name": "John of Salisbury",
                         "role": "Unknown"
                     },
                     {
                         "name": "Marjorie Chibnall",
-                        "role": "Unknown"
+                        "role": "Editor"
                     }
                 ]
             }
@@ -1158,10 +1158,6 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "State University of New York at Binghamton) State University of New York at Binghamton.",
-                "role": "Unknown"
-            },
-            {
                 "name": "Lawrence D. Roberts",
                 "role": "Unknown"
             }
@@ -1170,10 +1166,6 @@
             {
                 "work_name": "Approaches to nature in the Middle Ages : papers of the Tenth Annual Conference of the Center for Medieval & Early Renaissance Studies",
                 "work_contributors": [
-                    {
-                        "name": "State University of New York at Binghamton) State University of New York at Binghamton.",
-                        "role": "Unknown"
-                    },
                     {
                         "name": "Lawrence D. Roberts",
                         "role": "Unknown"
