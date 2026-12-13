@@ -190,8 +190,6 @@ def main(args: argparse.Namespace):
 
     import_path = data_dir / "librarything" / target_path
 
-    print(import_path)
-
     if not import_path.exists():
         print(f"Error: '{target_path}' does not exist.", file=sys.stderr)
         sys.exit(1)
