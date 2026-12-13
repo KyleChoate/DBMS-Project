@@ -18,10 +18,16 @@ def create_script(file_path: Path):
     output_path = output_path.with_suffix(".sql") # Change from JSON to SQL
     print(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    
-    data = get_json(file_path)
 
-    
+    # Get data from JSON and then generate insert statements using that data
+    # Note that inserts are actually calls to stored procedures
+    data = get_json(file_path)
+    generate_inserts(data)
+
+
+
+def generate_inserts(data: json) -> str:
+    print()
 
 
 # Gets a JSON's data from a given file
@@ -29,13 +35,6 @@ def get_json(file_path: Path) -> dict:
     with open(file_path, "r", encoding="utf-8") as file:
         data = json.load(file)
         return data
-
-
-
-def format_json(table: dict) -> str:
-    formatted_output = json.dumps(table, indent=4)
-    return formatted_output
-
 
 
 
