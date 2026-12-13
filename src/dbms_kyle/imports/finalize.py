@@ -176,6 +176,8 @@ def format_json(table: dict) -> str:
 
 def main(target_path: Path):
 
+    print("***FINALIZING JSON***")
+
     import_path = data_dir / "clean" / target_path
 
     print(import_path)

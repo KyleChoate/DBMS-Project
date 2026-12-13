@@ -25,6 +25,7 @@ DROP FUNCTION IF EXISTS insert_publication;
 DROP FUNCTION IF EXISTS insert_item;
 DROP FUNCTION IF EXISTS insert_work;
 DROP PROCEDURE IF EXISTS insert_print;
+DROP FUNCTION IF EXISTS insert_series;
 
 CREATE TABLE publication
 (
@@ -290,4 +291,23 @@ AS $$
         publication_id,
         work_id
     )
+$$;
+
+-- series
+CREATE FUNCTION insert_series
+(
+    series_name       TEXT
+)
+RETURNS INT
+LANGUAGE SQL
+AS $$
+    INSERT INTO series
+    (
+        series_name
+    )
+    VALUES
+    (
+        series_name
+    )
+    RETURNING series_id;
 $$;

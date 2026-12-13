@@ -32,14 +32,23 @@ def insert_to_db(data: dict)->None:
 
 
 def insert(item: dict, cur):
-        publication_data = scan_publication(item)
-        publication_id = insert_publication(publication_data, cur)
+        
+    publication_data = scan_publication(item)
+    publication_id = insert_publication(publication_data, cur)
 
-        item_id = insert_item(publication_id, cur)
+    item_id = insert_item(publication_id, cur)
 
-        works = scan_works(item)
-        work_ids = insert_works(works, cur)
-        insert_prints(publication_id, work_ids, cur)
+    works = scan_works(item)
+    work_ids = insert_works(works, cur)
+    insert_prints(publication_id, work_ids, cur)
+
+    series_schema = scan_series(item)
+    if series_schema.get("series_name") is not None:
+        series_name = series_schema["series_name"]
+        volume = series_schema["volume"]
+        series_id = insert_series(series_name, cur)
+        print("Inserted series #" + str(series_id))
+
 
 
 
@@ -54,7 +63,7 @@ def scan_publication(item: dict)->dict:
         "publishing_date": None,
         "primary_language": None,
         "media_type": None,
-        "page_count": None,
+        "page_count": None
     }
     publication_info = item["publication"]
     for key, value in publication_info.items():
@@ -77,6 +86,15 @@ def scan_works(item: dict) -> list[dict]:
 
     return works_list
 
+def scan_series(item: dict)->dict:
+    series_schema = {
+        "series": None,
+        "volume": None
+    }
+    publication_info = item["series"]
+    for key, value in publication_info.items():
+        series_schema[key] = value
+    return series_schema
 
 
 # Inserts add to the SQL database
@@ -118,7 +136,21 @@ def insert_prints(publication_id, work_list: list, cur) -> bool:
         cur.execute(s, input)
     return True # returns true on success
 
-
+def insert_series(series_name: dict, cur) -> int:
+    # Check if series already exists, which is likely
+    check = """
+            SELECT series_id FROM series WHERE series_name = %s
+    """
+    input = [series_name]
+    series_num = cur.execute(check, input).fetchone()
+    if not series_num:
+        s = """
+            SELECT insert_series (%s)
+        """
+        cur.execute(s, input)
+        return cur.fetchone()[0] # returns newly made series_id
+    else:
+        return series_num[0]# returns already existing series_id
 
 
 # Gets a JSON's data from a given file
@@ -130,6 +162,8 @@ def get_json(file_path: Path) -> dict:
 
 
 def main(target_path: Path):
+
+    print("***IMPORTING JSON***")
 
     import_path = data_dir / "finalize" / target_path
 

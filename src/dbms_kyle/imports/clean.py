@@ -185,6 +185,8 @@ def parse_publication(publication):
 
 def main(target_path: Path):
 
+    print("***CLEANING JSON***")
+
     import_path = data_dir / "librarything" / target_path
 
     print(import_path)
