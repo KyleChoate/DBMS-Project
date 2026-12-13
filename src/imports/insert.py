@@ -26,8 +26,27 @@ def create_script(file_path: Path):
 
 
 
-def insert_to_db(data: json) -> str:
-    print()
+def insert_to_db(data: dict) -> None:
+    for item, attributes in data.items():
+
+        publisher_schema = {
+            "media_name": None,
+            "isbn": None,
+            "publisher_name": None,
+            "publisher_city": None,
+            "edition": None,
+            "publishing_date": None,
+            "primary_language": None,
+            "media_type": None,
+            "page_count": None,
+        }
+
+        publication_info = attributes["publication"]
+
+        for key, value in publication_info.items():
+            publisher_schema[key] = value
+
+        
 
 
 # Gets a JSON's data from a given file
