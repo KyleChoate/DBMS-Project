@@ -1,0 +1,115 @@
+{
+    "298006473": {
+        "publication": {
+            "media_name": "Treatises on Marriage and Other Subjects",
+            "publisher_name": "Catholic University of America Press",
+            "publishing_date": "1955",
+            "primary_language": "English",
+            "media_type": "Paper Book",
+            "page_count": "463"
+        },
+        "item": {},
+        "series": {
+            "series_name": "The Fathers of the Church",
+            "volume": 27
+        },
+        "publication_contributors": [
+            {
+                "name": "Roy J. Deferrari",
+                "role": "Editor"
+            }
+        ],
+        "works": [
+            {
+                "work_name": "The Good of Marriage",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "Adulterous Marriages",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "Holy Virginity",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "Faith and Works",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "The Creed",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "Faith and the Creed",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "The Care to be Taken for the Dead",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "In Answer to the Jews",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            },
+            {
+                "work_name": "The Divination of Demons",
+                "work_contributors": [
+                    {
+                        "name": "Saint Augustine",
+                        "role": "Author"
+                    }
+                ]
+            }
+        ],
+        "categories": [
+            "Love / Charity",
+            "Theology",
+            "Donatism",
+            "Jovinianism",
+            "Death",
+            "Baptism",
+            "Perseverance"
+        ]
+    }
+}

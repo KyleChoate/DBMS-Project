@@ -15,6 +15,9 @@ DROP PROCEDURE IF EXISTS insert_installment;
 DROP FUNCTION IF EXISTS get_person_names;
 DROP FUNCTION IF EXISTS top_people_match_on_name;
 DROP MATERIALIZED VIEW IF EXISTS person_names;
+DROP PROCEDURE IF EXISTS insert_work_contributor;
+DROP PROCEDURE IF EXISTS insert_publication_contributor;
+DROP FUNCTION IF EXISTS insert_person;
 
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
@@ -163,7 +166,7 @@ CREATE TABLE publication_contributor
     publication_contributor_name    TEXT    NOT NULL,
     publication_id                  INT     NOT NULL,
     person_id                       INT     NOT NULL,
-    role                            VARCHAR NOT NULL,
+    role                            TEXT    NOT NULL,
     PRIMARY KEY (publication_contributor_name, publication_id, person_id),
     FOREIGN KEY (publication_id) REFERENCES publication(publication_id),
     FOREIGN KEY (person_id) REFERENCES person(person_id)
@@ -438,3 +441,83 @@ AS $$
     )
 $$;
 
+-- work_contributor
+CREATE PROCEDURE insert_work_contributor
+(
+    work_contributor_name   TEXT,
+    work_id                 INT,
+    person_id               INT,
+    role                    TEXT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO work_contributor
+    (
+        work_contributor_name,
+        work_id,
+        person_id,
+        role
+    )
+    VALUES
+    (
+        work_contributor_name,
+        work_id,
+        person_id,
+        role
+    )
+$$;
+
+
+-- publication_contributor
+CREATE PROCEDURE insert_publication_contributor
+(
+    publication_contributor_name   TEXT,
+    publication_id                 INT,
+    person_id               INT,
+    role                    TEXT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO publication_contributor
+    (
+        publication_contributor_name,
+        publication_id,
+        person_id,
+        role
+    )
+    VALUES
+    (
+        publication_contributor_name,
+        publication_id,
+        person_id,
+        role
+    )
+$$;
+
+-- person
+CREATE FUNCTION insert_person
+(
+    primary_name    TEXT,
+    biography       TEXT,
+    birth_year      INT,
+    death_year      INT
+)
+RETURNS INT
+LANGUAGE SQL
+AS $$
+    INSERT INTO person
+    (
+        primary_name,
+        biography,
+        birth_year,
+        death_year
+    )
+    VALUES
+    (
+        primary_name,
+        biography,
+        birth_year,
+        death_year
+    )
+    RETURNING person_id;
+$$;

@@ -61,17 +61,25 @@ def installment(publication_id, series_id, volume: list, cur):
 
 
 def person(
-        person_id: int, 
         primary_name: str, 
         biography: str, 
         birth_year: int, 
         death_year: int,
-        cur) -> bool:
+        cur) -> int:
     s = """
-        CALL insert_installment(%s, %s, %s, %s, %s)
+        SELECT insert_person(%s::TEXT, %s::TEXT, %s::INT, %s::INT)
     """
-    input = [person_id, primary_name, biography, birth_year, death_year]
+    input = [primary_name, biography, birth_year, death_year]
     cur.execute(s, input)
+    person_id = cur.fetchone()[0] # returns person_id
+
+    # Update the materialized view 
+    s = """
+        REFRESH MATERIALIZED VIEW person_names
+    """
+    
+    cur.execute(s)
+    return person_id
 
 
 # Inserts a list of contributors for a given article (either a work or publication)
@@ -98,13 +106,14 @@ def contributor(
     )->None:
 
     # Helper Functions
+    def attribute_existing_person(person_id)->None:
+        s = f"call insert_{article_type}_contributor (%s::TEXT, %s::INT, %s::INT, %s::TEXT)"
+        input = [contributor_name, article_id, person_id, role]
+        cur.execute(s, input)
 
-    def attribute_existing_person(name:str, id: int, person_id: int, role: str, cur)->None:
-        print()
-
-
-    def attribute_new_person(name:str, id: int, person_id: int, role: str, cur)->None:
-        print("New person being inserted")
+    def attribute_new_person()->None:
+        person_id = person(contributor_name, None, None, None, cur)
+        attribute_existing_person(person_id)
 
     #
     #
@@ -134,7 +143,7 @@ def contributor(
     # I think it is because REAL vs DOUBLE PRECISION
     s = """
         SELECT *
-        FROM top_people_match_on_name (%s::TEXT, %s::REAL, %s::INT)
+        FROM top_people_match_on_name (%s::TEXT, %s::REAL, %s::INT);
     """
     input = [contributor_name, min_percent, limit_num]
     cur.execute(s, input)
@@ -143,9 +152,9 @@ def contributor(
     # If there exists a matching person, then use top match id
     if result:
         person_id, _similarity = result
-        attribute_existing_person(contributor_name, id, person_id, role, cur)
+        print("A " + match + " search found: #" + str(person_id))
+        attribute_existing_person(person_id)
         
     # Else, insert a new person
     else:
-        attribute_new_person(contributor_name, id, person_id, role, cur)
-
+        attribute_new_person()
