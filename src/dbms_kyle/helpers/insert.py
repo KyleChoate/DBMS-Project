@@ -9,7 +9,7 @@ def publication(publication_data: dict, cur) -> int:
     return cur.fetchone()[0] # returns publication_id
 
 
-def item(publication_id: dict, cur) -> int:
+def item(publication_id: int, cur) -> int:
     s = """
         SELECT insert_item (%s)
     """
@@ -17,26 +17,18 @@ def item(publication_id: dict, cur) -> int:
     cur.execute(s, input)
     return cur.fetchone()[0] # returns item_id
 
-def works(work_list: list, cur) -> list:
-    work_ids = []
-    for work_data in work_list:
-        s = """
-            SELECT insert_work(%s, %s)
-        """
-        input = [*work_data.values()] # Convert to list
-        cur.execute(s, input)
-        work_ids.append(cur.fetchone()[0]) # add work_id to work_ids
-    return work_ids
-
 def prints(publication_id, work_list: list, cur):
     for work_id in work_list:
-        s = """
-            CALL insert_print(%s, %s)
-        """
-        input = [publication_id, work_id] 
-        cur.execute(s, input)
+        print(publication_id, work_id, cur)
 
-def series(series_name: dict, cur) -> int:
+def print(publication_id: int, work_id: int, cur):
+    s = """
+        CALL insert_print(%s, %s)
+    """
+    input = [publication_id, work_id] 
+    cur.execute(s, input)
+
+def series(series_name: str, cur) -> int:
     # Check if series already exists, which is likely
     check = """
             SELECT series_id FROM series WHERE series_name = %s
@@ -73,9 +65,6 @@ def person(
     cur.execute(s, input)
     person_id = cur.fetchone()[0] # returns person_id
 
-    print(
-        f"Added {primary_name} with ID#{person_id}"
-    )
     return person_id
 
 
@@ -149,7 +138,6 @@ def contributor(
     # If there exists a matching person, then use top match id
     if result:
         person_id, _similarity = result
-        print("A " + match + " search found: #" + str(person_id))
         attribute_existing_person(person_id)
         
     # Else, insert a new person
@@ -161,3 +149,25 @@ def contributor(
         REFRESH MATERIALIZED VIEW person_names
     """
     cur.execute(s)
+
+
+# Inserts a list of works
+def works(
+        work_list: list[tuple[str, str]], 
+        cur) -> list:
+    work_ids = []
+    for work_name, description in work_list:
+        work_id = work(work_name,description, cur)
+        work_ids.append(work_id) # add work_id to work_ids
+    return work_ids
+
+def work(
+        work_name: str,
+        description: str,
+        cur) -> int:
+    s = """
+        SELECT insert_work(%s, %s)
+    """
+    input = [work_name, description] # Convert to list
+    cur.execute(s, input)
+    return cur.fetchone()[0] # return work_id

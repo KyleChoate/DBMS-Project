@@ -29,13 +29,9 @@ def create_script(file_path: Path):
 # Inserts a thing into a DB
 def insert_to_db(data: dict)->None:
     with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
-        # with cn.cursor() as cur: 
-        #     # Iterate through each item and insert something
-        #     for item in data.values():
-        #         migrate_item(item, cur)
-        for item in data.values():
+        with cn.cursor() as cur: 
             # Iterate through each item and insert something
-            with cn.cursor() as cur: 
+            for item in data.values():
                 migrate_item(item, cur)
 
 def migrate_item(item: dict, cur):
@@ -44,10 +40,6 @@ def migrate_item(item: dict, cur):
 
     item_id = insert.item(publication_id, cur)  # noqa: F841
 
-    works = scan_works(item)
-    work_ids = insert.works(works, cur)
-    insert.prints(publication_id, work_ids, cur)
-
     series_schema = scan_series(item)
     if series_schema.get("series_name") is not None:
         series_name = series_schema["series_name"]
@@ -55,16 +47,30 @@ def migrate_item(item: dict, cur):
         series_id = insert.series(series_name, cur)
         insert.installment(publication_id, series_id, volume, cur)
 
-    contributor_match = args.contributor_match
+    # Insert publication and work contributors
     publication_contributors = scan_publication_contributors(item)
+    match = args.contributor_match
     insert.contributors(
         article_type="publication",
         article_id=publication_id, 
         contributors=publication_contributors,
-        match=contributor_match, 
+        match=match, 
         cur=cur
     )
 
+    work_list = scan_works(item)
+    for work in work_list:
+        work_id = insert.work(work, None, cur)
+        insert.print(publication_id, work_id, cur)
+
+    # work_contributors = scan_work_contributors(item)
+    # insert.works(
+    #     article_type="work",
+    #     article_id=publication_id, 
+    #     contributors=publication_contributors,
+    #     match=match, 
+    #     cur=cur
+    # )
 
 
 # Scans read the JSON to prepare an insert
@@ -85,20 +91,12 @@ def scan_publication(item: dict)->dict:
         publisher_schema[key] = value
     return publisher_schema
 
-def scan_works(item: dict) -> list[dict]:
-    work_schema = {
-        "work_name": None,
-        "description": None
-    }
+def scan_works(item: dict) -> list[tuple[str, str]]:
     works_list = []
-
     for work in item.get("works"):
-        tmp = work_schema.copy()
-        for key, value in work.items():
-            if key in tmp:
-                tmp[key] = value
-        works_list.append(tmp)
-
+        name = work.get("work_name")
+        role = work.get("description")
+        works_list.append((name, role))
     return works_list
 
 
@@ -122,7 +120,14 @@ def scan_publication_contributors(item: dict) -> list[tuple[str, str]]:
         contributors_list.append((name, role))
     return contributors_list
 
-
+# Receives a {{"name": str, "role": str}} schema and turns it to a list of (str,str) tuples
+def scan_work_contributors(item: dict) -> list[tuple[str, str]]:
+    contributors_list = []
+    for work in item.get("work_contributors"):
+        name = work.get("name")
+        role = work.get("role")
+        contributors_list.append((name, role))
+    return contributors_list
 
 
 
