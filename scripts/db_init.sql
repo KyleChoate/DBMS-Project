@@ -18,6 +18,8 @@ DROP MATERIALIZED VIEW IF EXISTS person_names;
 DROP PROCEDURE IF EXISTS insert_work_contributor;
 DROP PROCEDURE IF EXISTS insert_publication_contributor;
 DROP FUNCTION IF EXISTS insert_person;
+DROP FUNCTION IF EXISTS insert_category;
+DROP FUNCTION IF EXISTS fetch_category;
 
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
@@ -520,4 +522,50 @@ AS $$
         death_year
     )
     RETURNING person_id;
+$$;
+
+-- category
+CREATE FUNCTION insert_category
+(
+    category_name   TEXT,
+    description     TEXT
+)
+RETURNS TEXT
+LANGUAGE SQL
+AS $$
+    INSERT INTO category
+    (
+        category_name,
+        description
+    )
+    VALUES
+    (
+        category_name,
+        description
+    )
+    RETURNING category_name;
+$$;
+
+
+
+/*
+Searches for categories with names that are closely named
+and returns the top result
+
+Primarily, this is to prevent duplicate tags caused by typos
+May have other uses cases... maybe
+*/
+CREATE FUNCTION fetch_category
+(
+    searched_category_name  TEXT,
+    match_percent           REAL DEFAULT 1
+)
+RETURNS TEXT
+LANGUAGE SQL
+AS $$
+    SELECT category_name
+    FROM category
+    WHERE word_similarity(category_name, searched_category_name) >= match_percent
+    ORDER BY word_similarity(category_name, searched_category_name) DESC
+    LIMIT 1;
 $$;
