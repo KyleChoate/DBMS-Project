@@ -41,3 +41,7 @@ python -m dbms_kyle.main -m import -p <file/folder>
 
 Some data has been modified and adjusted to accomodate the needs of this project
 
+## Connecting to the DB
+```BASH
+psql -U kchoate -h cps-postgresql.gonzaga.edu -d kchoate_db 
+```

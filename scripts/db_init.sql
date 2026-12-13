@@ -218,7 +218,8 @@ A person will be attributed either as a publication_contributor or
 in work_contributor
 */
 CREATE MATERIALIZED VIEW person_names AS
-WITH all_attributions AS (
+WITH all_attributions AS 
+(
     SELECT person_id, primary_name AS name
     FROM person
     UNION ALL
@@ -256,11 +257,12 @@ RETURNS TABLE (
 LANGUAGE SQL
 AS $$
     SELECT  person_id,
-            MAX(word_similarity(name, input_name)) AS similarity
+            MAX(word_similarity(name, input_name)) AS similarity,
+
     FROM person_names
     WHERE word_similarity(name, input_name) >= match_percent
     GROUP BY person_id
-    ORDER BY similarity DESC
+    ORDER BY similarity DESC, SUM(attribution_count) DESC
     LIMIT limit_num;
 $$;
 

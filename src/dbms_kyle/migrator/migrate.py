@@ -178,39 +178,69 @@ def insert_installment(publication_id, series_id, volume: list, cur) -> bool:
     cur.execute(s, input)
     return True # returns true on success
 
-def insert_publication_contributors(publication_id, contributors: list, cur):
 
-    # Naive will get the ID with the most names affiliated with the person
-    def naive_id(name: str)->int:
-        min_percent = 0.5
-        limit_num = 5
+def insert_person(
+        person_id: int, 
+        primary_name: str, 
+        biography: str, 
+        birth_year: int, 
+        death_year: int,
+        cur) -> bool:
+    s = """
+        CALL insert_installment(%s, %s, %s, %s, %s)
+    """
+    input = [person_id, primary_name, biography, birth_year, death_year]
+    cur.execute(s, input)
+    return True # returns true on success
+
+def insert_contributors(type: str, article_id: int, contributors: list, cur)->None:
+    # Helper Functions
+
+    def attribute_existing_person(name:str, id: int, person_id: int, role: str, cur)->None:
+        print()
+
+
+    def attribute_new_person(name:str, id: int, person_id: int, role: str, cur)->None:
+        print("New person being inserted")
+
+    #
+    #
+    # Actual code for the function
+    if type not in ("publication", "work"):
+        raise ValueError("type of contributor must")
+    # For each contributor a publication has, insert
+    for contributor in contributors:
+        name = contributor.get("name")
+        role = contributor.get("role")
+
+        # Check if person with a similar name already exists, which is 
+        # plausible. If a contributor already exists, then the name will be
+        # matched (or not) to an existing person depending on the match arg
+
+        # Initialize parameters for person query
+        contributor_match_options = {
+            "lenient": (0.5, 1),
+            "balanced": (0.75, 1),
+            "strict": (1.0, 1),
+        }
+        min_percent, limit_num = contributor_match_options[insert.args.contributor_match]
+        # Run the actual search person query
         s = """
             SELECT *
             FROM top_people_match_on_name (%s, %s, %s)
         """
         input = [name, min_percent, limit_num]
         cur.execute(s, input)
-        [top_id, similarity ] = cur.fetchone()
+        result = cur.fetchone()
 
-
-    for contributor in contributors:
-        name = contributor.get("name")
-        role = contributor.get("role")
-        # Check if person with a similar name already exists, which is 
-        # plausible. If a contributor already exists, then the name will be
-        # matched (or not) to an existing person depending on the match arg
-        contributor_id = None
-        # Do different things depending on how matches are
-        # 
-        match (insert.args.contributor_match):
-            # naive will grab the name with the most common matches
-            # matches are considered to have a 50% match
-            case "naive":
-                contributor_id = naive_id(name)
-            # case "picky":
-            #     contributor_id = picky_id()
-            # Do nothing if None case is selected
-
+        # If there exists a matching person, then use top match id
+        if result:
+            person_id, _similarity = result
+            attribute_existing_person(name, id, person_id, role, cur)
+            
+        # Else, insert a new person
+        else:
+            attribute_new_person(name, id, person_id, role, cur)
 
 
 

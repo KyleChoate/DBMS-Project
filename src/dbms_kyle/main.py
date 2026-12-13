@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 from dbms_kyle.helpers import run_script
-from dbms_kyle.imports import clean, finalize, insert
+from dbms_kyle.migrator import clean, finalize, migrate
 
 
 def parse_args() -> argparse.Namespace:
@@ -16,7 +16,7 @@ def parse_args() -> argparse.Namespace:
         "-m",
         type=str,
         default="default",
-        choices=["default", "import"],  # Optional: restricts valid inputs and auto-generates help text
+        choices=["default", "migrate"], 
         help="Determines the mode (default: default)",
     )
 
@@ -24,9 +24,13 @@ def parse_args() -> argparse.Namespace:
         "--contributor_match",
         "-cm",
         type=str,
-        default="naive",
-        choices=["naive", "picky", "none"],  # Optional: restricts valid inputs and auto-generates help text
-        help="Attempts to match a contributor's name based on frequency of when other persons are named it",
+        default="lenient",
+        choices=["lenient", "balanced", "strict"],
+        help=(
+            "Matches a contributor's name to existing persons "
+            "based on how closely it matches with existing names "
+            "a person is attributed with (default: lenient)"
+        )
     )
     
     parser.add_argument(
@@ -34,7 +38,7 @@ def parse_args() -> argparse.Namespace:
         "-p",
         type=Path,
         default=".",
-        help="Path to the input file or folder"
+        help="Path to the input file or folder (default: .)"
     )
 
     return parser.parse_args()
@@ -42,13 +46,13 @@ def parse_args() -> argparse.Namespace:
 def main():
     args = parse_args()
 
-    if args.mode == "import":
+    if args.mode == "migrate":
         # Python is magical
         steps = [
             ("initializing SQL", run_script.main, "db_init.sql"),
             ("cleaning JSON", clean.main, args),
             ("finalizing JSON", finalize.main, args),
-            ("inserting data", insert.main, args),
+            ("inserting data", migrate.main, args),
         ]
 
         for step, program, arg in steps:
