@@ -1,6 +1,6 @@
 import argparse
-from pathlib import Path
 import sys
+from pathlib import Path
 
 from dbms_kyle.helpers import run_script
 from dbms_kyle.imports import clean, finalize, insert
