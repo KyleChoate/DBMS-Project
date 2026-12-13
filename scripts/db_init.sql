@@ -5,6 +5,17 @@
 * DESC: Initialize the book collection database
 *============================================================*/
 
+-- Exists views, functions, and other things that might depend on tables
+DROP FUNCTION IF EXISTS insert_publication;
+DROP FUNCTION IF EXISTS insert_item;
+DROP FUNCTION IF EXISTS insert_work;
+DROP PROCEDURE IF EXISTS insert_print;
+DROP FUNCTION IF EXISTS insert_series;
+DROP PROCEDURE IF EXISTS insert_installment;
+DROP FUNCTION IF EXISTS get_person_names;
+DROP FUNCTION IF EXISTS top_people_match_on_name;
+DROP MATERIALIZED VIEW IF EXISTS person_names;
+
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
 DROP TABLE IF EXISTS series;
@@ -21,13 +32,25 @@ DROP TABLE IF EXISTS account;
 DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
-DROP FUNCTION IF EXISTS insert_publication;
-DROP FUNCTION IF EXISTS insert_item;
-DROP FUNCTION IF EXISTS insert_work;
-DROP PROCEDURE IF EXISTS insert_print;
-DROP FUNCTION IF EXISTS insert_series;
-DROP PROCEDURE IF EXISTS insert_installment;
 
+
+
+-- Extensions (yayyy)
+/*
+Because I am importing existing data that is MESSY, I have
+been looking for a convenient non-python way to deal with best-matching
+inputs. The last thing I want to deal with is manually finding ways
+to match "Bob J. Smith" with "Bob Joe Smith" because there are actual
+cases that have stupid differences like that :(
+I am aware we did not discuss extensions in class. I did research on this
+https://www.postgresql.org/docs/current/pgtrgm.html
+*/
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+
+
+/*
+The tables I designed for this project
+*/
 CREATE TABLE publication
 (
     publication_id      INT         GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
@@ -186,10 +209,87 @@ CREATE TABLE installment
 
 
 
+
+
+/*
+Returns a table of a person_id, each name they are attributed
+with, and the quantity of times they are attributed with that name
+A person will be attributed either as a publication_contributor or
+in work_contributor
+*/
+CREATE MATERIALIZED VIEW person_names AS
+WITH all_attributions AS (
+    SELECT person_id, primary_name AS name
+    FROM person
+    UNION ALL
+    SELECT person_id, publication_contributor_name AS name
+    FROM publication_contributor
+    UNION ALL
+    SELECT person_id, work_contributor_name AS name
+    FROM work_contributor
+)
+SELECT 
+    person_id, 
+    name, 
+    COUNT(*) AS attribution_count
+FROM all_attributions
+GROUP BY person_id, name;
+
+
+/*
+Finds the top n number of names that are at least
+matching by a given percentage. Sorts by persons with 
+the best percentage
+This is the function that uses the extension
+https://www.postgresql.org/docs/current/pgtrgm.html
+*/
+CREATE OR REPLACE FUNCTION top_people_match_on_name
+(
+    input_name      TEXT,
+    match_percent   REAL,
+    limit_num       INT
+)
+RETURNS TABLE (
+    person_id   INT,
+    similarity  REAL
+)
+LANGUAGE SQL
+AS $$
+    SELECT  person_id,
+            MAX(word_similarity(name, input_name)) AS similarity
+    FROM person_names
+    WHERE word_similarity(name, input_name) >= match_percent
+    GROUP BY person_id
+    ORDER BY similarity DESC
+    LIMIT limit_num;
+$$;
+
+/*
+Gets all the names that a person's ID is given
+*/
+CREATE FUNCTION get_person_names
+(
+    searched_id   INT
+)
+RETURNS TABLE 
+(
+    name    TEXT
+)
+LANGUAGE SQL
+AS $$
+    SELECT name
+    FROM person_names
+    WHERE person_id = searched_id
+$$;
+
+
+
+
+
+
 /*
 I had to do some research about RETURNING to do this
 Source: https://www.geeksforgeeks.org/postgresql/returning-in-postgresql/
-This is so messy but it works
 */
 CREATE FUNCTION insert_publication
 (

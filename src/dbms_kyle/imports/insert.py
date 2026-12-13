@@ -36,7 +36,7 @@ def insert(item: dict, cur):
     publication_data = scan_publication(item)
     publication_id = insert_publication(publication_data, cur)
 
-    item_id = insert_item(publication_id, cur)
+    item_id = insert_item(publication_id, cur)  # noqa: F841
 
     works = scan_works(item)
     work_ids = insert_works(works, cur)
@@ -49,6 +49,7 @@ def insert(item: dict, cur):
         series_id = insert_series(series_name, cur)
         insert_installment(publication_id, series_id, volume, cur)
 
+    # publication_contributor_list = scan_publication_contributors(publication_id, item, cur)
 
 
 
@@ -95,6 +96,23 @@ def scan_series(item: dict)->dict:
     for key, value in publication_info.items():
         series_schema[key] = value
     return series_schema
+
+def scan_publication_contributors(item: dict)->dict:
+    contributor_schema = {
+        "name": None,
+        "role": None
+    }
+    contributors_list = []
+
+    for work in item.get("works"):
+        tmp = contributor_schema.copy()
+        for key, value in work.items():
+            if key in tmp:
+                tmp[key] = value
+        contributors_list.append(tmp)
+
+    return contributors_list
+
 
 
 # Inserts add to the SQL database
@@ -160,6 +178,41 @@ def insert_installment(publication_id, series_id, volume: list, cur) -> bool:
     cur.execute(s, input)
     return True # returns true on success
 
+def insert_publication_contributors(publication_id, contributors: list, cur):
+
+    # Naive will get the ID with the most names affiliated with the person
+    def naive_id(name: str)->int:
+        min_percent = 0.5
+        limit_num = 5
+        s = """
+            SELECT *
+            FROM top_people_match_on_name (%s, %s, %s)
+        """
+        input = [name, min_percent, limit_num]
+        cur.execute(s, input)
+        [top_id, similarity ] = cur.fetchone()
+
+
+    for contributor in contributors:
+        name = contributor.get("name")
+        role = contributor.get("role")
+        # Check if person with a similar name already exists, which is 
+        # plausible. If a contributor already exists, then the name will be
+        # matched (or not) to an existing person depending on the match arg
+        contributor_id = None
+        # Do different things depending on how matches are
+        # 
+        match (insert.args.contributor_match):
+            # naive will grab the name with the most common matches
+            # matches are considered to have a 50% match
+            case "naive":
+                contributor_id = naive_id(name)
+            # case "picky":
+            #     contributor_id = picky_id()
+            # Do nothing if None case is selected
+
+
+
 
 
 
@@ -171,7 +224,8 @@ def get_json(file_path: Path) -> dict:
 
 
 
-def main(target_path: Path):
+def main(args: argparse.Namespace):
+    target_path = args.path
 
     print("***IMPORTING JSON***")
 
@@ -204,6 +258,15 @@ if __name__ == "__main__":
         "input_path",
         type=Path,
         help="Path to the input file or folder"
+    )
+
+    parser.add_argument(
+        "--contributor_match",
+        "-cm",
+        type=str,
+        default="naive",
+        choices=["naive", "picky", "none"],  # Optional: restricts valid inputs and auto-generates help text
+        help="Attempts to match a contributor's name based on frequency of when other persons are named it",
     )
 
     args = parser.parse_args()

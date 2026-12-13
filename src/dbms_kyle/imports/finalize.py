@@ -174,7 +174,8 @@ def format_json(table: dict) -> str:
 
 
 
-def main(target_path: Path):
+def main(args: argparse.Namespace):
+    target_path = args.path
 
     print("***FINALIZING JSON***")
 

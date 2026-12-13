@@ -183,7 +183,8 @@ def parse_publication(publication):
 
 
 
-def main(target_path: Path):
+def main(args: argparse.Namespace):
+    target_path = args.path
 
     print("***CLEANING JSON***")
 
