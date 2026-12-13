@@ -13,7 +13,7 @@ scripts_dir = importer_dir.parent.parent / "scripts"
 # This is an intermediate step used to help with creating the insert statements
 def create_script(file_path: Path):
     # The output directory
-    relative_path = file_path.relative_to(data_dir / "export")
+    relative_path = file_path.relative_to(data_dir / "finalize")
     output_path = scripts_dir / "inserts" / relative_path
     output_path = output_path.with_suffix(".sql") # Change from JSON to SQL
     print(output_path)
@@ -22,11 +22,11 @@ def create_script(file_path: Path):
     # Get data from JSON and then generate insert statements using that data
     # Note that inserts are actually calls to stored procedures
     data = get_json(file_path)
-    generate_inserts(data)
+    insert_to_db(data)
 
 
 
-def generate_inserts(data: json) -> str:
+def insert_to_db(data: json) -> str:
     print()
 
 
@@ -40,7 +40,7 @@ def get_json(file_path: Path) -> dict:
 
 def main(target_path: Path):
 
-    import_path = data_dir / "export" / target_path
+    import_path = data_dir / "finalize" / target_path
 
     print(import_path)
 
@@ -50,7 +50,7 @@ def main(target_path: Path):
 
     if import_path.is_file():
         print(f"Processing File: {target_path}")
-        file_path = data_dir / "export" / target_path
+        file_path = data_dir / "finalize" / target_path
         create_script(file_path)
 
     elif import_path.is_dir():

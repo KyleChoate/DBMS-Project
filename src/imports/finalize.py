@@ -13,7 +13,7 @@ data_dir = importer_dir.parent.parent / "data"
 def create_export(file_path: Path):
     # The output directory
     relative_path = file_path.relative_to(data_dir / "clean")
-    output_path = data_dir / "export" / relative_path
+    output_path = data_dir / "finalize" / relative_path
     print(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
