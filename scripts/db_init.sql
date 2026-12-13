@@ -21,6 +21,7 @@ DROP TABLE IF EXISTS account;
 DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
+DROP PROCEDURE IF EXISTS insert_publication;
 
 CREATE TABLE publication
 (
@@ -32,7 +33,6 @@ CREATE TABLE publication
     publishing_date     DATE,
     edition             INT,
     publisher_city      TEXT,
-    publisher_country   VARCHAR(3), -- Store alpha-3 country codes
     primary_language    TEXT,
     page_count          INT
 );
@@ -122,7 +122,7 @@ CREATE TABLE parent_category
 CREATE TABLE person
 (
     person_id       INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
-    primary_name    TEXT    NOT NULL,
+    primary_name    TEXT    NOT NULL    UNIQUE,
     biography       TEXT,
     birth_year      INT,
     death_year      INT,
@@ -167,7 +167,7 @@ CREATE TABLE category_association
 CREATE TABLE series
 (
     series_id       INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
-    series_name     TEXT    NOT NULL
+    series_name     TEXT    NOT NULL    UNIQUE
 );
 
 
@@ -181,34 +181,49 @@ CREATE TABLE installment
 
 
 
-CREATE OR REPLACE PROCEDURE insert_item
+/*
+I had to do some research about RETURNING to do this
+Source: https://www.geeksforgeeks.org/postgresql/returning-in-postgresql/
+This is so messy but it works
+*/
+CREATE FUNCTION insert_publication
 (
-    p_item_id   INT,
-    p_data      JSONB
+    in_media_name          TEXT,
+    in_isbn                VARCHAR(13),
+    in_publisher_name      TEXT,
+    in_publisher_city      TEXT,
+    in_edition             INT,
+    in_publishing_date     DATE,
+    in_primary_language    TEXT,
+    in_media_type          TEXT,
+    in_page_count          INT
 )
-LANGUAGE plpgsql
+RETURNS INT
+LANGUAGE SQL
 AS $$
-BEGIN
-
-    -- 1. Insert publication
-
-    -- 2. Insert physical item
-
-    -- 3. Insert series and installment
-
-    -- 4. Insert people
-
-    -- 5. Insert publication contributors
-
-    -- 6. Insert works
-
-    -- 7. Insert publication-work relationships (print)
-
-    -- 8. Insert work contributors
-
-    -- 9. Insert categories
-
-    -- 10. Insert work classifications
-
-END;
+    INSERT INTO publication
+    (
+        media_name,
+        isbn,
+        publisher_name,
+        publisher_city,
+        edition,
+        publishing_date,
+        primary_language,
+        media_type,
+        page_count
+    )
+    VALUES
+    (
+        in_media_name,
+        in_isbn,
+        in_publisher_name,
+        in_publisher_city,
+        in_edition,
+        in_publishing_date,
+        in_primary_language,
+        in_media_type,
+        in_page_count
+    )
+    RETURNING publication_id;
 $$;
