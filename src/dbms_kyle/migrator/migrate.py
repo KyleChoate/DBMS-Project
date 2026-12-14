@@ -1,6 +1,7 @@
 
 import argparse
 import json
+import logging
 import sys
 from pathlib import Path
 
@@ -8,6 +9,8 @@ import psycopg as pg
 
 from dbms_kyle.db_config import DB_CONFIG
 from dbms_kyle.helpers import insert
+
+logger = logging.getLogger(__name__)
 
 importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
@@ -192,25 +195,25 @@ def main(parsed_args: argparse.Namespace):
     args = parsed_args
     target_path = args.path
 
-    print("***MIGRATING JSON***")
+    logger.info("***MIGRATING JSON***")
 
     import_path = data_dir / "finalize" / target_path
 
     if not import_path.exists():
-        print(f"Error: '{target_path}' does not exist.", file=sys.stderr)
+        logger.error(f"'{target_path}' does not exist")
         sys.exit(1)
 
     if import_path.is_file():
-        print(f"Processing File: {target_path}")
+        logger.info(f"Processing File: {target_path}")
         file_path = data_dir / "finalize" / target_path
         create_script(file_path)
 
     elif import_path.is_dir():
-        print(f"Processing directory: {target_path}")
+        logger.info(f"Processing directory: {target_path}")
         # Recursively iterate over all files in the directory
         for item in import_path.rglob("*"): # rglob allows recursuon
             if item.is_file():
-                print(f"  - Migrating file: {item.name}")
+                logger.info(f"  - Migrating file: {item.name}")
                 create_script(item)
 
 

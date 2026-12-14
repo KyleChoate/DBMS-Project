@@ -539,12 +539,12 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "O. P. Kretzmann",
-                "role": "Unknown"
+                "name": "Kretzmann",
+                "role": "Author"
             },
             {
                 "name": "A. C. Oldsen",
-                "role": "Joint Author."
+                "role": "Author"
             }
         ],
         "works": [
@@ -552,12 +552,12 @@
                 "work_name": "Voices of the passion : meditations for Lent and Easter",
                 "work_contributors": [
                     {
-                        "name": "O. P. Kretzmann",
-                        "role": "Unknown"
+                        "name": "Kretzmann",
+                        "role": "Author"
                     },
                     {
                         "name": "A. C. Oldsen",
-                        "role": "Joint Author."
+                        "role": "Author"
                     }
                 ]
             }

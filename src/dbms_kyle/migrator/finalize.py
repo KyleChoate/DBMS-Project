@@ -1,8 +1,11 @@
 
 import argparse
 import json
+import logging
 import sys
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
@@ -191,25 +194,25 @@ def format_json(table: dict) -> str:
 def main(args: argparse.Namespace):
     target_path = args.path
 
-    print("***FINALIZING JSON***")
+    logger.info("***FINALIZING JSON***")
 
     import_path = data_dir / "clean" / target_path
 
     if not import_path.exists():
-        print(f"Error: '{target_path}' does not exist.", file=sys.stderr)
+        logger.error(f"'{target_path}' does not exist.")
         sys.exit(1)
 
     if import_path.is_file():
-        print(f"Processing File: {target_path}")
+        logger.info(f"Processing File: {target_path}")
         file_path = data_dir / "clean" / target_path
         create_export(file_path)
 
     elif import_path.is_dir():
-        print(f"Processing directory: {target_path}")
+        logger.info(f"Processing directory: {target_path}")
         # Recursively iterate over all files in the directory
         for item in import_path.rglob("*"): # rglob allows recursuon
             if item.is_file():
-                print(f"  - Reformatting file: {item.name}")
+                logger.info(f"  - Reformatting file: {item.name}")
                 create_export(item)
 
 

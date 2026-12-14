@@ -1064,12 +1064,13 @@
   "secondaryauthorroles": "Joint Author.",
   "authors": [{
     "lf": "Kretzmann, O. P.",
-    "fl": "Kretzmann"
+    "fl": "Kretzmann",
+    "role": "Author"
   },
   {
     "lf": "Oldsen, A. C.",
     "fl": "A. C. Oldsen",
-    "role": "Joint Author."
+    "role": "Author"
   }],
   "tags": ["Lutheran",
   "Easter",

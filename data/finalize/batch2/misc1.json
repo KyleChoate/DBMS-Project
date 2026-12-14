@@ -226,7 +226,7 @@
     },
     "298641969": {
         "publication": {
-            "media_name": "St. Thomas Aquinas, the angel of the schools",
+            "media_name": "St. Thomas Aquinas, The Angel of the Schools",
             "publisher_name": "New York, Longmans, Green",
             "publishing_date": "1942",
             "primary_language": "English",
@@ -237,7 +237,7 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "Ra&iuml;ssa Maritain",
+                "name": "Ra\u00efssa Maritain",
                 "role": "Unknown"
             },
             {
@@ -247,10 +247,10 @@
         ],
         "works": [
             {
-                "work_name": "St. Thomas Aquinas, the angel of the schools",
+                "work_name": "St. Thomas Aquinas, The Angel of the Schools",
                 "work_contributors": [
                     {
-                        "name": "Ra&iuml;ssa Maritain",
+                        "name": "Ra\u00efssa Maritain",
                         "role": "Unknown"
                     },
                     {
