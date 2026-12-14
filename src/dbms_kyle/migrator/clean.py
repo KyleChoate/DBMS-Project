@@ -41,13 +41,13 @@ def get_json(file_path: Path):
 # Does the heavy lifting to format a LibraryThing JSON 
 # export to a clean version that then may be used elsewhere
 def format_json(data: dict) -> str:
-    result = {}
+    result = []
 
     for item_id, attributes in data.items():
         attribute = {}
 
         for key, value in attributes.items():
-
+            new_item = {}
             match key:
                 case "title":
                     tmp = parse_title(value)
@@ -94,8 +94,8 @@ def format_json(data: dict) -> str:
                     attribute["primary_language"] = value[0]
 
         # Runs after checking all keys for this item_id
-        if attribute:
-            result[item_id] = attribute
+        if attribute is not None:
+            result.append(attribute)
 
     formatted_output = json.dumps(result, indent=4, ensure_ascii=False)
     return formatted_output

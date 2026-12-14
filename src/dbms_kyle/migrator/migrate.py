@@ -30,11 +30,11 @@ def create_script(file_path: Path):
 
 
 # Inserts a thing into a DB
-def insert_to_db(data: dict)->None:
+def insert_to_db(items: list)->None:
     with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
         with cn.cursor() as cur: 
             # Iterate through each item and insert something
-            for item in data.values():
+            for item in items:
                 migrate_item(item, cur)
 
 def migrate_item(item: dict, cur):

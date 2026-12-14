@@ -5,7 +5,6 @@ from pathlib import Path
 
 from rich.logging import RichHandler
 
-from dbms_kyle.gui import menu
 from dbms_kyle.helpers import run_script
 from dbms_kyle.migrator import clean, finalize, migrate
 
@@ -72,20 +71,9 @@ def call_migration():
             sys.exit(1)
 
 
-def run_gui():
-    try:
-        menu.main(args)
-    except Exception as e:  # noqa: BLE001
-        print(f"Error with Menu:\n{e}")
-        sys.exit(1)
-
-
 def main(parsed_args: argparse.Namespace):
     global args
     args = parsed_args
-
-    if args.mode == "default":
-        run_gui()
 
     if args.mode == "migrate":
         call_migration()

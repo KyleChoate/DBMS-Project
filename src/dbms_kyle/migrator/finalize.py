@@ -41,11 +41,11 @@ def get_json(file_path: Path) -> dict:
 # Does the heavy lifting to format a cleaned JSON and
 # make it capable of being converted to something that
 # cleanly plugs into a database stored procedure
-def generate_json_table(data: dict) -> dict:
+def generate_json_table(items_list: dict) -> dict:
 
-    result = {}
+    result = []
 
-    for item_id, attributes in data.items():
+    for attributes in items_list:
 
         # These are the tables that inserting a single item
         # will require possibly updating
@@ -179,7 +179,7 @@ def generate_json_table(data: dict) -> dict:
         item_tables["categories"] = general_tags
 
         # Save completed item_tables
-        result[item_id] = item_tables
+        result.append(item_tables)
 
     return result
 
