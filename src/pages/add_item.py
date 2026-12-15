@@ -1,6 +1,6 @@
 import streamlit as st
 
-from dbms_kyle.helpers import app_function, query
+from dbms_kyle.helpers import app_function
 
 
 def get_series() -> list:

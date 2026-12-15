@@ -64,7 +64,7 @@ def save_item(item: dict, match: str, cur):
             cur)
 
     series_schema = scan_series(item)
-    if series_schema.get("series_name") is not None:  # noqa: SIM102
+    if series_schema.get("series_name") is not None:
         series_name = series_schema["series_name"]
         volume = series_schema["volume"]
         series_id = insert.series(series_name, cur)
