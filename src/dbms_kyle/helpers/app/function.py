@@ -3,6 +3,7 @@ import psycopg as pg
 import streamlit as st
 
 from dbms_kyle.db_config import DB_CONFIG
+from dbms_kyle.helpers import insert
 from dbms_kyle.migrator import migrate
 
 
@@ -17,10 +18,10 @@ def query(
         with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
             with cn.cursor() as cur:
                 cur.execute(query, params)
-
-                rows = cur.fetchall()
-
-                return rows
+                if cur.description is not None:
+                    rows = cur.fetchall()
+                    return rows
+                return cur.rowcount # Return how many rows were affected
     return query_run(query, params)
 
 
@@ -191,6 +192,7 @@ def find_items(
 
     s = """
     SELECT DISTINCT
+        i.item_id,
         p.media_name, 
         i.location, 
         i.condition, 
@@ -246,5 +248,102 @@ def list_series(series_name: str | None = None,
     """
     return query(s, input)
 
+def get_item_works(item_id: str):
+    # Clean inputs
+    c_item_id = _clean_int(item_id)
+    input = [c_item_id]
+    s = """
+    SELECT work_id, work_name
+    FROM item 
+        JOIN publication USING (publication_id) 
+        JOIN print USING (publication_id) 
+        JOIN work USING (work_id) 
+    WHERE item_id = %s
+    """
+    return query(s, input)
 
 
+
+def get_work_categories(work_id: str):
+    # Clean inputs
+    c_work_id = _clean_int(work_id)
+    input = [c_work_id]
+    s = """
+    SELECT category_id, category_name
+    FROM work  
+        JOIN classification USING (work_id) 
+        JOIN category USING (category_id)
+    WHERE work_id = %s
+    """
+    return query(s, input, 0)
+
+
+def append_category(work_id: int,
+                    category_name: str,
+                    description: str) -> int:
+
+    category_name = _clean_str(category_name)
+    description = _clean_str(description)
+
+    def category_part(cur, match):
+
+        def insert_category():
+            s = """
+                SELECT insert_category(%s, %s)
+            """
+            params = [category_name, description]
+            cur.execute(s, params)
+
+            result = cur.fetchone()[0]
+            return result
+
+        # Check whether category already exists
+        s = """
+            SELECT fetch_category(%s::TEXT, %s::REAL)
+        """
+        input = [category_name, match]
+        cur.execute(s, input)
+        result = cur.fetchone()
+
+        if result[0]:
+            return result[0]
+
+        return insert_category()
+
+    with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
+        with cn.cursor() as cur:
+
+            category_id = category_part(
+                cur=cur,
+                match=0.8
+            )
+            s = """
+                CALL insert_classification(%s, %s)
+            """
+            input = [category_id, work_id]
+            cur.execute(s, input)
+            return category_id
+
+
+
+def remove_category(work_id: int,
+                    category_name: str
+                    ) -> int:
+
+    c_category_name = _clean_str(category_name)
+    input = [c_category_name]
+    s = """
+    SELECT category_id
+    FROM category
+    WHERE category_name = %s
+    """
+    category_result = query(s, input, 0)
+    category_id = category_result[0][0]
+    c_work_id = _clean_int(work_id)
+    input = [c_work_id, category_id]
+    s = """
+    DELETE FROM classification
+    WHERE work_id = %s AND category_id = %s
+    """
+    return query(s, input, 0)
+    
