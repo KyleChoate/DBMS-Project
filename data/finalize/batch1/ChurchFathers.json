@@ -392,7 +392,7 @@
         },
         "publication_contributors": [
             {
-                "name": "Roy Deferrari",
+                "name": "Roy J. Deferrari",
                 "role": "Editor"
             }
         ],
@@ -717,7 +717,7 @@
                 "work_name": "Against Julian",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -751,7 +751,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -763,7 +763,7 @@
     },
     {
         "publication": {
-            "media_name": "Saint Augustine: The City of God, Books 9-16",
+            "media_name": "Saint Augustine of Hippo: The City of God, Books 9-16",
             "isbn": "0813200148",
             "publisher_name": "Catholic Univ of Amer Pr",
             "publishing_year": "1952",
@@ -781,7 +781,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -822,7 +822,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]

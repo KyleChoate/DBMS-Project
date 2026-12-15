@@ -4,7 +4,7 @@
             "media_name": "Josephus Complete Works",
             "isbn": "0785214275",
             "publisher_name": "Nelson Reference & Electronic Pub",
-            "publishing_date": "1998",
+            "publishing_year": "1998",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "1200"
@@ -63,7 +63,7 @@
             "media_name": "Jerusalem And Rome: The Writings Of Josephus",
             "isbn": "1258135531",
             "publisher_name": "Literary Licensing, LLC",
-            "publishing_date": "2011",
+            "publishing_year": "2011",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -105,7 +105,7 @@
             "media_name": "Islam",
             "isbn": "0140203117",
             "publisher_name": "Penguin Books",
-            "publishing_date": "1954",
+            "publishing_year": "1954",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "224"
@@ -139,7 +139,7 @@
             "media_name": "The Captive Mind",
             "isbn": "0679728562",
             "publisher_name": "Vintage",
-            "publishing_date": "1990",
+            "publishing_year": "1990",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "272"
@@ -178,7 +178,7 @@
             "isbn": "0192880713",
             "publisher_name": "Oxford University Press",
             "edition": "3",
-            "publishing_date": "1999",
+            "publishing_year": "1999",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "496"
@@ -221,7 +221,7 @@
             "media_name": "Survival in Auschwitz",
             "isbn": "0684826801",
             "publisher_name": "Simon & Schuster",
-            "publishing_date": "1958",
+            "publishing_year": "1958",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "187"
@@ -256,7 +256,7 @@
             "media_name": "Models of the Church",
             "isbn": "0385133685",
             "publisher_name": "Image / Doubleday",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "288"
@@ -295,7 +295,7 @@
         "publication": {
             "media_name": "Anthropology",
             "publisher_name": "Washington Square Press Inc",
-            "publishing_date": "1968",
+            "publishing_year": "1968",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -338,7 +338,7 @@
             "isbn": "1570750351",
             "publisher_name": "Orbis Books",
             "edition": "40",
-            "publishing_date": "1995",
+            "publishing_year": "1995",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -392,7 +392,7 @@
             "isbn": "0932506666",
             "publisher_name": "St. Bede's Press",
             "edition": "1",
-            "publishing_date": "1988",
+            "publishing_year": "1988",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "274"
@@ -428,7 +428,7 @@
         "publication": {
             "media_name": "The Holy Spirit in the Mediaeval Church : a Study of Christian Teaching Concerning the Holy Spirit and His Place in the Trinity, From the Post-patristic Age to the Counter-Reformation",
             "publisher_name": "HardPress Publishing",
-            "publishing_date": "2014",
+            "publishing_year": "2014",
             "primary_language": "English",
             "media_type": "Ebook"
         },
@@ -477,7 +477,7 @@
             "media_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481267",
             "publisher_name": "New City Press",
-            "publishing_date": "2000",
+            "publishing_year": "2000",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "462"
@@ -518,7 +518,7 @@
             "media_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481461",
             "publisher_name": "New City Press",
-            "publishing_date": "2000",
+            "publishing_year": "2000",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "464"
@@ -559,7 +559,7 @@
             "media_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481550",
             "publisher_name": "New City Press",
-            "publishing_date": "2001",
+            "publishing_year": "2001",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "520"
@@ -600,7 +600,7 @@
             "media_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481666",
             "publisher_name": "New City Press",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "536"
@@ -641,7 +641,7 @@
             "media_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481968",
             "publisher_name": "New City Press",
-            "publishing_date": "2003",
+            "publishing_year": "2003",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -681,7 +681,7 @@
             "media_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565482107",
             "publisher_name": "New City Press",
-            "publishing_date": "2004",
+            "publishing_year": "2004",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "536"
@@ -748,7 +748,7 @@
             "media_name": "On Free Choice of the Will (Hackett Classics)",
             "isbn": "0872201880",
             "publisher_name": "Hackett Publishing Company, Inc",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "192"
@@ -807,7 +807,7 @@
             "media_name": "Confessions",
             "isbn": "0-385-02955-1",
             "publisher_name": "Image Books",
-            "publishing_date": "1960",
+            "publishing_year": "1960",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "448"
@@ -871,7 +871,7 @@
             "media_name": "The Sayings of the Desert Fathers: The Alphabetical Collection",
             "isbn": "0879079592",
             "publisher_name": "Liturgical Press",
-            "publishing_date": "1984",
+            "publishing_year": "1984",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "269"
@@ -926,7 +926,7 @@
             "isbn": "0809123878",
             "publisher_name": "Paulist Press",
             "edition": "11",
-            "publishing_date": "1983",
+            "publishing_year": "1983",
             "primary_language": "Aramaic",
             "media_type": "Paperback",
             "page_count": "336"
@@ -973,7 +973,7 @@
             "media_name": "Origen: An Exhortation to Martyrdom, Prayer, and Selected Works",
             "isbn": "0809121980",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1979",
+            "publishing_year": "1979",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "293"
@@ -1035,7 +1035,7 @@
             "media_name": "Gregory Palamas: The Triads (Classics of Western Spirituality)",
             "isbn": "0809124475",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1982",
+            "publishing_year": "1982",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "192"
@@ -1094,7 +1094,7 @@
             "media_name": "John Climacus: The Ladder of Divine Ascent (Classics of Western Spirituality (Paperback))",
             "isbn": "9780809123308",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1988",
+            "publishing_year": "1988",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "336"
@@ -1183,7 +1183,7 @@
             "media_name": "Hildegard of Bingen: Scivias (Classics of Western Spirituality (Paperback))",
             "isbn": "0809131307",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1990",
+            "publishing_year": "1990",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "576"

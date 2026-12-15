@@ -5,7 +5,7 @@
             "isbn": "9780802034557",
             "publisher_name": "University of Toronto Press",
             "edition": "5",
-            "publishing_date": "1992",
+            "publishing_year": "1992",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "810"
@@ -80,7 +80,7 @@
             "isbn": "080203439X",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "edition": "1",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -156,7 +156,7 @@
             "media_name": "Understanding and Being: An Introduction and Companion to Insight : The Halifax Lectures (Toronto sudies in theology)",
             "isbn": "0889469091",
             "publisher_name": "Edwin Mellen Pr",
-            "publishing_date": "1980",
+            "publishing_year": "1980",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -213,7 +213,7 @@
             "media_name": "Philosophical and Theological Papers, 1958-1964: Volume 6 (Collected Works of Bernard Lonergan)",
             "isbn": "0802034748",
             "publisher_name": "University of Toronto Press",
-            "publishing_date": "1996",
+            "publishing_year": "1996",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "306"
@@ -294,7 +294,7 @@
             "media_name": "Collected Works of Bernard Lonergan: Topics in Education : The Cincinnati Lectures of 1959 on the Philosophy of Education",
             "isbn": "0802034403",
             "publisher_name": "Univ of Toronto Pr",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -349,7 +349,7 @@
             "media_name": "Collected Works of Bernard Lonergan: Topics in Education : The Cincinnati Lectures of 1959 on the Philosophy of Education",
             "isbn": "0802034403",
             "publisher_name": "Univ of Toronto Pr",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -405,7 +405,7 @@
             "isbn": "0802086381",
             "publisher_name": "University of Toronto Press",
             "edition": "2",
-            "publishing_date": "2004",
+            "publishing_year": "2004",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -477,7 +477,7 @@
             "isbn": "080208222X",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "edition": "1",
-            "publishing_date": "1998",
+            "publishing_year": "1998",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "336"
@@ -522,7 +522,7 @@
             "isbn": "1442647116",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "edition": "1",
-            "publishing_date": "2014",
+            "publishing_year": "2014",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -562,7 +562,7 @@
             "media_name": "A second collection: Papers",
             "isbn": "0232512809",
             "publisher_name": "Darton, Longman and Todd",
-            "publishing_date": "1974",
+            "publishing_year": "1974",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -601,7 +601,7 @@
             "media_name": "A Second Collection (Collected Works of Bernard Lonergan, Vol. 13)",
             "isbn": "0802079431",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
-            "publishing_date": "2015",
+            "publishing_year": "2015",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "302"
@@ -700,7 +700,7 @@
             "media_name": "Grace and freedom : operative grace in the thought of St Thomas Aquinas",
             "isbn": "0232511462",
             "publisher_name": "New York : Darton, Longman and Todd ; Herder and Herder",
-            "publishing_date": "1971",
+            "publishing_year": "1971",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "187"
@@ -754,7 +754,7 @@
         "publication": {
             "media_name": "Verbum: Word and Idea in Aquinas",
             "publisher_name": "Darton, Longman Todd",
-            "publishing_date": "1968",
+            "publishing_year": "1968",
             "media_type": "Paper Book",
             "page_count": "300"
         },
@@ -805,7 +805,7 @@
             "media_name": "The way to Nicea : the dialectical development of trinitarian theology",
             "isbn": "0232513546",
             "publisher_name": "Darton, Longman &amp; Todd",
-            "publishing_date": "1976",
+            "publishing_year": "1976",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "142"
@@ -851,7 +851,7 @@
         "publication": {
             "media_name": "Collection",
             "publisher_name": "[New York] Herder and Herder [1967]",
-            "publishing_date": "1967",
+            "publishing_year": "1967",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "280"
@@ -882,7 +882,7 @@
             "media_name": "The complete stories",
             "isbn": "0374127522",
             "publisher_name": "New York, Farrar, Straus and Giroux [1971]",
-            "publishing_date": "1971",
+            "publishing_year": "1971",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "555"
@@ -913,7 +913,7 @@
             "media_name": "The service of the small paraklesis, Intercessory prayer, to the most Holy Theotokos = Akolouthia tou mikrou parakletikou kanonos eis ten Hyperagian Theotokon",
             "isbn": "0917651014",
             "publisher_name": "Holy Cross Orthodox Press, c1984",
-            "publishing_date": "1984",
+            "publishing_year": "1984",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "38"
@@ -957,7 +957,7 @@
             "media_name": "Legio Mariae: The Official Handbook of the Legion of Mary",
             "publisher_name": "Concilium Legionis Mariae",
             "edition": "11",
-            "publishing_date": "1965",
+            "publishing_year": "1965",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -987,7 +987,7 @@
             "media_name": "Divine mercy in my soul : the diary of the servant of God, Sister M. Faustina Kowalska",
             "isbn": "0944203043",
             "publisher_name": "Marian Press",
-            "publishing_date": "1987",
+            "publishing_year": "1987",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "697"
@@ -1025,7 +1025,7 @@
         "publication": {
             "media_name": "Saint Catherine Laboure\u0301, of the Miraculous Medal",
             "publisher_name": "New York, Farrar, Straus and Cudahy [1958]",
-            "publishing_date": "1958",
+            "publishing_year": "1958",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "239"
@@ -1061,7 +1061,7 @@
             "media_name": "Our restless heart : the Augustinian tradition",
             "isbn": "1570754748",
             "publisher_name": "Orbis Books",
-            "publishing_date": "2003",
+            "publishing_year": "2003",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "172"
@@ -1101,7 +1101,7 @@
             "media_name": "The heart : an analysis of human and divine affectivity",
             "isbn": "0819906654",
             "publisher_name": "Franciscan Herald Press, c1977",
-            "publishing_date": "1977",
+            "publishing_year": "1977",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "182"
@@ -1137,7 +1137,7 @@
             "media_name": "John Henry Newman: His Life & Work",
             "isbn": "0195203879",
             "publisher_name": "Oxford University Press",
-            "publishing_date": "1982",
+            "publishing_year": "1982",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "160"
@@ -1173,7 +1173,7 @@
         "publication": {
             "media_name": "To see Peter;: A Lutheran minister's journey to the eternal city;",
             "publisher_name": "David McKay Company, Inc",
-            "publishing_date": "1953",
+            "publishing_year": "1953",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "192"
@@ -1214,7 +1214,7 @@
             "media_name": "Sources of Renewal: The Implementation of Vatican II",
             "isbn": "0060641886",
             "publisher_name": "Harper and Row",
-            "publishing_date": "1980",
+            "publishing_year": "1980",
             "primary_language": "Polish",
             "media_type": "Hardcover",
             "page_count": "437"
@@ -1269,7 +1269,7 @@
             "media_name": "Altogether Gift: A Trinitarian Spirituality",
             "isbn": "1570753334",
             "publisher_name": "Orbis Books",
-            "publishing_date": "2018",
+            "publishing_year": "2018",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "192"
@@ -1317,7 +1317,7 @@
             "media_name": "Hail, Holy Queen",
             "isbn": "0385501684",
             "publisher_name": "Doubleday",
-            "publishing_date": "2001",
+            "publishing_year": "2001",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "208"

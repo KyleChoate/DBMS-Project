@@ -4,7 +4,7 @@
             "media_name": "Marguerite Porete: The Mirror of Simple Souls (Classics of Western Spirituality)",
             "isbn": "0809134276",
             "publisher_name": "Paulist Pr",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "288"
@@ -57,7 +57,7 @@
             "media_name": "Hadewijch: The Complete Works (Classics of Western Spirituality)",
             "isbn": "0809122979",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1981",
+            "publishing_year": "1981",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "448"
@@ -116,7 +116,7 @@
             "media_name": "Meister Eckhart: The Essential Sermons, Commentaries, Treatises and Defense (Classics of Western Spirituality)",
             "isbn": "0809123703",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1981",
+            "publishing_year": "1981",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "384"
@@ -185,7 +185,7 @@
             "media_name": "Bernard of Clairvaux: Selected Works (The Classics of Western Spirituality)",
             "isbn": "0809129175",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1987",
+            "publishing_year": "1987",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "352"
@@ -255,7 +255,7 @@
             "media_name": "Classics of Western Spirituality: Henry Suso: The Exemplar, with Two German Sermons",
             "isbn": "9780809129867",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1989",
+            "publishing_year": "1989",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "448"
@@ -315,7 +315,7 @@
             "media_name": "Maria Maddalena de' Pazzi: Selected Revelations (Classics of Western Spirituality)",
             "isbn": "0809139235",
             "publisher_name": "Paulist Pr",
-            "publishing_date": "2000",
+            "publishing_year": "2000",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -371,7 +371,7 @@
             "media_name": "Francis and Clare: The Complete Works (The Classics of Western Spirituality)",
             "isbn": "0809124467",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1986",
+            "publishing_year": "1986",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "272"
@@ -439,7 +439,7 @@
             "media_name": "Western Asceticism [The Library Of Christian Classics Volume XII]",
             "isbn": "0664220126",
             "publisher_name": "The Westminster Press",
-            "publishing_date": "1958",
+            "publishing_year": "1958",
             "media_type": "Hardcover"
         },
         "item": {},
@@ -484,7 +484,7 @@
             "media_name": "Gregory the Great: Perfection in Imperfection (Transformation of the Classical Heritage)",
             "isbn": "0520068726",
             "publisher_name": "University of California Press",
-            "publishing_date": "1991",
+            "publishing_year": "1991",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -531,7 +531,7 @@
             "media_name": "The Red Lacquered Gate: The Early Days of the Columban Fathers and the Courage and Faith of its Founder, Fr. Edward Galvin",
             "isbn": "1499027303",
             "publisher_name": "XLIBRIS",
-            "publishing_date": "2014",
+            "publishing_year": "2014",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -570,7 +570,7 @@
             "isbn": "0385127367",
             "publisher_name": "Doubleday & Company",
             "edition": "1",
-            "publishing_date": "1978",
+            "publishing_year": "1978",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "272"
@@ -606,7 +606,7 @@
             "media_name": "Toward a Theology of Beauty",
             "isbn": "0814622720",
             "publisher_name": "Liturgical Press",
-            "publishing_date": "1996",
+            "publishing_year": "1996",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "108"
@@ -649,7 +649,7 @@
             "media_name": "Enjoying God's Beauty",
             "isbn": "0814624863",
             "publisher_name": "Liturgical Press",
-            "publishing_date": "1999",
+            "publishing_year": "1999",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "152"
@@ -694,7 +694,7 @@
         "publication": {
             "media_name": "Divinarum Personarum Conceptionen Analogicam",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1957",
+            "publishing_year": "1957",
             "media_type": "Paperback"
         },
         "item": {},
@@ -728,7 +728,7 @@
         "publication": {
             "media_name": "Divinarum Personarun Conceptionem Analogicam",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1959",
+            "publishing_year": "1959",
             "media_type": "Paper Book"
         },
         "item": {},
@@ -762,7 +762,7 @@
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1964",
+            "publishing_year": "1964",
             "media_type": "Paperback"
         },
         "item": {},
@@ -799,7 +799,7 @@
             "isbn": "0809121212",
             "publisher_name": "Paulist Press",
             "edition": "1",
-            "publishing_date": "1978",
+            "publishing_year": "1978",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "384"
@@ -846,7 +846,7 @@
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1964",
+            "publishing_year": "1964",
             "media_type": "Paperback"
         },
         "item": {},
@@ -881,7 +881,7 @@
         "publication": {
             "media_name": "De Deo Trino Pars Analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1961",
+            "publishing_year": "1961",
             "media_type": "Paperback"
         },
         "item": {},
@@ -916,7 +916,7 @@
         "publication": {
             "media_name": "De Deo Trino Pars Analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1961",
+            "publishing_year": "1961",
             "media_type": "Paperback"
         },
         "item": {},
@@ -951,7 +951,7 @@
         "publication": {
             "media_name": "De Deo Trino Pars analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1961",
+            "publishing_year": "1961",
             "media_type": "Paperback"
         },
         "item": {},
@@ -986,7 +986,7 @@
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1961",
+            "publishing_year": "1961",
             "media_type": "Paperback"
         },
         "item": {},
@@ -1021,7 +1021,7 @@
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
-            "publishing_date": "1956",
+            "publishing_year": "1956",
             "media_type": "Paperback"
         },
         "item": {},
@@ -1057,7 +1057,7 @@
             "media_name": "Grace and Freedom",
             "isbn": "0232511462",
             "publisher_name": "Darton,Longman & Todd Ltd",
-            "publishing_date": "1971",
+            "publishing_year": "1971",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -1103,7 +1103,7 @@
             "media_name": "Verbum: Word and Idea in Aquinas, Volume 2 (Collected Works of Bernard Lonergan)",
             "isbn": "0802079881",
             "publisher_name": "University of Toronto Press",
-            "publishing_date": "1997",
+            "publishing_year": "1997",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "320"

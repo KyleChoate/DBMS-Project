@@ -754,7 +754,7 @@
   "pages": "272 "
 },"315808670": {
   "books_id": "315808670",
-  "title": "Western Asceticism [The Library Of Christian Classics Volume XII]",
+  "title": "The Library Of Christian Classics, Vol. 12: Western Asceticism",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Chadwick, Owen",
@@ -1792,12 +1792,12 @@
 },
 "315865192": {
   "books_id": "315865192",
-  "title": "Verbum: Word and Idea in Aquinas, Volume 2 (Collected Works of Bernard Lonergan)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 2: Verbum: Word and Idea in Aquinas",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
   "primaryauthorrole": "Author",
-  "secondaryauthor": "Doran S.J., Robert|Crowe S.J., Frederick",
+  "secondaryauthor": "Doran, Robert|Crowe, Frederick",
   "secondaryauthorroles": "Editor|Editor",
   "authors": [{
     "lf": "Lonergan, Bernard",
@@ -1805,13 +1805,13 @@
     "role": "Author"
   },
   {
-    "lf": "Doran S.J., Robert",
-    "fl": "Robert Doran S.J.",
+    "lf": "Doran, Robert",
+    "fl": "Robert Doran",
     "role": "Editor"
   },
   {
-    "lf": "Crowe S.J., Frederick",
-    "fl": "Frederick Crowe S.J.",
+    "lf": "Crowe, Frederick",
+    "fl": "Frederick Crowe",
     "role": "Editor"
   }],
   "tags": ["Catholicism",
