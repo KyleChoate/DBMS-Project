@@ -485,7 +485,7 @@
   },
   {
     "lf": "Deferrari, Roy",
-    "fl": "Roy Deferrari",
+    "fl": "Roy J. Deferrari",
     "role": "Editor"
   }],
   "tags": ["Saint Augustine: Letters",
@@ -1150,8 +1150,8 @@
   "secondaryauthor": "Schuhmacher, Matthew A.",
   "secondaryauthorroles": "Translator",
   "authors": [{
-    "lf": "Saint Augustine",
-    "fl": "Saint Augustine",
+    "lf": "Saint Augustine of Hippo",
+    "fl": "Saint Augustine of Hippo",
     "role": "Author"
   },
   {
@@ -1159,7 +1159,7 @@
     "fl": "Matthew A. Schuhmacher",
     "role": "Translator"
   }],
-  "tags": ["Saint Augustine: Against Julian",
+  "tags": ["Saint Augustine of Hippo: Against Julian",
   "Theology",
   "Apologetics",
   "Heresy",
@@ -1230,14 +1230,14 @@
   "title": "The Fathers of the Church, Vol. 8: St. Augustine City of God Books 1-8",
   "sortcharacter": "1",
   "public": "true",
-  "primaryauthor": "Saint Augustine",
+  "primaryauthor": "Saint Augustine of Hippo",
   "primaryauthorrole": "Author",
   "authors": [{
-    "lf": "Saint Augustine",
-    "fl": "Saint Augustine",
+    "lf": "Saint Augustine of Hippo",
+    "fl": "Saint Augustine of Hippo",
     "role": "Author"
   }],
-  "tags": ["Saint Augustine: The City of God",
+  "tags": ["Saint Augustine of Hippo: The City of God",
   "Apologetics"],
   "tagidA": [45960,
   1036059,
@@ -1261,7 +1261,7 @@
   "ean": ["0813200083"],
   "publication": "Catholic Univ of Amer Pr (1950), 401 pages",
   "date": "1950",
-  "summary": "The Fathers of the Church, Vol. 8: St. Augustine City of God Books 1-8 by Saint Augustine (1950)",
+  "summary": "The Fathers of the Church, Vol. 8: St. Augustine City of God Books 1-8 by Saint Augustine of Hippo (1950)",
   "language": ["English"],
   "language_codeA": ["eng"],
   "originallanguage": ["Latin"],
@@ -1298,17 +1298,17 @@
 },
 "298244990": {
   "books_id": "298244990",
-  "title": "The Fathers of the Church, Vol. 14: Saint Augustine: The City of God, Books 9-16",
+  "title": "The Fathers of the Church, Vol. 14: Saint Augustine of Hippo: The City of God, Books 9-16",
   "sortcharacter": "1",
   "public": "true",
-  "primaryauthor": "Saint Augustine",
+  "primaryauthor": "Saint Augustine of Hippo",
   "primaryauthorrole": "Author",
   "authors": [{
-    "lf": "Saint Augustine",
-    "fl": "Saint Augustine",
+    "lf": "Saint Augustine of Hippo",
+    "fl": "Saint Augustine of Hippo",
     "role": "Author"
   }],
-  "tags": ["Saint Augustine: The City of God",
+  "tags": ["Saint Augustine of Hippo: The City of God",
   "Apologetics",
   "Platonism"],
   "tagidA": [428256,
@@ -1333,7 +1333,7 @@
   "ean": ["0813200148"],
   "publication": "Catholic Univ of Amer Pr (1952), 567 pages",
   "date": "1952",
-  "summary": "The Fathers of the Church, Vol. 14: Saint Augustine: The City of God, Books 9-16 by Saint Augustine (1952)",
+  "summary": "The Fathers of the Church, Vol. 14: Saint Augustine of Hippo: The City of God, Books 9-16 by Saint Augustine of Hippo (1952)",
   "language": ["English"],
   "language_codeA": ["eng"],
   "originallanguage": ["Latin"],
@@ -1381,7 +1381,7 @@
   "secondaryauthorroles": "Translator|Editor",
   "authors": [{
     "lf": "Augustine, Saint",
-    "fl": "Saint Augustine",
+    "fl": "Saint Augustine of Hippo",
     "role": "Author"
   },
   {
@@ -1394,7 +1394,7 @@
     "fl": "Roy Deferrari",
     "role": "Editor"
   }],
-  "tags": ["Saint Augustine: The City of God",
+  "tags": ["Saint Augustine of Hippo: The City of God",
   "Apologetics",
   "Septuagint",
   "Theology",
@@ -1422,7 +1422,7 @@
   "ean": ["0813200245"],
   "publication": "Catholic Univ of Amer Pr (1954), 561 pages",
   "date": "1954",
-  "summary": "The Fathers of the Church, Vol. 24: St. Augustine The City of God Books 17-22 by Saint Augustine (1954)",
+  "summary": "The Fathers of the Church, Vol. 24: St. Augustine The City of God Books 17-22 by Saint Augustine of Hippo (1954)",
   "language": ["English"],
   "language_codeA": ["eng"],
   "originallanguage": ["English"],
@@ -3743,7 +3743,7 @@
     "role": "Author"
   },
   {
-    "lf": "Donna, Sr. Rose Bernard",
+    "lf": "Donna, Rose Bernard",
     "fl": "Sr. Rose Bernard Donna",
     "role": "Translator"
   }],

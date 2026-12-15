@@ -1,9 +1,9 @@
-{
-    "298006473": {
+[
+    {
         "publication": {
             "media_name": "Treatises on Marriage and Other Subjects",
             "publisher_name": "Catholic University of America Press",
-            "publishing_date": "1955",
+            "publishing_year": "1955",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "463"
@@ -112,11 +112,11 @@
             "Perseverance"
         ]
     },
-    "298037706": {
+    {
         "publication": {
             "media_name": "The Retractations",
             "publisher_name": "Catholic University of America Press",
-            "publishing_date": "1968",
+            "publishing_year": "1968",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "321"
@@ -148,11 +148,11 @@
             "History"
         ]
     },
-    "298038185": {
+    {
         "publication": {
             "media_name": "Christian Instruction, Admonition and Grace, the Christian Combat, and Enchiridion",
             "publisher_name": "Cima Pub. Co",
-            "publishing_date": "1947",
+            "publishing_year": "1947",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "494"
@@ -224,13 +224,13 @@
             "Scripture"
         ]
     },
-    "298039032": {
+    {
         "publication": {
             "media_name": "The Happy Life, Answer to Skeptics, Divine Providence and the Problem of Evil, Soliloquies",
             "isbn": "0813200059",
             "publisher_name": "Catholic Univ of Amer Pr",
             "edition": "1",
-            "publishing_date": "1948",
+            "publishing_year": "1948",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -300,12 +300,12 @@
             "Evil"
         ]
     },
-    "298039419": {
+    {
         "publication": {
             "media_name": "The Immortality of the Soul; The Magnitude of the Soul; On Music; The Advantage of Believing; On Faith in Things Unseen",
             "isbn": "0813213193",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "489"
@@ -376,12 +376,12 @@
             "Life"
         ]
     },
-    "298229971": {
+    {
         "publication": {
             "media_name": "St. Augustine Letters (1 - 82)",
             "isbn": "0813200121",
             "publisher_name": "Fathers of the Church, Inc",
-            "publishing_date": "1951",
+            "publishing_year": "1951",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -392,7 +392,7 @@
         },
         "publication_contributors": [
             {
-                "name": "Roy Deferrari",
+                "name": "Roy J. Deferrari",
                 "role": "Editor"
             }
         ],
@@ -413,12 +413,12 @@
             "Catholicism"
         ]
     },
-    "298233109": {
+    {
         "publication": {
             "media_name": "St. Augustine Letters (83-130)",
             "isbn": "0813200180",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1953",
+            "publishing_year": "1953",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -448,12 +448,12 @@
             "Donatism"
         ]
     },
-    "298235474": {
+    {
         "publication": {
             "media_name": "St. Augustine Letters (204-270)",
             "isbn": "0813200326",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1956",
+            "publishing_year": "1956",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -478,12 +478,12 @@
             "Theology"
         ]
     },
-    "298238868": {
+    {
         "publication": {
             "media_name": "St. Augustine Letters (131-164)",
             "isbn": "0813200202",
             "publisher_name": "Catholic University of America Press",
-            "publishing_date": "1953",
+            "publishing_year": "1953",
             "media_type": "Hardcover"
         },
         "item": {},
@@ -507,12 +507,12 @@
             "Theology"
         ]
     },
-    "298242200": {
+    {
         "publication": {
             "media_name": "St. Augustine Letters (165-203)",
             "isbn": "081320030X",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1956",
+            "publishing_year": "1956",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -582,12 +582,12 @@
             "Theology"
         ]
     },
-    "298243923": {
+    {
         "publication": {
             "media_name": "St. Augustine Sermons",
             "isbn": "0385503113",
             "publisher_name": "Image Books/Doubleday",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "231"
@@ -692,12 +692,12 @@
             "Liturgy"
         ]
     },
-    "298244262": {
+    {
         "publication": {
             "media_name": "St. Augustine Against Julian",
             "isbn": "0813214009",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2004",
+            "publishing_year": "2004",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -717,7 +717,7 @@
                 "work_name": "Against Julian",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -731,12 +731,12 @@
             "Original Sin"
         ]
     },
-    "298244663": {
+    {
         "publication": {
             "media_name": "St. Augustine City of God Books 1-8",
             "isbn": "0813200083",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1950",
+            "publishing_year": "1950",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -751,7 +751,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -761,12 +761,12 @@
             "Apologetics"
         ]
     },
-    "298244990": {
+    {
         "publication": {
-            "media_name": "Saint Augustine: The City of God, Books 9-16",
+            "media_name": "Saint Augustine of Hippo: The City of God, Books 9-16",
             "isbn": "0813200148",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1952",
+            "publishing_year": "1952",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -781,7 +781,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -792,12 +792,12 @@
             "Platonism"
         ]
     },
-    "298245267": {
+    {
         "publication": {
             "media_name": "St. Augustine The City of God Books 17-22",
             "isbn": "0813200245",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1954",
+            "publishing_year": "1954",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "561"
@@ -822,7 +822,7 @@
                 "work_name": "The City of God",
                 "work_contributors": [
                     {
-                        "name": "Saint Augustine",
+                        "name": "Saint Augustine of Hippo",
                         "role": "Author"
                     }
                 ]
@@ -835,12 +835,12 @@
             "Roman Empire"
         ]
     },
-    "298246374": {
+    {
         "publication": {
             "media_name": "Apologetical Works; Octavius",
             "isbn": "0813215552",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2008",
+            "publishing_year": "2008",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -907,12 +907,12 @@
             "Apologetics"
         ]
     },
-    "298254310": {
+    {
         "publication": {
             "media_name": "Saint Jerome Dogmatic and Polemical Works",
             "isbn": "0813200539",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1965",
+            "publishing_year": "1965",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -972,12 +972,12 @@
             "Apologetics"
         ]
     },
-    "298254615": {
+    {
         "publication": {
             "media_name": "Homilies (60-96)",
             "isbn": "0813214475",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2005",
+            "publishing_year": "2005",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -1074,12 +1074,12 @@
             "Liturgy"
         ]
     },
-    "298255080": {
+    {
         "publication": {
             "media_name": "St. Peter Chrysologus Selected Sermons; St. Valerian Homilies",
             "isbn": "0813213894",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2004",
+            "publishing_year": "2004",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -1118,12 +1118,12 @@
             "Liturgy"
         ]
     },
-    "298255622": {
+    {
         "publication": {
             "media_name": "Early Christian Biographies",
             "isbn": "0813200156",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1952",
+            "publishing_year": "1952",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1251,12 +1251,12 @@
             "Biography"
         ]
     },
-    "298256134": {
+    {
         "publication": {
             "media_name": "Fathers of the Church: Christ the Educator",
             "isbn": "0813200237",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1954",
+            "publishing_year": "1954",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1291,12 +1291,12 @@
             "Wealth"
         ]
     },
-    "298256951": {
+    {
         "publication": {
             "media_name": "St. John of Damascus Writings",
             "isbn": "0813200377",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1958",
+            "publishing_year": "1958",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1351,12 +1351,12 @@
             "Theology"
         ]
     },
-    "298257518": {
+    {
         "publication": {
             "media_name": "Writings of Saint Justin Martyr",
             "isbn": "0813200067",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1948",
+            "publishing_year": "1948",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "486"
@@ -1442,12 +1442,12 @@
             "Theology"
         ]
     },
-    "298269058": {
+    {
         "publication": {
             "media_name": "The Trinity",
             "isbn": "9780813213217",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -1478,12 +1478,12 @@
             "Theology"
         ]
     },
-    "298275380": {
+    {
         "publication": {
             "media_name": "Saint Basil Letters (1-185)",
             "isbn": "081320013X",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1951",
+            "publishing_year": "1951",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1569,13 +1569,13 @@
         ],
         "categories": []
     },
-    "298276256": {
+    {
         "publication": {
             "media_name": "St. Basil Letters (186-368)",
             "isbn": "0813200288",
             "publisher_name": "Catholic Univ of Amer Pr",
             "edition": "2",
-            "publishing_date": "1969",
+            "publishing_year": "1969",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "369"
@@ -1613,12 +1613,12 @@
         ],
         "categories": []
     },
-    "298277722": {
+    {
         "publication": {
             "media_name": "Funeral Orations",
             "isbn": "0813200229",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1953",
+            "publishing_year": "1953",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1714,13 +1714,13 @@
             "Funeral Orations"
         ]
     },
-    "298280845": {
+    {
         "publication": {
             "media_name": "Saint Ambrose Hexameron, Paradise, Cain and Abel",
             "isbn": "0813200423",
             "publisher_name": "Catholic Univ of Amer Pr",
             "edition": "1",
-            "publishing_date": "1961",
+            "publishing_year": "1961",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1777,12 +1777,12 @@
             "Theology"
         ]
     },
-    "298283806": {
+    {
         "publication": {
             "media_name": "The Mysteries, The Holy Spirit, The Sacrament of the Incarnation of our Lord, The Sacraments",
             "isbn": "0813213436",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -1848,12 +1848,12 @@
             "Theology"
         ]
     },
-    "298287331": {
+    {
         "publication": {
             "media_name": "Sermons (81-186)",
             "isbn": "0813200474",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1964",
+            "publishing_year": "1964",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1891,13 +1891,13 @@
             "Theology"
         ]
     },
-    "298288794": {
+    {
         "publication": {
             "media_name": "Poems",
             "isbn": "0813200431",
             "publisher_name": "The Catholic University of America Press",
             "edition": "2",
-            "publishing_date": "1981",
+            "publishing_year": "1981",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1936,12 +1936,12 @@
             "Theology"
         ]
     },
-    "298294569": {
+    {
         "publication": {
             "media_name": "Lactantius The Minor Works",
             "isbn": "0813200547",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1965",
+            "publishing_year": "1965",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1998,12 +1998,12 @@
             "Theology"
         ]
     },
-    "298295249": {
+    {
         "publication": {
             "media_name": "Iberian Fathers; Martin of Braga; Paschasius of Dumium; Leander of Seville",
             "isbn": "0813200628",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1969",
+            "publishing_year": "1969",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2111,12 +2111,12 @@
             "Virtue"
         ]
     },
-    "298296283": {
+    {
         "publication": {
             "media_name": "Iberian Fathers; Braulio of Saragossa; Fructuosus of Braga",
             "isbn": "0813200636",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1969",
+            "publishing_year": "1969",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2209,12 +2209,12 @@
             "Theology"
         ]
     },
-    "298297264": {
+    {
         "publication": {
             "media_name": "Procatechesis and Catecheses (1-12)",
             "isbn": "081320061X",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1969",
+            "publishing_year": "1969",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2259,12 +2259,12 @@
             "Catechism"
         ]
     },
-    "298298043": {
+    {
         "publication": {
             "media_name": "Ascetical Works",
             "isbn": "081320058X",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1967",
+            "publishing_year": "1967",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2335,12 +2335,12 @@
             "Virtue"
         ]
     },
-    "298299407": {
+    {
         "publication": {
             "media_name": "The Life of St. Severin",
             "isbn": "0813200555",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1965",
+            "publishing_year": "1965",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2383,12 +2383,12 @@
             "Theology"
         ]
     },
-    "298300298": {
+    {
         "publication": {
             "media_name": "Niceta of Remesiana; Sulpicius Severus Writings; Vincent of Lerins Commonitories; Prosper of a Quitaine Grace and Free Will",
             "isbn": "0813200075",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1971",
+            "publishing_year": "1971",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "443"
@@ -2561,12 +2561,12 @@
             "Theology"
         ]
     },
-    "298301177": {
+    {
         "publication": {
             "media_name": "St. Caesarius of Arles Sermons (1-80)",
             "isbn": "0813200318",
             "publisher_name": "Catholic Univ of Amer Pr",
-            "publishing_date": "1956",
+            "publishing_year": "1956",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2615,12 +2615,12 @@
             "Theology"
         ]
     },
-    "298304512": {
+    {
         "publication": {
             "media_name": "St. Cyprian Letters (1-81)",
             "isbn": "0813200512",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "1965",
+            "publishing_year": "1965",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -2654,12 +2654,12 @@
             "Novatianism"
         ]
     },
-    "298642042": {
+    {
         "publication": {
             "media_name": "The Classics of Western Spirituality: The Fifty Spiritual Homilies and The Great Letter",
             "isbn": "0809104555",
             "publisher_name": "Paulist Press",
-            "publishing_date": "1992",
+            "publishing_year": "1992",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "298"
@@ -2726,4 +2726,4 @@
             "Theology"
         ]
     }
-}
+]

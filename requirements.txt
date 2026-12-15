@@ -1,1 +1,3 @@
 psycopg
+rich
+streamlit

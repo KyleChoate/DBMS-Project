@@ -1,8 +1,11 @@
 
 import argparse
 import json
+import logging
 import sys
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 importer_dir = Path(__file__).resolve().parent.parent
 data_dir = importer_dir.parent.parent / "data"
@@ -38,11 +41,11 @@ def get_json(file_path: Path) -> dict:
 # Does the heavy lifting to format a cleaned JSON and
 # make it capable of being converted to something that
 # cleanly plugs into a database stored procedure
-def generate_json_table(data: dict) -> dict:
+def generate_json_table(items_list: dict) -> dict:
 
-    result = {}
+    result = []
 
-    for item_id, attributes in data.items():
+    for attributes in items_list:
 
         # These are the tables that inserting a single item
         # will require possibly updating
@@ -69,8 +72,8 @@ def generate_json_table(data: dict) -> dict:
                     item_tables["publication"]["media_type"] = value
                 case "publisher_name":
                     item_tables["publication"]["publisher_name"] = value
-                case "publishing_date":
-                    item_tables["publication"]["publishing_date"] = value
+                case "publishing_year":
+                    item_tables["publication"]["publishing_year"] = value
                 case "edition":
                     item_tables["publication"]["edition"] = value
                 case "publishing_city":
@@ -176,7 +179,7 @@ def generate_json_table(data: dict) -> dict:
         item_tables["categories"] = general_tags
 
         # Save completed item_tables
-        result[item_id] = item_tables
+        result.append(item_tables)
 
     return result
 
@@ -191,25 +194,25 @@ def format_json(table: dict) -> str:
 def main(args: argparse.Namespace):
     target_path = args.path
 
-    print("***FINALIZING JSON***")
+    logger.info("***FINALIZING JSON***")
 
     import_path = data_dir / "clean" / target_path
 
     if not import_path.exists():
-        print(f"Error: '{target_path}' does not exist.", file=sys.stderr)
+        logger.error(f"'{target_path}' does not exist.")
         sys.exit(1)
 
     if import_path.is_file():
-        print(f"Processing File: {target_path}")
+        logger.info(f"Processing File: {target_path}")
         file_path = data_dir / "clean" / target_path
         create_export(file_path)
 
     elif import_path.is_dir():
-        print(f"Processing directory: {target_path}")
+        logger.info(f"Processing directory: {target_path}")
         # Recursively iterate over all files in the directory
         for item in import_path.rglob("*"): # rglob allows recursuon
             if item.is_file():
-                print(f"  - Found file: {item.name}")
+                logger.info(f"  - Reformatting file: {item.name}")
                 create_export(item)
 
 

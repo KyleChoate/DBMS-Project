@@ -1,12 +1,12 @@
 {
 "315868397": {
   "books_id": "315868397",
-  "title": "Insight, Volume 3 (Collected Works of Bernard Lonergan)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 3: Insight",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
   "primaryauthorrole": "Author",
-  "secondaryauthor": "Doran S.J., Robert|Crowe S.J., Frederick",
+  "secondaryauthor": "Doran, Robert|Crowe, Frederick",
   "secondaryauthorroles": "Editor|Editor",
   "authors": [{
     "lf": "Lonergan, Bernard",
@@ -14,13 +14,13 @@
     "role": "Author"
   },
   {
-    "lf": "Doran S.J., Robert",
-    "fl": "Robert Doran S.J.",
+    "lf": "Robert Doran",
+    "fl": "Robert Doran",
     "role": "Editor"
   },
   {
-    "lf": "Crowe S.J., Frederick",
-    "fl": "Frederick Crowe S.J.",
+    "lf": "Frederick Crowe",
+    "fl": "Frederick Crowe",
     "role": "Editor"
   }],
   "tags": ["Catholicism",
@@ -133,7 +133,7 @@
 },
 "315876651": {
   "books_id": "315876651",
-  "title": "Collection: Volume 4 (Collected Works of Bernard Lonergan)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 4: Collection",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
@@ -147,12 +147,12 @@
   },
   {
     "lf": "S.J., Robert Doran",
-    "fl": "Robert Doran S.J.",
+    "fl": "Robert Doran",
     "role": "Editor"
   },
   {
     "lf": "S.J., Frederick Crowe",
-    "fl": "Frederick Crowe S.J.",
+    "fl": "Frederick Crowe",
     "role": "Editor"
   }],
   "tags": ["Catholicism",
@@ -369,12 +369,12 @@
 },
 "315878680": {
   "books_id": "315878680",
-  "title": "Philosophical and Theological Papers, 1958-1964: Volume 6 (Collected Works of Bernard Lonergan)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 6: Philosophical and Theological Papers, 1958-1964",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
   "primaryauthorrole": "Author",
-  "secondaryauthor": "Croken, Robert|Doran S.J., Robert|Crowe S.J., Frederick",
+  "secondaryauthor": "Croken, Robert|Doran, Robert|Crowe, Frederick",
   "secondaryauthorroles": "Editor|Editor|Editor",
   "authors": [{
     "lf": "Lonergan, Bernard",
@@ -387,13 +387,13 @@
     "role": "Editor"
   },
   {
-    "lf": "Doran S.J., Robert",
-    "fl": "Robert Doran S.J.",
+    "lf": "Doran, Robert",
+    "fl": "Robert Doran",
     "role": "Editor"
   },
   {
-    "lf": "Crowe S.J., Frederick",
-    "fl": "Frederick Crowe S.J.",
+    "lf": "Crowe, Frederick",
+    "fl": "Frederick Crowe",
     "role": "Editor"
   }],
   "tags": ["Catholicism",
@@ -687,12 +687,12 @@
 },
 "315880636": {
   "books_id": "315880636",
-  "title": "Philosophical and Theological Papers, 1965-1980: Volume 17 (Collected Works of Bernard Lonergan)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 17: Philosophical and Theological Papers, 1965-1980",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
   "primaryauthorrole": "Author",
-  "secondaryauthor": "Croken, Robert|Doran S.J., Robert",
+  "secondaryauthor": "Croken, Robert|Doran, Robert",
   "secondaryauthorroles": "Editor|Editor",
   "authors": [{
     "lf": "Lonergan, Bernard",
@@ -705,8 +705,8 @@
     "role": "Editor"
   },
   {
-    "lf": "Doran S.J., Robert",
-    "fl": "Robert Doran S.J.",
+    "lf": "Doran, Robert",
+    "fl": "Robert Doran",
     "role": "Editor"
   }],
   "tags": ["Catholicism",
@@ -802,7 +802,7 @@
 },
 "315880883": {
   "books_id": "315880883",
-  "title": "For a New Political Economy: Volume 21 (Collected Works of Bernard Lonergan) (v. 21)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 21: For a New Political Economy",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
@@ -1023,7 +1023,7 @@
 },
 "315909334": {
   "books_id": "315909334",
-  "title": "A Second Collection (Collected Works of Bernard Lonergan, Vol. 13)",
+  "title": "Collected Works of Bernard Lonergan, Vol. 13: A Second Collection",
   "sortcharacter": "3",
   "public": "true",
   "primaryauthor": "Lonergan, Bernard",
@@ -1525,7 +1525,7 @@
   "primaryauthor": "O&#039;Connor, Flannery",
   "authors": [{
     "lf": "O&#039;Connor, Flannery",
-    "fl": "Flannery O&#039;Connor"
+    "fl": "Flannery O'Connor"
   }],
   "collections_idA": [1],
   "collections": ["Your library"],
@@ -1598,10 +1598,7 @@
   "primaryauthor": "Orthodox Eastern Church.,",
   "secondaryauthor": "Theosteriktos, Monachos|Theophanes, Hymnographos",
   "secondaryauthorroles": "|",
-  "authors": [{
-    "lf": "Orthodox Eastern Church.,",
-    "fl": "Orthodox Eastern Church.,"
-  },
+  "authors": [
   {
     "lf": "Theosteriktos, Monachos",
     "fl": "Monachos Theosteriktos"
@@ -1610,7 +1607,7 @@
     "lf": "Theophanes, Hymnographos",
     "fl": "Hymnographos Theophanes"
   }],
-  "tags": ["Eastern Orthodox",
+  "tags": [
   "Mary",
   "Prayer",
   "Liturgy",
@@ -1682,9 +1679,9 @@
   "primaryauthor": "Michael Dempsey, Concilium Legionis Mariae",
   "primaryauthorrole": "Author",
   "authors": [{
-    "lf": "Michael Dempsey, Concilium Legionis Mariae",
-    "fl": "Concilium Legionis Mariae Michael Dempsey",
-    "role": "Author"
+    "lf": "Michael Dempsey",
+    "fl": "Michael Dempsey",
+    "role": "Nihil Obstat"
   }],
   "collections_idA": [1],
   "collections": ["Your library"],

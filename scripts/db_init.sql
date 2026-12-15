@@ -23,6 +23,7 @@ DROP FUNCTION IF EXISTS insert_person;
 DROP FUNCTION IF EXISTS insert_category;
 DROP FUNCTION IF EXISTS fetch_category;
 DROP FUNCTION IF EXISTS get_publication;
+DROP PROCEDURE IF EXISTS insert_classification;
 
 -- Clears existing tables
 DROP TABLE IF EXISTS installment;
@@ -31,12 +32,9 @@ DROP TABLE IF EXISTS checkout;
 DROP TABLE IF EXISTS item;
 DROP TABLE IF EXISTS print;
 DROP TABLE IF EXISTS classification;
-DROP TABLE IF EXISTS parent_category;
 DROP TABLE IF EXISTS publication_contributor;
 DROP TABLE IF EXISTS work_contributor;
-DROP TABLE IF EXISTS category_association;
 DROP TABLE IF EXISTS publication;
-DROP TABLE IF EXISTS account;
 DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
@@ -86,29 +84,6 @@ CREATE TABLE item
     FOREIGN KEY (publication_id) REFERENCES publication(publication_id)
 );
 
-CREATE TABLE account
-(
-    zag_id          INT          NOT NULL,
-    password_hash   TEXT         NOT NULL, -- Note: Python should handle hashing/salting
-    email           VARCHAR(320) NOT NULL   UNIQUE, -- Internet standards limit address length at 320 chars
-    name            TEXT         NOT NULL,
-    PRIMARY KEY (zag_id)
-);
-
-CREATE TABLE checkout
-(
-    checkout_id     INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
-    item_id         INT     NOT NULL,
-    zag_id          INT     NOT NULL,
-    checkout_date   DATE    NOT NULL,
-    due_date        DATE    NOT NULL,
-    return_date     DATE,
-    FOREIGN KEY (item_id) REFERENCES item(item_id),
-    FOREIGN KEY (zag_id) REFERENCES account(zag_id),
-    CONSTRAINT valid_due_date CHECK (checkout_date < due_date),
-    CONSTRAINT valid_return_date CHECK (return_date IS NULL OR checkout_date <= return_date)
-    -- Python will check if a book is already checked out
-);
 
 CREATE TABLE work
 (
@@ -129,31 +104,20 @@ CREATE TABLE print
 
 CREATE TABLE category
 (
-    category_name TEXT NOT NULL, 
-    description TEXT,
-    PRIMARY KEY (category_name)
+    category_id     INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
+    category_name   TEXT    NOT NULL    UNIQUE, 
+    description     TEXT
 );
 
 
 CREATE TABLE classification
 (
-    category_name   TEXT  NOT NULL, 
-    work_id             INT NOT NULL,
-    PRIMARY KEY (category_name, work_id),
+    category_id INT NOT NULL,
+    work_id     INT NOT NULL,
+    PRIMARY KEY (category_id, work_id),
     FOREIGN KEY (work_id) REFERENCES work(work_id),
-    FOREIGN KEY (category_name) REFERENCES category(category_name)
+    FOREIGN KEY (category_id) REFERENCES category(category_id)
 );
-
-
-CREATE TABLE parent_category
-(
-    parent_name TEXT    NOT NULL, 
-    child_name  TEXT    NOT NULL,
-    PRIMARY KEY (parent_name, child_name),
-    FOREIGN KEY (parent_name) REFERENCES category(category_name),
-    FOREIGN KEY (child_name) REFERENCES category(category_name)
-);
-
 
 
 CREATE TABLE person
@@ -191,16 +155,6 @@ CREATE TABLE work_contributor
 );
 
 
-CREATE TABLE category_association
-(
-    category_name TEXT NOT NULL,
-    person_id     INT NOT NULL,
-    PRIMARY KEY (category_name, person_id),
-    FOREIGN KEY (category_name) REFERENCES category(category_name),
-    FOREIGN KEY (person_id) REFERENCES person(person_id)
-);
-
-
 CREATE TABLE series
 (
     series_id       INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
@@ -212,7 +166,7 @@ CREATE TABLE installment
 (
     publication_id  INT     NOT NULL,
     series_id       INT     NOT NULL,
-    volume          INT     NOT NULL,
+    volume          INT,
     PRIMARY KEY (publication_id, series_id)
 );
 
@@ -229,9 +183,6 @@ in work_contributor
 CREATE MATERIALIZED VIEW person_names AS
 WITH all_attributions AS 
 (
-    SELECT person_id, primary_name AS name
-    FROM person
-    UNION ALL
     SELECT person_id, publication_contributor_name AS name
     FROM publication_contributor
     UNION ALL
@@ -534,7 +485,7 @@ CREATE FUNCTION insert_category
     category_name   TEXT,
     description     TEXT
 )
-RETURNS TEXT
+RETURNS INT
 LANGUAGE SQL
 AS $$
     INSERT INTO category
@@ -547,7 +498,7 @@ AS $$
         category_name,
         description
     )
-    RETURNING category_name;
+    RETURNING category_id;
 $$;
 
 
@@ -564,13 +515,13 @@ CREATE FUNCTION fetch_category
     searched_category_name  TEXT,
     match_percent           REAL DEFAULT 1
 )
-RETURNS TEXT
+RETURNS INT
 LANGUAGE SQL
 AS $$
-    SELECT category_name
+    SELECT category_id
     FROM category
-    WHERE word_similarity(category_name, searched_category_name) >= match_percent
-    ORDER BY word_similarity(category_name, searched_category_name) DESC
+    WHERE similarity(category_name, searched_category_name) >= match_percent
+    ORDER BY similarity(category_name, searched_category_name) DESC
     LIMIT 1;
 $$;
 
@@ -591,4 +542,25 @@ AS $$
     FROM publication
     WHERE isbn = searched_isbn
         AND media_type = searched_media_type
+$$;
+
+
+-- classification
+CREATE PROCEDURE insert_classification
+(
+    category_id INT,
+    work_id     INT
+)
+LANGUAGE SQL
+AS $$
+    INSERT INTO classification
+    (
+        category_id,
+        work_id
+    )
+    VALUES
+    (
+        category_id,
+        work_id
+    )
 $$;

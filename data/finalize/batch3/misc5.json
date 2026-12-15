@@ -1,10 +1,10 @@
-{
-    "315948065": {
+[
+    {
         "publication": {
             "media_name": "Crossing the Threshold of Hope",
             "isbn": "0679765611",
             "publisher_name": "Knopf",
-            "publishing_date": "1995",
+            "publishing_year": "1995",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "256"
@@ -48,12 +48,12 @@
             "Faith"
         ]
     },
-    "315948275": {
+    {
         "publication": {
             "media_name": "Crossing the Threshold of Hope",
             "isbn": "0679765611",
             "publisher_name": "Knopf",
-            "publishing_date": "1995",
+            "publishing_year": "1995",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "256"
@@ -97,12 +97,12 @@
             "Faith"
         ]
     },
-    "315948370": {
+    {
         "publication": {
-            "media_name": "Surprised By Truth: 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
+            "media_name": "Surprised By Truth; 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
             "isbn": "0964261081",
             "publisher_name": "Basilica Press",
-            "publishing_date": "1994",
+            "publishing_year": "1994",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "272"
@@ -117,7 +117,7 @@
         ],
         "works": [
             {
-                "work_name": "Surprised By Truth: 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
+                "work_name": "Surprised By Truth; 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
                 "work_contributors": [
                     {
                         "name": "Patrick Madrid",
@@ -140,12 +140,12 @@
             "Priesthood"
         ]
     },
-    "315949399": {
+    {
         "publication": {
             "media_name": "No Greater Love",
             "isbn": "1577310063",
             "publisher_name": "New World Library",
-            "publishing_date": "1997",
+            "publishing_year": "1997",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "206"
@@ -213,13 +213,13 @@
             "Biography"
         ]
     },
-    "315949722": {
+    {
         "publication": {
             "media_name": "Rome Sweet Home: Our Journey to Catholicism",
             "isbn": "9780898704785",
             "publisher_name": "Ignatius Press",
             "edition": "1",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "182"
@@ -260,12 +260,12 @@
             "Contemporary"
         ]
     },
-    "315949999": {
+    {
         "publication": {
             "media_name": "The Seven Storey Mountain (Harvest/HBJ Book)",
             "isbn": "0156806797",
             "publisher_name": "HBJ/ Harvest",
-            "publishing_date": "1978",
+            "publishing_year": "1978",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "429"
@@ -299,12 +299,12 @@
             "History"
         ]
     },
-    "315950203": {
+    {
         "publication": {
             "media_name": "When Did We See You Lord",
             "isbn": "1592760686",
             "publisher_name": "Our Sunday Visitor",
-            "publishing_date": "2005",
+            "publishing_year": "2005",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "176"
@@ -359,12 +359,12 @@
             "Lust / Desire"
         ]
     },
-    "315952012": {
+    {
         "publication": {
-            "media_name": "The Heart of Centering Prayer: Nondual Christianity in Theory and Practice",
+            "media_name": "The Heart of Centering Prayer; Nondual Christianity in Theory and Practice",
             "isbn": "1611803144",
             "publisher_name": "Shambhala",
-            "publishing_date": "2016",
+            "publishing_year": "2016",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "256"
@@ -379,7 +379,7 @@
         ],
         "works": [
             {
-                "work_name": "The Heart of Centering Prayer: Nondual Christianity in Theory and Practice",
+                "work_name": "The Heart of Centering Prayer; Nondual Christianity in Theory and Practice",
                 "work_contributors": [
                     {
                         "name": "Cynthia Bourgeault",
@@ -399,13 +399,13 @@
             "Contemporary"
         ]
     },
-    "315952251": {
+    {
         "publication": {
             "media_name": "The Mysticism of the Cloud of Unknowing",
             "isbn": "0823220745",
             "publisher_name": "Fordham University Press",
             "edition": "2",
-            "publishing_date": "2000",
+            "publishing_year": "2000",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "285"
@@ -436,12 +436,12 @@
             "The Cloud of Unknowing"
         ]
     },
-    "315952363": {
+    {
         "publication": {
-            "media_name": "Lord, Teach Us to Pray: Christian Zen and the Inner Eye of Love",
+            "media_name": "Lord, Teach Us to Pray; Christian Zen and the Inner Eye of Love",
             "isbn": "0006275265",
             "publisher_name": "HarperCollins",
-            "publishing_date": "1991",
+            "publishing_year": "1991",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "352"
@@ -456,7 +456,7 @@
         ],
         "works": [
             {
-                "work_name": "Lord, Teach Us to Pray: Christian Zen and the Inner Eye of Love",
+                "work_name": "Lord, Teach Us to Pray; Christian Zen and the Inner Eye of Love",
                 "work_contributors": [
                     {
                         "name": "William Johnston",
@@ -475,11 +475,11 @@
             "The Body"
         ]
     },
-    "315952500": {
+    {
         "publication": {
             "media_name": "Transformation in Christ; on the Christian attitude of mind",
             "publisher_name": "New York, Longmans, Green",
-            "publishing_date": "1948",
+            "publishing_year": "1948",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "406"
@@ -525,12 +525,12 @@
             "Sobriety"
         ]
     },
-    "315952702": {
+    {
         "publication": {
             "media_name": "Voices of the passion : meditations for Lent and Easter",
             "isbn": "0806616059",
             "publisher_name": "Augsburg Pub. House, c1977",
-            "publishing_date": "1977",
+            "publishing_year": "1977",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "128"
@@ -539,12 +539,12 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "O. P. Kretzmann",
-                "role": "Unknown"
+                "name": "Kretzmann",
+                "role": "Author"
             },
             {
                 "name": "A. C. Oldsen",
-                "role": "Joint Author."
+                "role": "Author"
             }
         ],
         "works": [
@@ -552,12 +552,12 @@
                 "work_name": "Voices of the passion : meditations for Lent and Easter",
                 "work_contributors": [
                     {
-                        "name": "O. P. Kretzmann",
-                        "role": "Unknown"
+                        "name": "Kretzmann",
+                        "role": "Author"
                     },
                     {
                         "name": "A. C. Oldsen",
-                        "role": "Joint Author."
+                        "role": "Author"
                     }
                 ]
             }
@@ -576,12 +576,12 @@
             "Meditation"
         ]
     },
-    "315952977": {
+    {
         "publication": {
             "media_name": "Lent, a journey to resurrection : prayers and reflections for the penitential season",
             "isbn": "0879736054",
             "publisher_name": "Our Sunday Visitor, c1984",
-            "publishing_date": "1984",
+            "publishing_year": "1984",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "204"
@@ -614,12 +614,12 @@
             "Prayer"
         ]
     },
-    "315953218": {
+    {
         "publication": {
             "media_name": "Stories of God : an unauthorized biography",
             "isbn": "0883470853",
             "publisher_name": "Thomas More Press, c1978",
-            "publishing_date": "1978",
+            "publishing_year": "1978",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "203"
@@ -650,11 +650,11 @@
             "Systematic Theology"
         ]
     },
-    "315954604": {
+    {
         "publication": {
             "media_name": "The dark road to triumph; Passion Week sermons from a Paris pulpit, including meditations on the seven words from the cross",
             "publisher_name": "New York, Crowell [1960]",
-            "publishing_date": "1960",
+            "publishing_year": "1960",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "110"
@@ -686,11 +686,11 @@
             "The Passion"
         ]
     },
-    "315954872": {
+    {
         "publication": {
             "media_name": "The hungering dark",
             "publisher_name": "New York, Seabury Press [1968, c1969]",
-            "publishing_date": "1969",
+            "publishing_year": "1969",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "125"
@@ -721,12 +721,12 @@
             "Contemporary"
         ]
     },
-    "315954975": {
+    {
         "publication": {
             "media_name": "Gift and mystery : on the fiftieth anniversary of my priestly ordination",
             "isbn": "0385489633",
             "publisher_name": "Doubleday, [1996]",
-            "publishing_date": "1996",
+            "publishing_year": "1996",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "114"
@@ -760,12 +760,12 @@
             "Poland"
         ]
     },
-    "315955589": {
+    {
         "publication": {
             "media_name": "Banquets & beggars; dramas and meditations on six parables",
             "isbn": "0806614196",
             "publisher_name": "Minneapolis, Minn., Augsburg Pub. House [1974]",
-            "publishing_date": "1974",
+            "publishing_year": "1974",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "128"
@@ -794,12 +794,12 @@
             "Contemporary"
         ]
     },
-    "315972147": {
+    {
         "publication": {
             "media_name": "Burnt offerings : parables for 20th-century Christians",
             "isbn": "0687043751",
             "publisher_name": "Abingdon, c1977",
-            "publishing_date": "1977",
+            "publishing_year": "1977",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "96"
@@ -830,11 +830,11 @@
             "America"
         ]
     },
-    "315972249": {
+    {
         "publication": {
             "media_name": "The shaking of the foundations [sermons]",
             "publisher_name": "New York, C. Scribner's Sons",
-            "publishing_date": "1948",
+            "publishing_year": "1948",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "186"
@@ -868,11 +868,11 @@
             "Christology"
         ]
     },
-    "315972350": {
+    {
         "publication": {
             "media_name": "The weight of glory and other addresses",
             "publisher_name": "Macmillan",
-            "publishing_date": "1949",
+            "publishing_year": "1949",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "66"
@@ -902,12 +902,12 @@
             "Eschatology"
         ]
     },
-    "315972458": {
+    {
         "publication": {
-            "media_name": "Visions Of God: Four Medieval Mystics and Their Writings",
+            "media_name": "Visions Of God; Four Medieval Mystics and Their Writings",
             "isbn": "0553351990",
             "publisher_name": "Random House Publishing Group",
-            "publishing_date": "1994",
+            "publishing_year": "1994",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "256"
@@ -922,7 +922,7 @@
         ],
         "works": [
             {
-                "work_name": "Visions Of God: Four Medieval Mystics and Their Writings",
+                "work_name": "Visions Of God; Four Medieval Mystics and Their Writings",
                 "work_contributors": [
                     {
                         "name": "Karen Armstrong",
@@ -933,11 +933,11 @@
         ],
         "categories": []
     },
-    "315972753": {
+    {
         "publication": {
             "media_name": "The world is learning compassion",
             "publisher_name": "[Westwood N.J.] F. H. Revell Co. [1958]",
-            "publishing_date": "1958",
+            "publishing_year": "1958",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "251"
@@ -967,12 +967,12 @@
             "Contemporary"
         ]
     },
-    "315972837": {
+    {
         "publication": {
             "media_name": "A room called Remember : uncollected pieces",
             "isbn": "0060611634",
             "publisher_name": "Harper & Row, c1984",
-            "publishing_date": "1984",
+            "publishing_year": "1984",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "190"
@@ -1001,11 +1001,11 @@
             "Protestant"
         ]
     },
-    "315973231": {
+    {
         "publication": {
             "media_name": "In the hands of God",
             "publisher_name": "New York, Harper & Row [1967]",
-            "publishing_date": "1967",
+            "publishing_year": "1967",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "157"
@@ -1035,11 +1035,11 @@
             "Contemporary"
         ]
     },
-    "315975029": {
+    {
         "publication": {
             "media_name": "A faith for tough times",
             "publisher_name": "New York, Harper [1952]",
-            "publishing_date": "1952",
+            "publishing_year": "1952",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "128"
@@ -1068,12 +1068,12 @@
             "Contemporary"
         ]
     },
-    "315975220": {
+    {
         "publication": {
             "media_name": "The Historia pontificalis of John of Salisbury",
             "isbn": "0198222750",
             "publisher_name": "New York : Clarendon Press ; Oxford University Press",
-            "publishing_date": "1986",
+            "publishing_year": "1986",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "1"
@@ -1082,12 +1082,12 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "of Salisbury John, Bishop of Chartres",
+                "name": "John of Salisbury",
                 "role": "Unknown"
             },
             {
                 "name": "Marjorie Chibnall",
-                "role": "Unknown"
+                "role": "Editor"
             }
         ],
         "works": [
@@ -1095,12 +1095,12 @@
                 "work_name": "The Historia pontificalis of John of Salisbury",
                 "work_contributors": [
                     {
-                        "name": "of Salisbury John, Bishop of Chartres",
+                        "name": "John of Salisbury",
                         "role": "Unknown"
                     },
                     {
                         "name": "Marjorie Chibnall",
-                        "role": "Unknown"
+                        "role": "Editor"
                     }
                 ]
             }
@@ -1112,11 +1112,11 @@
             "History"
         ]
     },
-    "315975677": {
+    {
         "publication": {
             "media_name": "The mediaeval mind : a history of the development of thought and emotion in the Middle Ages",
             "publisher_name": "Harvard University Press",
-            "publishing_date": "1951",
+            "publishing_year": "1951",
             "primary_language": "English",
             "media_type": "Hardcover"
         },
@@ -1144,12 +1144,12 @@
             "Medieval"
         ]
     },
-    "315975910": {
+    {
         "publication": {
             "media_name": "Approaches to nature in the Middle Ages : papers of the Tenth Annual Conference of the Center for Medieval & Early Renaissance Studies",
             "isbn": "0866980512",
             "publisher_name": "Center for Medieval & Early Renaissance Studies",
-            "publishing_date": "1982",
+            "publishing_year": "1982",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "220"
@@ -1157,10 +1157,6 @@
         "item": {},
         "series": {},
         "publication_contributors": [
-            {
-                "name": "State University of New York at Binghamton) State University of New York at Binghamton.",
-                "role": "Unknown"
-            },
             {
                 "name": "Lawrence D. Roberts",
                 "role": "Unknown"
@@ -1170,10 +1166,6 @@
             {
                 "work_name": "Approaches to nature in the Middle Ages : papers of the Tenth Annual Conference of the Center for Medieval & Early Renaissance Studies",
                 "work_contributors": [
-                    {
-                        "name": "State University of New York at Binghamton) State University of New York at Binghamton.",
-                        "role": "Unknown"
-                    },
                     {
                         "name": "Lawrence D. Roberts",
                         "role": "Unknown"
@@ -1187,4 +1179,4 @@
             "Nature"
         ]
     }
-}
+]

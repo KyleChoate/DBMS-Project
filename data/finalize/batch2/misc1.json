@@ -1,10 +1,10 @@
-{
-    "298509392": {
+[
+    {
         "publication": {
             "media_name": "Holy places: Sacred sites in Catholicism",
             "isbn": "0670030813",
             "publisher_name": "Viking Studio",
-            "publishing_date": "2002",
+            "publishing_year": "2002",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "144"
@@ -55,12 +55,12 @@
             "Church History"
         ]
     },
-    "298509842": {
+    {
         "publication": {
             "media_name": "Teresa de Lisieux historia de una misi",
             "isbn": "8425400465",
             "publisher_name": "Barcelona Herder 1989",
-            "publishing_date": "1989",
+            "publishing_year": "1989",
             "primary_language": "Spanish",
             "media_type": "Paperback",
             "page_count": "370"
@@ -96,12 +96,12 @@
             "The Little Way"
         ]
     },
-    "298510010": {
+    {
         "publication": {
             "media_name": "There\u0301se\u0300 of Lisieux",
             "isbn": "0394537068",
             "publisher_name": "Pantheon Books, c1987",
-            "publishing_date": "1987",
+            "publishing_year": "1987",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "144"
@@ -133,13 +133,13 @@
             "Biography"
         ]
     },
-    "298510647": {
+    {
         "publication": {
             "media_name": "The First Urban Christians: The Social World of the Apostle Paul",
             "isbn": "0300098618",
             "publisher_name": "Yale University Press",
             "edition": "2",
-            "publishing_date": "2003",
+            "publishing_year": "2003",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "320"
@@ -174,12 +174,12 @@
             "Society"
         ]
     },
-    "298641947": {
+    {
         "publication": {
             "media_name": "Illuminations of Hildegard of Bingen",
             "isbn": "0939680211",
             "publisher_name": "Bear & Co., c1985",
-            "publishing_date": "1985",
+            "publishing_year": "1985",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "128"
@@ -224,11 +224,11 @@
             "Benedictine"
         ]
     },
-    "298641969": {
+    {
         "publication": {
-            "media_name": "St. Thomas Aquinas, the angel of the schools",
+            "media_name": "St. Thomas Aquinas, The Angel of the Schools",
             "publisher_name": "New York, Longmans, Green",
-            "publishing_date": "1942",
+            "publishing_year": "1942",
             "primary_language": "English",
             "media_type": "Paper Book",
             "page_count": "127"
@@ -237,7 +237,7 @@
         "series": {},
         "publication_contributors": [
             {
-                "name": "Ra&iuml;ssa Maritain",
+                "name": "Ra\u00efssa Maritain",
                 "role": "Unknown"
             },
             {
@@ -247,10 +247,10 @@
         ],
         "works": [
             {
-                "work_name": "St. Thomas Aquinas, the angel of the schools",
+                "work_name": "St. Thomas Aquinas, The Angel of the Schools",
                 "work_contributors": [
                     {
-                        "name": "Ra&iuml;ssa Maritain",
+                        "name": "Ra\u00efssa Maritain",
                         "role": "Unknown"
                     },
                     {
@@ -269,12 +269,12 @@
             "Doctors of the Church"
         ]
     },
-    "298642042": {
+    {
         "publication": {
             "media_name": "The fifty spiritual homilies ; and, The great letter",
             "isbn": "0809104555",
             "publisher_name": "Paulist Press, c1992",
-            "publishing_date": "1992",
+            "publishing_year": "1992",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "298"
@@ -326,12 +326,12 @@
             "Patristics"
         ]
     },
-    "301174625": {
+    {
         "publication": {
             "media_name": "Sermons on the Christian year",
             "isbn": "0879076119",
             "publisher_name": "Cistercian Publications, 1979-",
-            "publishing_date": "1979",
+            "publishing_year": "1979",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "236"
@@ -373,12 +373,12 @@
             "Cistercian Fathers"
         ]
     },
-    "301174797": {
+    {
         "publication": {
             "media_name": "The book of Margery Kempe",
             "isbn": "0140432515",
             "publisher_name": "New York, N.Y., U.S.A. : Penguin ; Viking Penguin",
-            "publishing_date": "1985",
+            "publishing_year": "1985",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "332"
@@ -409,12 +409,12 @@
             "Catholicism"
         ]
     },
-    "301174974": {
+    {
         "publication": {
             "media_name": "A holy tradition of working : passages from the writings of Eric Gill",
             "isbn": "0940262045",
             "publisher_name": "Lindisfarne Press, c1983",
-            "publishing_date": "1983",
+            "publishing_year": "1983",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "139"
@@ -445,12 +445,12 @@
             "Eric Gill"
         ]
     },
-    "301175072": {
+    {
         "publication": {
             "media_name": "Gertrude of Helfta : companion for the millennium",
             "isbn": "0965820912",
             "publisher_name": "Twin Towers",
-            "publishing_date": "1999",
+            "publishing_year": "1999",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "83"
@@ -483,12 +483,12 @@
             "Prayer"
         ]
     },
-    "301175155": {
+    {
         "publication": {
             "media_name": "Day by day with Saint Benedict",
             "isbn": "0814630421",
             "publisher_name": "Liturgical Press, c2005",
-            "publishing_date": "2005",
+            "publishing_year": "2005",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "267"
@@ -520,18 +520,21 @@
             "Catholicism"
         ]
     },
-    "301175278": {
+    {
         "publication": {
-            "media_name": "Systematic Theology, vol. 2: Existence and the Christ",
+            "media_name": "Existence and the Christ",
             "isbn": "0226803384",
             "publisher_name": "University of Chicago Press",
-            "publishing_date": "1975",
+            "publishing_year": "1975",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "195"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Systematic Theology",
+            "volume": 2
+        },
         "publication_contributors": [
             {
                 "name": "Paul Tillich",
@@ -540,7 +543,7 @@
         ],
         "works": [
             {
-                "work_name": "Systematic Theology, vol. 2: Existence and the Christ",
+                "work_name": "Existence and the Christ",
                 "work_contributors": [
                     {
                         "name": "Paul Tillich",
@@ -555,12 +558,12 @@
             "Systematic Theology"
         ]
     },
-    "301175916": {
+    {
         "publication": {
             "media_name": "Scholasticism: Personalities and Problems of Medieval Philosophy",
             "isbn": "8070211318",
             "publisher_name": "Vy\u0161ehrad",
-            "publishing_date": "1993",
+            "publishing_year": "1993",
             "primary_language": "Czech",
             "media_type": "Paper Book",
             "page_count": "146"
@@ -598,12 +601,12 @@
             "St. Thomas Aquinas"
         ]
     },
-    "301176109": {
+    {
         "publication": {
             "media_name": "Histoire de La Philosophie Scolastique Dans Les Pays-Bas Et La Principaute de Liege Jusqu'a La Revolution Francaise",
             "isbn": "9781289458904",
             "publisher_name": "Nabu Press",
-            "publishing_date": "2013",
+            "publishing_year": "2013",
             "primary_language": "French",
             "media_type": "Other"
         },
@@ -649,12 +652,12 @@
             "Doctors of the Church"
         ]
     },
-    "301176181": {
+    {
         "publication": {
             "media_name": "Philosophy and Civilization in the Middle Ages",
             "isbn": "0486443892",
             "publisher_name": "Dover Publications",
-            "publishing_date": "2005",
+            "publishing_year": "2005",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "320"
@@ -690,12 +693,12 @@
             "Aristotelian Metaphysics"
         ]
     },
-    "301176357": {
+    {
         "publication": {
             "media_name": "A Short History of Medieval Philosophy",
             "isbn": "0691019568",
             "publisher_name": "Princeton University Press",
-            "publishing_date": "1967",
+            "publishing_year": "1967",
             "primary_language": "English",
             "media_type": "Paperback",
             "page_count": "320"
@@ -738,12 +741,12 @@
             "Thomism"
         ]
     },
-    "301176564": {
+    {
         "publication": {
             "media_name": "A History of twelfth-century Western philosophy",
             "isbn": "0521258960",
             "publisher_name": "Cambridge University Press",
-            "publishing_date": "1988",
+            "publishing_year": "1988",
             "primary_language": "English",
             "media_type": "Hardcover",
             "page_count": "495"
@@ -790,12 +793,12 @@
             "Astronomy"
         ]
     },
-    "315516813": {
+    {
         "publication": {
             "media_name": "Catholic Moral Theology and Social Ethics",
             "isbn": "1626980543",
             "publisher_name": "Orbis Books",
-            "publishing_date": "2013",
+            "publishing_year": "2013",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -824,12 +827,12 @@
             "Catholicism"
         ]
     },
-    "315516994": {
+    {
         "publication": {
             "media_name": "Religion and Culture",
             "isbn": "0813221331",
             "publisher_name": "The Catholic University of America Press",
-            "publishing_date": "2013",
+            "publishing_year": "2013",
             "primary_language": "English",
             "media_type": "Paperback"
         },
@@ -873,4 +876,4 @@
             "Eastern Religions"
         ]
     }
-}
+]

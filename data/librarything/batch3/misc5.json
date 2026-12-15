@@ -235,7 +235,7 @@
 },
 "315948370": {
   "books_id": "315948370",
-  "title": "Surprised By Truth: 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
+  "title": "Surprised By Truth; 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Madrid, Patrick",
@@ -738,7 +738,7 @@
 },
 "315952012": {
   "books_id": "315952012",
-  "title": "The Heart of Centering Prayer: Nondual Christianity in Theory and Practice",
+  "title": "The Heart of Centering Prayer; Nondual Christianity in Theory and Practice",
   "sortcharacter": "5",
   "public": "true",
   "primaryauthor": "Bourgeault, Cynthia",
@@ -888,7 +888,7 @@
 },
 "315952363": {
   "books_id": "315952363",
-  "title": "Lord, Teach Us to Pray: Christian Zen and the Inner Eye of Love",
+  "title": "Lord, Teach Us to Pray; Christian Zen and the Inner Eye of Love",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Johnston, William",
@@ -1064,12 +1064,13 @@
   "secondaryauthorroles": "Joint Author.",
   "authors": [{
     "lf": "Kretzmann, O. P.",
-    "fl": "O. P. Kretzmann"
+    "fl": "Kretzmann",
+    "role": "Author"
   },
   {
     "lf": "Oldsen, A. C.",
     "fl": "A. C. Oldsen",
-    "role": "Joint Author."
+    "role": "Author"
   }],
   "tags": ["Lutheran",
   "Easter",
@@ -1748,7 +1749,7 @@
 },
 "315972458": {
   "books_id": "315972458",
-  "title": "Visions Of God: Four Medieval Mystics and Their Writings",
+  "title": "Visions Of God; Four Medieval Mystics and Their Writings",
   "sortcharacter": "1",
   "public": "true",
   "primaryauthor": "Armstrong, Karen",
@@ -2061,15 +2062,16 @@
   "title": "The Historia pontificalis of John of Salisbury",
   "sortcharacter": "5",
   "public": "true",
-  "primaryauthor": "John, of Salisbury, Bishop of Chartres",
+  "primaryauthor": "John of Salisbury",
   "secondaryauthor": "Chibnall, Marjorie",
   "authors": [{
-    "lf": "John, of Salisbury, Bishop of Chartres",
-    "fl": "of Salisbury John, Bishop of Chartres"
+    "lf": "John of Salisbury",
+    "fl": "John of Salisbury"
   },
   {
     "lf": "Chibnall, Marjorie",
-    "fl": "Marjorie Chibnall"
+    "fl": "Marjorie Chibnall",
+    "role": "Editor"
   }],
   "tags": ["Catholic",
   "Medieval",
@@ -2213,10 +2215,7 @@
   "public": "true",
   "primaryauthor": "State University of New York at Binghamton., State University of New York at Binghamton)",
   "secondaryauthor": "Roberts, Lawrence D.",
-  "authors": [{
-    "lf": "State University of New York at Binghamton., State University of New York at Binghamton)",
-    "fl": "State University of New York at Binghamton) State University of New York at Binghamton."
-  },
+  "authors": [
   {
     "lf": "Roberts, Lawrence D.",
     "fl": "Lawrence D. Roberts"
