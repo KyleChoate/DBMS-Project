@@ -32,12 +32,9 @@ DROP TABLE IF EXISTS checkout;
 DROP TABLE IF EXISTS item;
 DROP TABLE IF EXISTS print;
 DROP TABLE IF EXISTS classification;
-DROP TABLE IF EXISTS parent_category;
 DROP TABLE IF EXISTS publication_contributor;
 DROP TABLE IF EXISTS work_contributor;
-DROP TABLE IF EXISTS category_association;
 DROP TABLE IF EXISTS publication;
-DROP TABLE IF EXISTS account;
 DROP TABLE IF EXISTS work;
 DROP TABLE IF EXISTS category;
 DROP TABLE IF EXISTS person;
@@ -87,29 +84,6 @@ CREATE TABLE item
     FOREIGN KEY (publication_id) REFERENCES publication(publication_id)
 );
 
-CREATE TABLE account
-(
-    zag_id          INT          NOT NULL,
-    password_hash   TEXT         NOT NULL, -- Note: Python should handle hashing/salting
-    email           VARCHAR(320) NOT NULL   UNIQUE, -- Internet standards limit address length at 320 chars
-    name            TEXT         NOT NULL,
-    PRIMARY KEY (zag_id)
-);
-
-CREATE TABLE checkout
-(
-    checkout_id     INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
-    item_id         INT     NOT NULL,
-    zag_id          INT     NOT NULL,
-    checkout_date   DATE    NOT NULL,
-    due_date        DATE    NOT NULL,
-    return_date     DATE,
-    FOREIGN KEY (item_id) REFERENCES item(item_id),
-    FOREIGN KEY (zag_id) REFERENCES account(zag_id),
-    CONSTRAINT valid_due_date CHECK (checkout_date < due_date),
-    CONSTRAINT valid_return_date CHECK (return_date IS NULL OR checkout_date <= return_date)
-    -- Python will check if a book is already checked out
-);
 
 CREATE TABLE work
 (
@@ -146,17 +120,6 @@ CREATE TABLE classification
 );
 
 
-CREATE TABLE parent_category
-(
-    parent_id   INT     NOT NULL, 
-    child_id    INT     NOT NULL,
-    PRIMARY KEY (parent_id, child_id),
-    FOREIGN KEY (parent_id) REFERENCES category(category_id),
-    FOREIGN KEY (child_id) REFERENCES category(category_id)
-);
-
-
-
 CREATE TABLE person
 (
     person_id       INT     GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
@@ -188,16 +151,6 @@ CREATE TABLE work_contributor
     role                    VARCHAR NOT NULL,
     PRIMARY KEY (work_contributor_name, work_id, person_id, role),
     FOREIGN KEY (work_id) REFERENCES work(work_id),
-    FOREIGN KEY (person_id) REFERENCES person(person_id)
-);
-
-
-CREATE TABLE category_association
-(
-    category_name TEXT NOT NULL,
-    person_id     INT NOT NULL,
-    PRIMARY KEY (category_name, person_id),
-    FOREIGN KEY (category_name) REFERENCES category(category_name),
     FOREIGN KEY (person_id) REFERENCES person(person_id)
 );
 
