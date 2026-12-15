@@ -15,7 +15,14 @@ python -m pip install -e .
 
 ## Running the Program
 
+### Starting the GUI
+To use the Streamlit GUI, run:
+```BASH
+streamlit run .\src\home.py
+```
+
 ### Basic Command
+If you'd like to run specific python commands without a GUI, do:
 ```BASH
 python -m dbms_kyle.main
 ```
