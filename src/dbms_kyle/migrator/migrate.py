@@ -26,18 +26,19 @@ def create_script(file_path: Path):
     # Get data from JSON and then generate insert statements using that data
     # Note that inserts are actually calls to stored procedures
     data = get_json(file_path)
-    insert_to_db(data)
+    insert_items_to_db(data)
 
 
 # Inserts a thing into a DB
-def insert_to_db(items: list)->None:
+def insert_items_to_db(items: list, match: str)->None:
     with pg.connect(**DB_CONFIG) as cn:  # noqa: SIM117
         with cn.cursor() as cur: 
             # Iterate through each item and insert something
             for item in items:
-                migrate_item(item, cur)
+                save_item(item, match, cur)
 
-def migrate_item(item: dict, cur):
+# Inserts a dictionary into a DB with a given cursor
+def save_item(item: dict, match: str, cur):
     publication_data = scan_publication(item)
     publication_id = insert.publication(
         publication_data.get("media_name"),
@@ -45,17 +46,25 @@ def migrate_item(item: dict, cur):
         publication_data.get("publisher_name"),
         publication_data.get("publisher_city"),
         publication_data.get("edition"),
-        publication_data.get("publishing_date"),
+        publication_data.get("publishing_year"),
         publication_data.get("primary_language"),
         publication_data.get("media_type"),
         publication_data.get("page_count"),
         cur
     )
-
-    item_id = insert.item(publication_id, cur)  # noqa: F841
+    
+    item_data = scan_item(item)
+    item_id = insert.item(  # noqa: F841
+            publication_id,
+            item_data.get("condition"),
+            item_data.get("location"),
+            item_data.get("notes"),
+            item_data.get("date_acquired"),
+            item_data.get("acquired_from"),
+            cur)
 
     series_schema = scan_series(item)
-    if series_schema.get("series_name") is not None:
+    if series_schema.get("series_name") is not None:  # noqa: SIM102
         series_name = series_schema["series_name"]
         volume = series_schema["volume"]
         series_id = insert.series(series_name, cur)
@@ -63,7 +72,7 @@ def migrate_item(item: dict, cur):
 
     # Insert publication and work contributors
     publication_contributors = scan_publication_contributors(item)
-    match = args.contributor_match
+
     insert.contributors(
         article_type="publication",
         article_id=publication_id, 
@@ -110,7 +119,7 @@ def scan_publication(item: dict)->dict:
         "publisher_name": None,
         "publisher_city": None,
         "edition": None,
-        "publishing_date": None,
+        "publishing_year": None,
         "primary_language": None,
         "media_type": None,
         "page_count": None
@@ -119,6 +128,19 @@ def scan_publication(item: dict)->dict:
     for key, value in publication_info.items():
         publisher_schema[key] = value
     return publisher_schema
+
+def scan_item(item: dict)->dict:
+    item_schema = {
+        "condition": None,
+        "location": None,
+        "notes": None,
+        "date_acquired": None,
+        "acqruired_from": None
+    }
+    item_info = item["item"]
+    for key, value in item_info.items():
+        item_schema[key] = value
+    return item_schema
 
 def scan_works(item: dict) -> list[tuple[str, str]]:
     works_list = []

@@ -1,5 +1,5 @@
-{
-    "315517061": {
+[
+    {
         "publication": {
             "media_name": "Josephus Complete Works",
             "isbn": "0785214275",
@@ -58,7 +58,7 @@
             "Josephus"
         ]
     },
-    "315517217": {
+    {
         "publication": {
             "media_name": "Jerusalem And Rome: The Writings Of Josephus",
             "isbn": "1258135531",
@@ -100,7 +100,7 @@
             "Josephus"
         ]
     },
-    "315517357": {
+    {
         "publication": {
             "media_name": "Islam",
             "isbn": "0140203117",
@@ -134,7 +134,7 @@
             "Islam"
         ]
     },
-    "315518436": {
+    {
         "publication": {
             "media_name": "The Captive Mind",
             "isbn": "0679728562",
@@ -172,7 +172,7 @@
             "Poland"
         ]
     },
-    "315518688": {
+    {
         "publication": {
             "media_name": "Documents of the Christian Church",
             "isbn": "0192880713",
@@ -216,7 +216,7 @@
             "Theology"
         ]
     },
-    "315519102": {
+    {
         "publication": {
             "media_name": "Survival in Auschwitz",
             "isbn": "0684826801",
@@ -251,7 +251,7 @@
             "The Holocaust"
         ]
     },
-    "315519227": {
+    {
         "publication": {
             "media_name": "Models of the Church",
             "isbn": "0385133685",
@@ -291,7 +291,7 @@
             "Unity"
         ]
     },
-    "315519405": {
+    {
         "publication": {
             "media_name": "Anthropology",
             "publisher_name": "Washington Square Press Inc",
@@ -332,7 +332,7 @@
             "History"
         ]
     },
-    "315519881": {
+    {
         "publication": {
             "media_name": "Women and Theology: The 1994 Annual Publication of the College Theology Society",
             "isbn": "1570750351",
@@ -386,7 +386,7 @@
             "Culture"
         ]
     },
-    "315520041": {
+    {
         "publication": {
             "media_name": "Cosmos: The World and the Glory of God",
             "isbn": "0932506666",
@@ -424,7 +424,7 @@
             "Contemporary"
         ]
     },
-    "315520173": {
+    {
         "publication": {
             "media_name": "The Holy Spirit in the Mediaeval Church : a Study of Christian Teaching Concerning the Holy Spirit and His Place in the Trinity, From the Post-patristic Age to the Counter-Reformation",
             "publisher_name": "HardPress Publishing",
@@ -472,7 +472,7 @@
             "St. Thomas Aquinas"
         ]
     },
-    "315581946": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481267",
@@ -513,7 +513,7 @@
             "Old Testament"
         ]
     },
-    "315582060": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481461",
@@ -554,7 +554,7 @@
             "Old Testament"
         ]
     },
-    "315582465": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481550",
@@ -595,7 +595,7 @@
             "Old Testament"
         ]
     },
-    "315582493": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481666",
@@ -636,7 +636,7 @@
             "Old Testament"
         ]
     },
-    "315582513": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565481968",
@@ -676,7 +676,7 @@
             "Old Testament"
         ]
     },
-    "315582522": {
+    {
         "publication": {
             "media_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
             "isbn": "1565482107",
@@ -717,7 +717,7 @@
             "Old Testament"
         ]
     },
-    "315582835": {
+    {
         "publication": {
             "media_name": "The Fathers Of The Greek Church",
             "isbn": "9332861420",
@@ -743,7 +743,7 @@
             "Early Church"
         ]
     },
-    "315585060": {
+    {
         "publication": {
             "media_name": "On Free Choice of the Will (Hackett Classics)",
             "isbn": "0872201880",
@@ -802,7 +802,7 @@
             "Sin"
         ]
     },
-    "315587072": {
+    {
         "publication": {
             "media_name": "Confessions",
             "isbn": "0-385-02955-1",
@@ -866,7 +866,7 @@
             "Desire for God"
         ]
     },
-    "315587434": {
+    {
         "publication": {
             "media_name": "The Sayings of the Desert Fathers: The Alphabetical Collection",
             "isbn": "0879079592",
@@ -920,7 +920,7 @@
             "Egypt"
         ]
     },
-    "315587825": {
+    {
         "publication": {
             "media_name": "Zohar: The Book of Enlightenment (Classics of Western Spirituality) (Classics of Western Spirituality (Paperback)) (English and Aramaic Edition)",
             "isbn": "0809123878",
@@ -968,7 +968,7 @@
             "Spain"
         ]
     },
-    "315588034": {
+    {
         "publication": {
             "media_name": "Origen: An Exhortation to Martyrdom, Prayer, and Selected Works",
             "isbn": "0809121980",
@@ -1030,7 +1030,7 @@
             "Old Testament"
         ]
     },
-    "315588386": {
+    {
         "publication": {
             "media_name": "Gregory Palamas: The Triads (Classics of Western Spirituality)",
             "isbn": "0809124475",
@@ -1089,7 +1089,7 @@
             "St. Gregory Palamas"
         ]
     },
-    "315590436": {
+    {
         "publication": {
             "media_name": "John Climacus: The Ladder of Divine Ascent (Classics of Western Spirituality (Paperback))",
             "isbn": "9780809123308",
@@ -1178,7 +1178,7 @@
             "Desire"
         ]
     },
-    "315761885": {
+    {
         "publication": {
             "media_name": "Hildegard of Bingen: Scivias (Classics of Western Spirituality (Paperback))",
             "isbn": "0809131307",
@@ -1260,4 +1260,4 @@
             "St. Hildegard of Bingen"
         ]
     }
-}
+]

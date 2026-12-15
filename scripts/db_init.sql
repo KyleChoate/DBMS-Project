@@ -213,7 +213,7 @@ CREATE TABLE installment
 (
     publication_id  INT     NOT NULL,
     series_id       INT     NOT NULL,
-    volume          INT     NOT NULL,
+    volume          INT,
     PRIMARY KEY (publication_id, series_id)
 );
 

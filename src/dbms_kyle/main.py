@@ -77,6 +77,8 @@ def main(parsed_args: argparse.Namespace):
 
     if args.mode == "migrate":
         call_migration()
+    if args.mode == "library_migrate":
+        call_migration()
 
 if __name__ == "__main__":
 

@@ -1,5 +1,5 @@
-{
-    "298509392": {
+[
+    {
         "publication": {
             "media_name": "Holy places: Sacred sites in Catholicism",
             "isbn": "0670030813",
@@ -55,7 +55,7 @@
             "Church History"
         ]
     },
-    "298509842": {
+    {
         "publication": {
             "media_name": "Teresa de Lisieux historia de una misi",
             "isbn": "8425400465",
@@ -96,7 +96,7 @@
             "The Little Way"
         ]
     },
-    "298510010": {
+    {
         "publication": {
             "media_name": "There\u0301se\u0300 of Lisieux",
             "isbn": "0394537068",
@@ -133,7 +133,7 @@
             "Biography"
         ]
     },
-    "298510647": {
+    {
         "publication": {
             "media_name": "The First Urban Christians: The Social World of the Apostle Paul",
             "isbn": "0300098618",
@@ -174,7 +174,7 @@
             "Society"
         ]
     },
-    "298641947": {
+    {
         "publication": {
             "media_name": "Illuminations of Hildegard of Bingen",
             "isbn": "0939680211",
@@ -224,7 +224,7 @@
             "Benedictine"
         ]
     },
-    "298641969": {
+    {
         "publication": {
             "media_name": "St. Thomas Aquinas, The Angel of the Schools",
             "publisher_name": "New York, Longmans, Green",
@@ -269,7 +269,7 @@
             "Doctors of the Church"
         ]
     },
-    "298642042": {
+    {
         "publication": {
             "media_name": "The fifty spiritual homilies ; and, The great letter",
             "isbn": "0809104555",
@@ -326,7 +326,7 @@
             "Patristics"
         ]
     },
-    "301174625": {
+    {
         "publication": {
             "media_name": "Sermons on the Christian year",
             "isbn": "0879076119",
@@ -373,7 +373,7 @@
             "Cistercian Fathers"
         ]
     },
-    "301174797": {
+    {
         "publication": {
             "media_name": "The book of Margery Kempe",
             "isbn": "0140432515",
@@ -409,7 +409,7 @@
             "Catholicism"
         ]
     },
-    "301174974": {
+    {
         "publication": {
             "media_name": "A holy tradition of working : passages from the writings of Eric Gill",
             "isbn": "0940262045",
@@ -445,7 +445,7 @@
             "Eric Gill"
         ]
     },
-    "301175072": {
+    {
         "publication": {
             "media_name": "Gertrude of Helfta : companion for the millennium",
             "isbn": "0965820912",
@@ -483,7 +483,7 @@
             "Prayer"
         ]
     },
-    "301175155": {
+    {
         "publication": {
             "media_name": "Day by day with Saint Benedict",
             "isbn": "0814630421",
@@ -520,7 +520,7 @@
             "Catholicism"
         ]
     },
-    "301175278": {
+    {
         "publication": {
             "media_name": "Systematic Theology, vol. 2: Existence and the Christ",
             "isbn": "0226803384",
@@ -555,7 +555,7 @@
             "Systematic Theology"
         ]
     },
-    "301175916": {
+    {
         "publication": {
             "media_name": "Scholasticism: Personalities and Problems of Medieval Philosophy",
             "isbn": "8070211318",
@@ -598,7 +598,7 @@
             "St. Thomas Aquinas"
         ]
     },
-    "301176109": {
+    {
         "publication": {
             "media_name": "Histoire de La Philosophie Scolastique Dans Les Pays-Bas Et La Principaute de Liege Jusqu'a La Revolution Francaise",
             "isbn": "9781289458904",
@@ -649,7 +649,7 @@
             "Doctors of the Church"
         ]
     },
-    "301176181": {
+    {
         "publication": {
             "media_name": "Philosophy and Civilization in the Middle Ages",
             "isbn": "0486443892",
@@ -690,7 +690,7 @@
             "Aristotelian Metaphysics"
         ]
     },
-    "301176357": {
+    {
         "publication": {
             "media_name": "A Short History of Medieval Philosophy",
             "isbn": "0691019568",
@@ -738,7 +738,7 @@
             "Thomism"
         ]
     },
-    "301176564": {
+    {
         "publication": {
             "media_name": "A History of twelfth-century Western philosophy",
             "isbn": "0521258960",
@@ -790,7 +790,7 @@
             "Astronomy"
         ]
     },
-    "315516813": {
+    {
         "publication": {
             "media_name": "Catholic Moral Theology and Social Ethics",
             "isbn": "1626980543",
@@ -824,7 +824,7 @@
             "Catholicism"
         ]
     },
-    "315516994": {
+    {
         "publication": {
             "media_name": "Religion and Culture",
             "isbn": "0813221331",
@@ -873,4 +873,4 @@
             "Eastern Religions"
         ]
     }
-}
+]

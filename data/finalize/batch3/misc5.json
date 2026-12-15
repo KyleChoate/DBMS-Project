@@ -1,5 +1,5 @@
-{
-    "315948065": {
+[
+    {
         "publication": {
             "media_name": "Crossing the Threshold of Hope",
             "isbn": "0679765611",
@@ -48,7 +48,7 @@
             "Faith"
         ]
     },
-    "315948275": {
+    {
         "publication": {
             "media_name": "Crossing the Threshold of Hope",
             "isbn": "0679765611",
@@ -97,7 +97,7 @@
             "Faith"
         ]
     },
-    "315948370": {
+    {
         "publication": {
             "media_name": "Surprised By Truth: 11 Converts Give the Biblical and Historical Reasons for Becoming Catholic",
             "isbn": "0964261081",
@@ -140,7 +140,7 @@
             "Priesthood"
         ]
     },
-    "315949399": {
+    {
         "publication": {
             "media_name": "No Greater Love",
             "isbn": "1577310063",
@@ -213,7 +213,7 @@
             "Biography"
         ]
     },
-    "315949722": {
+    {
         "publication": {
             "media_name": "Rome Sweet Home: Our Journey to Catholicism",
             "isbn": "9780898704785",
@@ -260,7 +260,7 @@
             "Contemporary"
         ]
     },
-    "315949999": {
+    {
         "publication": {
             "media_name": "The Seven Storey Mountain (Harvest/HBJ Book)",
             "isbn": "0156806797",
@@ -299,7 +299,7 @@
             "History"
         ]
     },
-    "315950203": {
+    {
         "publication": {
             "media_name": "When Did We See You Lord",
             "isbn": "1592760686",
@@ -359,7 +359,7 @@
             "Lust / Desire"
         ]
     },
-    "315952012": {
+    {
         "publication": {
             "media_name": "The Heart of Centering Prayer: Nondual Christianity in Theory and Practice",
             "isbn": "1611803144",
@@ -399,7 +399,7 @@
             "Contemporary"
         ]
     },
-    "315952251": {
+    {
         "publication": {
             "media_name": "The Mysticism of the Cloud of Unknowing",
             "isbn": "0823220745",
@@ -436,7 +436,7 @@
             "The Cloud of Unknowing"
         ]
     },
-    "315952363": {
+    {
         "publication": {
             "media_name": "Lord, Teach Us to Pray: Christian Zen and the Inner Eye of Love",
             "isbn": "0006275265",
@@ -475,7 +475,7 @@
             "The Body"
         ]
     },
-    "315952500": {
+    {
         "publication": {
             "media_name": "Transformation in Christ; on the Christian attitude of mind",
             "publisher_name": "New York, Longmans, Green",
@@ -525,7 +525,7 @@
             "Sobriety"
         ]
     },
-    "315952702": {
+    {
         "publication": {
             "media_name": "Voices of the passion : meditations for Lent and Easter",
             "isbn": "0806616059",
@@ -576,7 +576,7 @@
             "Meditation"
         ]
     },
-    "315952977": {
+    {
         "publication": {
             "media_name": "Lent, a journey to resurrection : prayers and reflections for the penitential season",
             "isbn": "0879736054",
@@ -614,7 +614,7 @@
             "Prayer"
         ]
     },
-    "315953218": {
+    {
         "publication": {
             "media_name": "Stories of God : an unauthorized biography",
             "isbn": "0883470853",
@@ -650,7 +650,7 @@
             "Systematic Theology"
         ]
     },
-    "315954604": {
+    {
         "publication": {
             "media_name": "The dark road to triumph; Passion Week sermons from a Paris pulpit, including meditations on the seven words from the cross",
             "publisher_name": "New York, Crowell [1960]",
@@ -686,7 +686,7 @@
             "The Passion"
         ]
     },
-    "315954872": {
+    {
         "publication": {
             "media_name": "The hungering dark",
             "publisher_name": "New York, Seabury Press [1968, c1969]",
@@ -721,7 +721,7 @@
             "Contemporary"
         ]
     },
-    "315954975": {
+    {
         "publication": {
             "media_name": "Gift and mystery : on the fiftieth anniversary of my priestly ordination",
             "isbn": "0385489633",
@@ -760,7 +760,7 @@
             "Poland"
         ]
     },
-    "315955589": {
+    {
         "publication": {
             "media_name": "Banquets & beggars; dramas and meditations on six parables",
             "isbn": "0806614196",
@@ -794,7 +794,7 @@
             "Contemporary"
         ]
     },
-    "315972147": {
+    {
         "publication": {
             "media_name": "Burnt offerings : parables for 20th-century Christians",
             "isbn": "0687043751",
@@ -830,7 +830,7 @@
             "America"
         ]
     },
-    "315972249": {
+    {
         "publication": {
             "media_name": "The shaking of the foundations [sermons]",
             "publisher_name": "New York, C. Scribner's Sons",
@@ -868,7 +868,7 @@
             "Christology"
         ]
     },
-    "315972350": {
+    {
         "publication": {
             "media_name": "The weight of glory and other addresses",
             "publisher_name": "Macmillan",
@@ -902,7 +902,7 @@
             "Eschatology"
         ]
     },
-    "315972458": {
+    {
         "publication": {
             "media_name": "Visions Of God: Four Medieval Mystics and Their Writings",
             "isbn": "0553351990",
@@ -933,7 +933,7 @@
         ],
         "categories": []
     },
-    "315972753": {
+    {
         "publication": {
             "media_name": "The world is learning compassion",
             "publisher_name": "[Westwood N.J.] F. H. Revell Co. [1958]",
@@ -967,7 +967,7 @@
             "Contemporary"
         ]
     },
-    "315972837": {
+    {
         "publication": {
             "media_name": "A room called Remember : uncollected pieces",
             "isbn": "0060611634",
@@ -1001,7 +1001,7 @@
             "Protestant"
         ]
     },
-    "315973231": {
+    {
         "publication": {
             "media_name": "In the hands of God",
             "publisher_name": "New York, Harper & Row [1967]",
@@ -1035,7 +1035,7 @@
             "Contemporary"
         ]
     },
-    "315975029": {
+    {
         "publication": {
             "media_name": "A faith for tough times",
             "publisher_name": "New York, Harper [1952]",
@@ -1068,7 +1068,7 @@
             "Contemporary"
         ]
     },
-    "315975220": {
+    {
         "publication": {
             "media_name": "The Historia pontificalis of John of Salisbury",
             "isbn": "0198222750",
@@ -1112,7 +1112,7 @@
             "History"
         ]
     },
-    "315975677": {
+    {
         "publication": {
             "media_name": "The mediaeval mind : a history of the development of thought and emotion in the Middle Ages",
             "publisher_name": "Harvard University Press",
@@ -1144,7 +1144,7 @@
             "Medieval"
         ]
     },
-    "315975910": {
+    {
         "publication": {
             "media_name": "Approaches to nature in the Middle Ages : papers of the Tenth Annual Conference of the Center for Medieval & Early Renaissance Studies",
             "isbn": "0866980512",
@@ -1179,4 +1179,4 @@
             "Nature"
         ]
     }
-}
+]

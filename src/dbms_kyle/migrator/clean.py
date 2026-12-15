@@ -43,11 +43,10 @@ def get_json(file_path: Path):
 def format_json(data: dict) -> str:
     result = []
 
-    for item_id, attributes in data.items():
+    for attributes in data.values():
         attribute = {}
 
         for key, value in attributes.items():
-            new_item = {}
             match key:
                 case "title":
                     tmp = parse_title(value)
@@ -68,7 +67,7 @@ def format_json(data: dict) -> str:
                     # Given data often merges city, publisher, and year in here
                     # Goal is to split it into:
                     # publisher_name
-                    # remove publishing_date (often included in another field)
+                    # remove publishing_year (often included in another field)
                     # publishing city
                     # edition
                     tmp = parse_publication(value)
@@ -85,7 +84,7 @@ def format_json(data: dict) -> str:
                     attribute["page_count"] = page_count
 
                 case "date":
-                    attribute["publishing_date"] = value
+                    attribute["publishing_year"] = value
                 
                 case "format": # Only need format in text, drop numerical id
                     attribute["media_type"] = value[0]['text']

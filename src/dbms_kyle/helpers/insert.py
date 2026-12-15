@@ -1,4 +1,4 @@
-# Inserts add to the SQL database
+# These inserts add to the SQL database
 
 def publication(
         media_name: int,
@@ -37,7 +37,14 @@ def publication(
         return insert_publication()
 
 
-def item(publication_id: int, cur) -> int:
+def item(
+        publication_id: int, 
+        condition: str,
+        location: str,
+        notes: str,
+        date_acquired: str,
+        acquired_from: str,
+        cur) -> int:
     s = """
         SELECT insert_item (%s)
     """

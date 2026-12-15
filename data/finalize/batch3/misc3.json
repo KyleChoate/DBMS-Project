@@ -1,5 +1,5 @@
-{
-    "315763122": {
+[
+    {
         "publication": {
             "media_name": "Marguerite Porete: The Mirror of Simple Souls (Classics of Western Spirituality)",
             "isbn": "0809134276",
@@ -52,7 +52,7 @@
             "Beguines"
         ]
     },
-    "315763336": {
+    {
         "publication": {
             "media_name": "Hadewijch: The Complete Works (Classics of Western Spirituality)",
             "isbn": "0809122979",
@@ -111,7 +111,7 @@
             "Virtue"
         ]
     },
-    "315767245": {
+    {
         "publication": {
             "media_name": "Meister Eckhart: The Essential Sermons, Commentaries, Treatises and Defense (Classics of Western Spirituality)",
             "isbn": "0809123703",
@@ -180,7 +180,7 @@
             "Letters"
         ]
     },
-    "315767909": {
+    {
         "publication": {
             "media_name": "Bernard of Clairvaux: Selected Works (The Classics of Western Spirituality)",
             "isbn": "0809129175",
@@ -250,7 +250,7 @@
             "Humility"
         ]
     },
-    "315771388": {
+    {
         "publication": {
             "media_name": "Classics of Western Spirituality: Henry Suso: The Exemplar, with Two German Sermons",
             "isbn": "9780809129867",
@@ -310,7 +310,7 @@
             "Patience"
         ]
     },
-    "315804021": {
+    {
         "publication": {
             "media_name": "Maria Maddalena de' Pazzi: Selected Revelations (Classics of Western Spirituality)",
             "isbn": "0809139235",
@@ -366,7 +366,7 @@
             "Prayer"
         ]
     },
-    "315806681": {
+    {
         "publication": {
             "media_name": "Francis and Clare: The Complete Works (The Classics of Western Spirituality)",
             "isbn": "0809124467",
@@ -434,7 +434,7 @@
             "Monastics"
         ]
     },
-    "315808670": {
+    {
         "publication": {
             "media_name": "Western Asceticism [The Library Of Christian Classics Volume XII]",
             "isbn": "0664220126",
@@ -479,7 +479,7 @@
             "The Lord's Prayer"
         ]
     },
-    "315814198": {
+    {
         "publication": {
             "media_name": "Gregory the Great: Perfection in Imperfection (Transformation of the Classical Heritage)",
             "isbn": "0520068726",
@@ -526,7 +526,7 @@
             "Doctors of the Church"
         ]
     },
-    "315814956": {
+    {
         "publication": {
             "media_name": "The Red Lacquered Gate: The Early Days of the Columban Fathers and the Courage and Faith of its Founder, Fr. Edward Galvin",
             "isbn": "1499027303",
@@ -564,7 +564,7 @@
             "Communism"
         ]
     },
-    "315815187": {
+    {
         "publication": {
             "media_name": "The Shroud of Turin: The Burial Cloth of Jesus Christ?",
             "isbn": "0385127367",
@@ -601,7 +601,7 @@
             "Relics"
         ]
     },
-    "315815543": {
+    {
         "publication": {
             "media_name": "Toward a Theology of Beauty",
             "isbn": "0814622720",
@@ -644,7 +644,7 @@
             "Humanity"
         ]
     },
-    "315815701": {
+    {
         "publication": {
             "media_name": "Enjoying God's Beauty",
             "isbn": "0814624863",
@@ -690,7 +690,7 @@
             "Love"
         ]
     },
-    "315815950": {
+    {
         "publication": {
             "media_name": "Divinarum Personarum Conceptionen Analogicam",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -724,7 +724,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315816079": {
+    {
         "publication": {
             "media_name": "Divinarum Personarun Conceptionem Analogicam",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -758,7 +758,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315816202": {
+    {
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -793,7 +793,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315816308": {
+    {
         "publication": {
             "media_name": "Bonaventure: The Soul's Journey into God, The Tree of Life, The Life of St. Francis (The Classics of Western Spirituality)",
             "isbn": "0809121212",
@@ -842,7 +842,7 @@
             "Virtue"
         ]
     },
-    "315816341": {
+    {
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -877,7 +877,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315816679": {
+    {
         "publication": {
             "media_name": "De Deo Trino Pars Analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -912,7 +912,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315818620": {
+    {
         "publication": {
             "media_name": "De Deo Trino Pars Analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -947,7 +947,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315819691": {
+    {
         "publication": {
             "media_name": "De Deo Trino Pars analytica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -982,7 +982,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315819748": {
+    {
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -1017,7 +1017,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315819799": {
+    {
         "publication": {
             "media_name": "De constitutione Christi ontologica et psychologica",
             "publisher_name": "Apud Aedes Universitatis Gregorianae",
@@ -1052,7 +1052,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315863156": {
+    {
         "publication": {
             "media_name": "Grace and Freedom",
             "isbn": "0232511462",
@@ -1098,7 +1098,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315865192": {
+    {
         "publication": {
             "media_name": "Verbum: Word and Idea in Aquinas, Volume 2 (Collected Works of Bernard Lonergan)",
             "isbn": "0802079881",
@@ -1158,4 +1158,4 @@
             "Bernard Lonergan"
         ]
     }
-}
+]

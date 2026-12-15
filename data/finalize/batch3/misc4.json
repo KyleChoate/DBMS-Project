@@ -1,5 +1,5 @@
-{
-    "315868397": {
+[
+    {
         "publication": {
             "media_name": "Insight, Volume 3 (Collected Works of Bernard Lonergan)",
             "isbn": "9780802034557",
@@ -74,7 +74,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315876651": {
+    {
         "publication": {
             "media_name": "Collection: Volume 4 (Collected Works of Bernard Lonergan)",
             "isbn": "080203439X",
@@ -151,7 +151,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315877992": {
+    {
         "publication": {
             "media_name": "Understanding and Being: An Introduction and Companion to Insight : The Halifax Lectures (Toronto sudies in theology)",
             "isbn": "0889469091",
@@ -208,7 +208,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315878680": {
+    {
         "publication": {
             "media_name": "Philosophical and Theological Papers, 1958-1964: Volume 6 (Collected Works of Bernard Lonergan)",
             "isbn": "0802034748",
@@ -289,7 +289,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315878984": {
+    {
         "publication": {
             "media_name": "Collected Works of Bernard Lonergan: Topics in Education : The Cincinnati Lectures of 1959 on the Philosophy of Education",
             "isbn": "0802034403",
@@ -344,7 +344,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315878996": {
+    {
         "publication": {
             "media_name": "Collected Works of Bernard Lonergan: Topics in Education : The Cincinnati Lectures of 1959 on the Philosophy of Education",
             "isbn": "0802034403",
@@ -399,7 +399,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315880636": {
+    {
         "publication": {
             "media_name": "Philosophical and Theological Papers, 1965-1980: Volume 17 (Collected Works of Bernard Lonergan)",
             "isbn": "0802086381",
@@ -471,7 +471,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315880883": {
+    {
         "publication": {
             "media_name": "For a New Political Economy: Volume 21 (Collected Works of Bernard Lonergan) (v. 21)",
             "isbn": "080208222X",
@@ -516,7 +516,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909089": {
+    {
         "publication": {
             "media_name": "The Eclipse and Recovery of Beauty: A Lonergan Approach (Lonergan Studies)",
             "isbn": "1442647116",
@@ -557,7 +557,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909305": {
+    {
         "publication": {
             "media_name": "A second collection: Papers",
             "isbn": "0232512809",
@@ -596,7 +596,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909334": {
+    {
         "publication": {
             "media_name": "A Second Collection (Collected Works of Bernard Lonergan, Vol. 13)",
             "isbn": "0802079431",
@@ -652,7 +652,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909545": {
+    {
         "publication": {
             "media_name": "Grace and freedom: operative grace in the thought of St Thomas Aquinas,",
             "publisher_name": "Darton, Longman and ToddHerder and Herder",
@@ -695,7 +695,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909849": {
+    {
         "publication": {
             "media_name": "Grace and freedom : operative grace in the thought of St Thomas Aquinas",
             "isbn": "0232511462",
@@ -750,7 +750,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315909998": {
+    {
         "publication": {
             "media_name": "Verbum: Word and Idea in Aquinas",
             "publisher_name": "Darton, Longman Todd",
@@ -800,7 +800,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315910309": {
+    {
         "publication": {
             "media_name": "The way to Nicea : the dialectical development of trinitarian theology",
             "isbn": "0232513546",
@@ -847,7 +847,7 @@
             "Bernard Lonergan"
         ]
     },
-    "315910344": {
+    {
         "publication": {
             "media_name": "Collection",
             "publisher_name": "[New York] Herder and Herder [1967]",
@@ -877,7 +877,7 @@
         ],
         "categories": []
     },
-    "315911014": {
+    {
         "publication": {
             "media_name": "The complete stories",
             "isbn": "0374127522",
@@ -908,7 +908,7 @@
         ],
         "categories": []
     },
-    "315911133": {
+    {
         "publication": {
             "media_name": "The service of the small paraklesis, Intercessory prayer, to the most Holy Theotokos = Akolouthia tou mikrou parakletikou kanonos eis ten Hyperagian Theotokon",
             "isbn": "0917651014",
@@ -952,7 +952,7 @@
             "Paraklesis"
         ]
     },
-    "315911531": {
+    {
         "publication": {
             "media_name": "Legio Mariae: The Official Handbook of the Legion of Mary",
             "publisher_name": "Concilium Legionis Mariae",
@@ -982,7 +982,7 @@
         ],
         "categories": []
     },
-    "315911559": {
+    {
         "publication": {
             "media_name": "Divine mercy in my soul : the diary of the servant of God, Sister M. Faustina Kowalska",
             "isbn": "0944203043",
@@ -1021,7 +1021,7 @@
             "Diary"
         ]
     },
-    "315911845": {
+    {
         "publication": {
             "media_name": "Saint Catherine Laboure\u0301, of the Miraculous Medal",
             "publisher_name": "New York, Farrar, Straus and Cudahy [1958]",
@@ -1056,7 +1056,7 @@
             "Mystics"
         ]
     },
-    "315911956": {
+    {
         "publication": {
             "media_name": "Our restless heart : the Augustinian tradition",
             "isbn": "1570754748",
@@ -1096,7 +1096,7 @@
             "Grace"
         ]
     },
-    "315912318": {
+    {
         "publication": {
             "media_name": "The heart : an analysis of human and divine affectivity",
             "isbn": "0819906654",
@@ -1132,7 +1132,7 @@
             "Contemporary"
         ]
     },
-    "315914392": {
+    {
         "publication": {
             "media_name": "John Henry Newman: His Life & Work",
             "isbn": "0195203879",
@@ -1169,7 +1169,7 @@
             "Biography"
         ]
     },
-    "315946527": {
+    {
         "publication": {
             "media_name": "To see Peter;: A Lutheran minister's journey to the eternal city;",
             "publisher_name": "David McKay Company, Inc",
@@ -1209,7 +1209,7 @@
             "Apologetics"
         ]
     },
-    "315946700": {
+    {
         "publication": {
             "media_name": "Sources of Renewal: The Implementation of Vatican II",
             "isbn": "0060641886",
@@ -1264,7 +1264,7 @@
             "Ecumenism"
         ]
     },
-    "315947207": {
+    {
         "publication": {
             "media_name": "Altogether Gift: A Trinitarian Spirituality",
             "isbn": "1570753334",
@@ -1312,7 +1312,7 @@
             "Prayer"
         ]
     },
-    "315947472": {
+    {
         "publication": {
             "media_name": "Hail, Holy Queen",
             "isbn": "0385501684",
@@ -1351,4 +1351,4 @@
             "Theology"
         ]
     }
-}
+]

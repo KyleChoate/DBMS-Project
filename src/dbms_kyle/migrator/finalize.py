@@ -72,8 +72,8 @@ def generate_json_table(items_list: dict) -> dict:
                     item_tables["publication"]["media_type"] = value
                 case "publisher_name":
                     item_tables["publication"]["publisher_name"] = value
-                case "publishing_date":
-                    item_tables["publication"]["publishing_date"] = value
+                case "publishing_year":
+                    item_tables["publication"]["publishing_year"] = value
                 case "edition":
                     item_tables["publication"]["edition"] = value
                 case "publishing_city":
