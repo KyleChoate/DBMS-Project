@@ -21,7 +21,7 @@ def query(
                 rows = cur.fetchall()
 
                 return rows
-    query_run(query, params)
+    return query_run(query, params)
 
 
 def add_item(input: dict, match: str)->None:
@@ -113,3 +113,138 @@ def gen_item_dictionary(
         "categories": categories or []
     }
     return dictionary
+
+
+
+def find_items(
+    # Important
+    media_name: str | None = None,
+    person_name: str | None = None,
+    category: str | None = None,
+    isbn: str | None = None,
+    series_name: str | None = None,
+    volume: str | None = None,
+    # Publisher
+    publisher_city: str | None = None,
+    publisher_name: str | None = None,
+    publishing_year: int | None = None,
+    primary_language: str | None = None,
+    edition: int | None = None,
+    media_type: str | None = None,
+    page_count: int | None = None,
+    # Miscellaneous
+    condition: str | None = None,
+    location: str | None = None,
+    notes: str | None = None,
+    date_acquired: str | None = None,
+    acquired_from: str | None = None,
+):
+    # Clean all inputs first
+    c_media_name = _clean_str(media_name)
+    c_person_name = _clean_str(person_name)
+    c_category = _clean_str(category)
+    c_isbn = _clean_str(isbn)
+    c_series_name = _clean_str(series_name)
+    c_volume = _clean_int(volume)
+
+    c_publisher_city = _clean_str(publisher_city)
+    c_publisher_name = _clean_str(publisher_name)
+    c_publishing_year = _clean_int(publishing_year)
+    c_primary_language = _clean_str(primary_language)
+    c_edition = _clean_int(edition)
+    c_media_type = _clean_str(media_type)
+    c_page_count = _clean_int(page_count)
+
+    c_condition = _clean_str(condition)
+    c_location = _clean_str(location)
+    c_notes = _clean_str(notes)
+    c_date_acquired = _clean_str(date_acquired)
+    c_acquired_from = _clean_str(acquired_from)
+
+    # Wrap partial-search text fields in % wildcards only if not None
+    media_pattern = f"%{c_media_name}%" if c_media_name is not None else None
+    notes_pattern = f"%{c_notes}%" if c_notes is not None else None
+
+    input = [
+        # Important
+        media_pattern, media_pattern,
+        c_person_name, c_person_name,
+        c_category, c_category,
+        c_isbn, c_isbn,
+        c_series_name, c_series_name,
+        c_volume, c_volume,
+        # Publisher
+        c_publisher_city, c_publisher_city,
+        c_publisher_name, c_publisher_name,
+        c_publishing_year, c_publishing_year,
+        c_primary_language, c_primary_language,
+        c_edition, c_edition,
+        c_media_type, c_media_type,
+        c_page_count, c_page_count,
+        # Miscellaneous
+        c_condition, c_condition,
+        c_location, c_location,
+        notes_pattern, notes_pattern,
+        c_date_acquired, c_date_acquired,
+        c_acquired_from, c_acquired_from,
+    ]
+
+    s = """
+    SELECT DISTINCT
+        p.media_name, 
+        i.location, 
+        i.condition, 
+        i.notes
+    FROM item i
+        JOIN publication p ON i.publication_id = p.publication_id
+        LEFT JOIN installment inst ON p.publication_id = inst.publication_id
+        LEFT JOIN series s ON inst.series_id = s.series_id
+        LEFT JOIN print pr ON p.publication_id = pr.publication_id
+        LEFT JOIN work w ON pr.work_id = w.work_id
+        LEFT JOIN classification cl ON w.work_id = cl.work_id
+        LEFT JOIN category cat ON cl.category_id = cat.category_id
+        LEFT JOIN publication_contributor pc ON p.publication_id = pc.publication_id
+        LEFT JOIN work_contributor wc ON w.work_id = wc.work_id
+        LEFT JOIN person_names pn ON pn.person_id IN (pc.person_id, wc.person_id)
+    WHERE (%s::TEXT IS NULL OR p.media_name ILIKE %s)
+      AND (%s::TEXT IS NULL OR pn.name = %s)
+      AND (%s::TEXT IS NULL OR cat.category_name = %s)
+      AND (%s::TEXT IS NULL OR p.isbn = %s)
+      AND (%s::TEXT IS NULL OR s.series_name = %s)
+      AND (%s::INT IS NULL OR inst.volume = %s)
+      AND (%s::TEXT IS NULL OR p.publisher_city = %s)
+      AND (%s::TEXT IS NULL OR p.publisher_name = %s)
+      AND (%s::INT IS NULL OR p.publishing_year = %s)
+      AND (%s::TEXT IS NULL OR p.primary_language = %s)
+      AND (%s::INT IS NULL OR p.edition = %s)
+      AND (%s::TEXT IS NULL OR p.media_type = %s)
+      AND (%s::INT IS NULL OR p.page_count = %s)
+      AND (%s::TEXT IS NULL OR i.condition = %s)
+      AND (%s::TEXT IS NULL OR i.location = %s)
+      AND (%s::TEXT IS NULL OR i.notes ILIKE %s)
+      AND (%s::DATE IS NULL OR i.date_acquired = %s)
+      AND (%s::TEXT IS NULL OR i.acquired_from = %s)
+    ORDER BY p.media_name ASC;
+    """
+
+    return query(s, input)
+
+def list_series(series_name: str | None = None,
+                volume: int | None = None):
+    # Clean inputs
+    c_series_name = _clean_str(series_name)
+    c_volume = _clean_int(volume)
+    input = [c_series_name, c_volume, c_volume]
+    s = """
+    SELECT media_name, volume, location, condition, notes
+    FROM item 
+        JOIN publication USING (publication_id) 
+        JOIN installment USING (publication_id) 
+        JOIN series USING (series_id) 
+    WHERE series_name = %s
+        AND (%s::INT IS NULL OR volume = %s)
+    """
+    return query(s, input)
+
+
+

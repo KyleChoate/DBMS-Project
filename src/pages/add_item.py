@@ -1,6 +1,6 @@
 import streamlit as st
 
-from dbms_kyle.helpers import app_function
+from dbms_kyle.helpers.app import function
 
 
 def get_series() -> list:
@@ -257,7 +257,7 @@ if st.button(   # noqa: SIM102
         disabled=st.session_state.item_inserted):  
     if media_name and match is not None:
 
-        item = app_function.gen_item_dictionary(
+        item = function.gen_item_dictionary(
             # Publication
             media_name=media_name,
             isbn=isbn,
@@ -286,7 +286,7 @@ if st.button(   # noqa: SIM102
             volume=volume
         )
 
-        app_function.add_item(item, match)
+        function.add_item(item, match)
 
         st.session_state.item_inserted = True
         st.rerun()
