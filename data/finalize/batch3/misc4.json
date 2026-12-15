@@ -1,7 +1,7 @@
 [
     {
         "publication": {
-            "media_name": "Insight, Volume 3 (Collected Works of Bernard Lonergan)",
+            "media_name": "Insight",
             "isbn": "9780802034557",
             "publisher_name": "University of Toronto Press",
             "edition": "5",
@@ -11,7 +11,10 @@
             "page_count": "810"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 3
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -28,7 +31,7 @@
         ],
         "works": [
             {
-                "work_name": "Insight, Volume 3 (Collected Works of Bernard Lonergan)",
+                "work_name": "Insight",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
@@ -76,7 +79,7 @@
     },
     {
         "publication": {
-            "media_name": "Collection: Volume 4 (Collected Works of Bernard Lonergan)",
+            "media_name": "Collection",
             "isbn": "080203439X",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "edition": "1",
@@ -85,7 +88,10 @@
             "media_type": "Paperback"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 4
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -102,7 +108,7 @@
         ],
         "works": [
             {
-                "work_name": "Collection: Volume 4 (Collected Works of Bernard Lonergan)",
+                "work_name": "Collection",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
@@ -210,7 +216,7 @@
     },
     {
         "publication": {
-            "media_name": "Philosophical and Theological Papers, 1958-1964: Volume 6 (Collected Works of Bernard Lonergan)",
+            "media_name": "Philosophical and Theological Papers, 1958-1964",
             "isbn": "0802034748",
             "publisher_name": "University of Toronto Press",
             "publishing_year": "1996",
@@ -219,7 +225,10 @@
             "page_count": "306"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 6
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -240,7 +249,7 @@
         ],
         "works": [
             {
-                "work_name": "Philosophical and Theological Papers, 1958-1964: Volume 6 (Collected Works of Bernard Lonergan)",
+                "work_name": "Philosophical and Theological Papers, 1958-1964",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
@@ -401,7 +410,7 @@
     },
     {
         "publication": {
-            "media_name": "Philosophical and Theological Papers, 1965-1980: Volume 17 (Collected Works of Bernard Lonergan)",
+            "media_name": "Philosophical and Theological Papers, 1965-1980",
             "isbn": "0802086381",
             "publisher_name": "University of Toronto Press",
             "edition": "2",
@@ -410,7 +419,10 @@
             "media_type": "Paperback"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 17
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -427,7 +439,7 @@
         ],
         "works": [
             {
-                "work_name": "Philosophical and Theological Papers, 1965-1980: Volume 17 (Collected Works of Bernard Lonergan)",
+                "work_name": "Philosophical and Theological Papers, 1965-1980",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
@@ -473,7 +485,7 @@
     },
     {
         "publication": {
-            "media_name": "For a New Political Economy: Volume 21 (Collected Works of Bernard Lonergan) (v. 21)",
+            "media_name": "For a New Political Economy",
             "isbn": "080208222X",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "edition": "1",
@@ -483,7 +495,10 @@
             "page_count": "336"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 21
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -496,7 +511,7 @@
         ],
         "works": [
             {
-                "work_name": "For a New Political Economy: Volume 21 (Collected Works of Bernard Lonergan) (v. 21)",
+                "work_name": "For a New Political Economy",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
@@ -598,7 +613,7 @@
     },
     {
         "publication": {
-            "media_name": "A Second Collection (Collected Works of Bernard Lonergan, Vol. 13)",
+            "media_name": "A Second Collection",
             "isbn": "0802079431",
             "publisher_name": "University of Toronto Press, Scholarly Publishing Division",
             "publishing_year": "2015",
@@ -607,7 +622,10 @@
             "page_count": "302"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 13
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
@@ -624,7 +642,7 @@
         ],
         "works": [
             {
-                "work_name": "A Second Collection (Collected Works of Bernard Lonergan, Vol. 13)",
+                "work_name": "A Second Collection",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",

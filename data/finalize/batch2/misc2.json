@@ -474,7 +474,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 1-32)",
             "isbn": "1565481267",
             "publisher_name": "New City Press",
             "publishing_year": "2000",
@@ -483,7 +483,10 @@
             "page_count": "462"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 15
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -492,7 +495,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 1-32 (Vol. III/15) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 1-32)",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
@@ -515,7 +518,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 33-50",
             "isbn": "1565481461",
             "publisher_name": "New City Press",
             "publishing_year": "2000",
@@ -524,7 +527,10 @@
             "page_count": "464"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 16
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -533,7 +539,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 33-50 (Vol. III/16) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 33-50",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
@@ -556,7 +562,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 51-72",
             "isbn": "1565481550",
             "publisher_name": "New City Press",
             "publishing_year": "2001",
@@ -565,7 +571,10 @@
             "page_count": "520"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 17
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -574,7 +583,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 51-72 (Vol. III/17) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 51-72",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
@@ -597,7 +606,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 73-98",
             "isbn": "1565481666",
             "publisher_name": "New City Press",
             "publishing_year": "2002",
@@ -606,7 +615,10 @@
             "page_count": "536"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 18
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -615,7 +627,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 73-98 (Vol. III/18) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 73-98",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
@@ -638,7 +650,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 99-120",
             "isbn": "1565481968",
             "publisher_name": "New City Press",
             "publishing_year": "2003",
@@ -646,7 +658,10 @@
             "media_type": "Paperback"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 19
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -655,7 +670,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 99-120 (Vol. III/19) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 99-120",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",
@@ -678,7 +693,7 @@
     },
     {
         "publication": {
-            "media_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
+            "media_name": "Expositions of the Psalms 121-150",
             "isbn": "1565482107",
             "publisher_name": "New City Press",
             "publishing_year": "2004",
@@ -687,7 +702,10 @@
             "page_count": "536"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Works of Saint Augustine",
+            "volume": 20
+        },
         "publication_contributors": [
             {
                 "name": "Saint Augustine",
@@ -696,7 +714,7 @@
         ],
         "works": [
             {
-                "work_name": "Expositions of the Psalms 121-150 (Vol. III/20) (The Works of Saint Augustine: A Translation for the 21st Century)",
+                "work_name": "Expositions of the Psalms 121-150",
                 "work_contributors": [
                     {
                         "name": "Saint Augustine",

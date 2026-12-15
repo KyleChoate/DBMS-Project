@@ -5,7 +5,22 @@ from dbms_kyle.helpers.app import function
 
 # Streamlit UI
 st.title("Search Series")
-st.divider()
+st.subheader("List of Series")
+s = """
+    SELECT series_name, COUNT(*)
+    FROM series
+        JOIN installment USING (series_id)
+    GROUP BY series_id, series_name
+
+"""
+input = []
+data = function.query(s, input)
+## Display somehow
+df = pd.DataFrame(
+    data, 
+    columns=["Series Name", "Number of Volumes"]
+)
+st.dataframe(df)
 
 #
 # Search for items using parameters
@@ -20,8 +35,6 @@ with col1:
 with col2:
     volume = st.text_input("Volume")
 
-st.divider()
-st.subheader("Search Here")
 
 if st.button(   # noqa: SIM102
         "Search for Item", 

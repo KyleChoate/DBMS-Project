@@ -436,14 +436,17 @@
     },
     {
         "publication": {
-            "media_name": "Western Asceticism [The Library Of Christian Classics Volume XII]",
+            "media_name": "Western Asceticism",
             "isbn": "0664220126",
             "publisher_name": "The Westminster Press",
             "publishing_year": "1958",
             "media_type": "Hardcover"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "The Library Of Christian Classics",
+            "volume": 12
+        },
         "publication_contributors": [
             {
                 "name": "Owen Chadwick",
@@ -452,7 +455,7 @@
         ],
         "works": [
             {
-                "work_name": "Western Asceticism [The Library Of Christian Classics Volume XII]",
+                "work_name": "Western Asceticism",
                 "work_contributors": [
                     {
                         "name": "Owen Chadwick",
@@ -1100,7 +1103,7 @@
     },
     {
         "publication": {
-            "media_name": "Verbum: Word and Idea in Aquinas, Volume 2 (Collected Works of Bernard Lonergan)",
+            "media_name": "Verbum: Word and Idea in Aquinas",
             "isbn": "0802079881",
             "publisher_name": "University of Toronto Press",
             "publishing_year": "1997",
@@ -1109,35 +1112,38 @@
             "page_count": "320"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Collected Works of Bernard Lonergan",
+            "volume": 2
+        },
         "publication_contributors": [
             {
                 "name": "Bernard Lonergan",
                 "role": "Author"
             },
             {
-                "name": "Robert Doran S.J.",
+                "name": "Robert Doran",
                 "role": "Editor"
             },
             {
-                "name": "Frederick Crowe S.J.",
+                "name": "Frederick Crowe",
                 "role": "Editor"
             }
         ],
         "works": [
             {
-                "work_name": "Verbum: Word and Idea in Aquinas, Volume 2 (Collected Works of Bernard Lonergan)",
+                "work_name": "Verbum: Word and Idea in Aquinas",
                 "work_contributors": [
                     {
                         "name": "Bernard Lonergan",
                         "role": "Author"
                     },
                     {
-                        "name": "Robert Doran S.J.",
+                        "name": "Robert Doran",
                         "role": "Editor"
                     },
                     {
-                        "name": "Frederick Crowe S.J.",
+                        "name": "Frederick Crowe",
                         "role": "Editor"
                     }
                 ]

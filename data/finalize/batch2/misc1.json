@@ -522,7 +522,7 @@
     },
     {
         "publication": {
-            "media_name": "Systematic Theology, vol. 2: Existence and the Christ",
+            "media_name": "Existence and the Christ",
             "isbn": "0226803384",
             "publisher_name": "University of Chicago Press",
             "publishing_year": "1975",
@@ -531,7 +531,10 @@
             "page_count": "195"
         },
         "item": {},
-        "series": {},
+        "series": {
+            "series_name": "Systematic Theology",
+            "volume": 2
+        },
         "publication_contributors": [
             {
                 "name": "Paul Tillich",
@@ -540,7 +543,7 @@
         ],
         "works": [
             {
-                "work_name": "Systematic Theology, vol. 2: Existence and the Christ",
+                "work_name": "Existence and the Christ",
                 "work_contributors": [
                     {
                         "name": "Paul Tillich",

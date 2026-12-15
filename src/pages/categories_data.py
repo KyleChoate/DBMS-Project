@@ -7,24 +7,46 @@ st.title("Categories Data")
 
 # Most Common Categories
 st.subheader("Most Common Categories")
+minimum_authors = st.number_input(
+    "Minimum Number of Authors",
+    min_value=1,
+    value=1
+)
 s = """
     SELECT
         c.category_name,
-        COUNT(*) AS work_count
+        COUNT(DISTINCT cl.work_id) AS work_count,
+        COUNT(DISTINCT wc.person_id) AS author_count
     FROM classification cl
     JOIN category c
         ON cl.category_id = c.category_id
-    GROUP BY c.category_name
-    ORDER BY work_count DESC
-    LIMIT 10
+    LEFT JOIN work_contributor wc
+        ON cl.work_id = wc.work_id
+        AND LOWER(wc.role) = 'author'
+    GROUP BY c.category_id, c.category_name
+    HAVING COUNT(DISTINCT wc.person_id) >= %s
+    ORDER BY
+        work_count DESC,
+        author_count DESC,
+        c.category_name ASC;
 """
-top_data = function.query(s, [])
+top_data = function.query(s, [minimum_authors])
 if top_data:
     df = pd.DataFrame(
         top_data,
-        columns=["Category", "Number of Works"]
+        columns=[
+            "Category",
+            "Number of Works",
+            "Number of Authors"
+        ]
     )
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(
+        df,
+        use_container_width=True,
+        hide_index=True
+    )
+else:
+    st.info("No categories found matching the minimum author count.")
 
 
 # Search Works by Category
@@ -50,7 +72,7 @@ if st.button("Search Category", use_container_width=True):
                 publishing_year;
         """
         input = [category.strip()]
-        works_list = function.query(s)
+        works_list = function.query(s, input)
         if works_list:
             df = pd.DataFrame(
                 works_list,

@@ -13,6 +13,8 @@ python -m venv .venv
 python -m pip install -e . 
 ```
 
+3.) Add `src\dbms_kyle\db_config.py`
+
 ## Running the Program
 
 ### Starting the GUI
@@ -31,7 +33,7 @@ python -m dbms_kyle.main
 
 | Long Option | Short Option | Default | Description |
 | :- | :- | :- | :- |
-| `--mode` | `-m` | `default` | Determines the mode to perform. `run` will open the main menu. `import` will import specified JSONs into the database |
+| `--mode` | `-m` | `default` | Determines the mode to perform. `run` will open the main menu. `migrate` will migrate specified JSONs into the database |
 | --path | -p | `.` | The file or directory path to perform a task |
 
 ### Import LibraryThing JSON
@@ -42,7 +44,7 @@ Portions of the collection have been extracted as a JSON, and a Python program r
 
 To convert JSONs, do:
 ```BASH
-python -m dbms_kyle.main -m import -p <file/folder>
+python -m dbms_kyle.main -m migrate -p <file/folder>
 ```
 **Note: The path starts inside `/data/librarything/`
 

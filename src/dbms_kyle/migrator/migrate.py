@@ -22,11 +22,11 @@ args = None
 # Creates a JSON in the table for each table I have in the DB
 # This is an intermediate step used to help with creating the insert statements
 def create_script(file_path: Path):
-
+    match = args.contributor_match
     # Get data from JSON and then generate insert statements using that data
     # Note that inserts are actually calls to stored procedures
     data = get_json(file_path)
-    insert_items_to_db(data)
+    insert_items_to_db(data, match)
 
 
 # Inserts a thing into a DB
